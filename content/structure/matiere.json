@@ -1,0 +1,2193 @@
+{
+ "id": "structure",
+ "nom": "Structure & Enveloppe",
+ "couleur": "#10b981",
+ "icone": "🏛️",
+ "description": "Structure & enveloppe (S3) : conception structurale, ossature BA poteaux-poutres et détails, conception parasismique, cas de l'aérogare de Marrakech-Ménara.",
+ "sources": [
+  "STRUCTURE & ENVELOPPE Introduction.pdf",
+  "BA Ossature Poteaux-Poutres et Détails chantier.pdf",
+  "conception parasismique.pdf",
+  "Cours N°7 AEROGARE MARRAKECH STRUCTURE 2017.pdf",
+  "Cours N°3 RPS2000 (version 2011)",
+  "Cours N°5 Stade Montréal"
+ ],
+ "chapitres": [
+  {
+   "id": "st1",
+   "titre": "Structure & enveloppe : introduction",
+   "duree": 30,
+   "sources": [
+    "STRUCTURE & ENVELOPPE Introduction p.1-53"
+   ],
+   "fiche": [
+    {
+     "h": "Objectif du cours"
+    },
+    {
+     "p": "Proposer une réflexion sur **l'espace, la forme et la fonction** en intégrant la **structure** architecturale et son **enveloppe**. La conception d'une structure vise un **schéma structurel** qui conduit à une construction **stable, peu déformable, résistante et réalisable**."
+    },
+    {
+     "p": "La trilogie **« Forme – Force – Fonction »** trouve son identité dans chaque type de structure. Les matériaux et techniques structurelles sont des éléments de **créativité**."
+    },
+    {
+     "h": "Deux principes spatiaux de l'enveloppe"
+    },
+    {
+     "list": [
+      "**Enveloppe entre les éléments d'ossature** = **remplissage**",
+      "**Enveloppe devant les éléments d'ossature** = **peau**"
+     ]
+    },
+    {
+     "h": "Architecte et ingénieur"
+    },
+    {
+     "p": "Architecture = union entre l'art de créer des formes dans l'espace et l'art de concevoir des structures expressives : **(architecte, ingénieur) = un seul corps de pensée et d'action**. Eiffel, Freyssinet étaient ingénieurs ; Nervi, F.L. Wright, Alvar Aalto se révèlent ingénieurs par leur esprit de structure."
+    },
+    {
+     "p": "Le calcul (RDM) n'est qu'un **moyen de vérification** des dimensions, de la résistance et de la stabilité."
+    },
+    {
+     "h": "Citations à connaître"
+    },
+    {
+     "list": [
+      "**Eduardo Torroja** (ingénieur, 1899-1961) : le projet de structure résulte de la science et de la technique, mais **beaucoup plus de l'art, du bon sens**… le calcul n'ajoute que la garantie d'une résistance suffisante",
+      "**Viollet-le-Duc** (architecte, 1814-1879) : « Toute architecture possède de la structure, et la première condition est de **mettre sa forme apparente d'accord avec cette structure** »",
+      "**Viollet-le-Duc, théorie du moindre effort** : « Obtenir le **plus grand vide** possible à l'aide des **pleins les plus réduits** »"
+     ]
+    },
+    {
+     "p": "La structure ne doit pas être invisible mais **enrichir l'architecture** ; la forme structurale répond à la fonction ; le choix du matériau influence la conception **dès les premières réflexions**."
+    },
+    {
+     "h": "Inventeurs et spécialités"
+    },
+    {
+     "tableau": [
+      [
+       "Nom",
+       "Spécialité"
+      ],
+      [
+       "Brunel (britannique)",
+       "Ponts suspendus métalliques, navires"
+      ],
+      [
+       "Choukhov (soviétique)",
+       "Tours et voûtes en treillis"
+      ],
+      [
+       "Freyssinet (français)",
+       "Inventeur du béton précontraint (BP)"
+      ],
+      [
+       "Nervi (italien)",
+       "Inventeur du ferro-ciment ; hangar préfabriqué 1940"
+      ],
+      [
+       "Le Ricolais",
+       "Structures tridimensionnelles"
+      ],
+      [
+       "R. B. Fuller (américain)",
+       "Structures autotendues, dômes géodésiques"
+      ],
+      [
+       "Jean Prouvé",
+       "Charpentes acier/alu, préfabrication"
+      ],
+      [
+       "Esquillan",
+       "Voûte (coque) du CNIT, Paris 1958"
+      ],
+      [
+       "Eero Saarinen",
+       "Béton organique (terminal TWA, 1962)"
+      ],
+      [
+       "Frei Otto (allemand)",
+       "Structures tendues"
+      ],
+      [
+       "Peter Rice (Ove Arup)",
+       "Ingénieur de l'architecture high-tech"
+      ]
+     ]
+    },
+    {
+     "attention": "⚠ Le support indique Brunel (1806-1589) : coquille, ce sont **1806-1859**."
+    },
+    {
+     "h": "Processus de conception structurale"
+    },
+    {
+     "list": [
+      "Le **programme architectural** fixe le concept, l'implantation, le style, les matériaux, les systèmes",
+      "Identifier critères et contraintes : **types et intensités des charges**, **cheminement des charges jusqu'au sol**",
+      "Explorer les possibilités → choisir une approche (performance, compatibilité, coût)",
+      "Proposition → modèle/prototype → tester/évaluer → affiner → plans d'exécution → communiquer"
+     ]
+    },
+    {
+     "h": "Typologies structurales (vues en cours)"
+    },
+    {
+     "list": [
+      "Portiques (2 rotules, 3 rotules, encastrés)",
+      "Arcs, voûtes, **coques**",
+      "Treillis, structures spatiales, dômes géodésiques",
+      "Structures tendues (membranes, câbles)",
+      "Exemples : Lotus Temple, Eden Project, Opéra de Pékin, Casa da Musica, Tour Maroc Telecom, salles omnisports (Témara 32×44 m, Assa 35×28 m)"
+     ]
+    },
+    {
+     "astuce": "**Largeur de reprise** d'une poutre = moitié de la portée des éléments qu'elle porte de chaque côté (+ sa largeur). Ex. du cours : L = 2 + 0,30 + 2 = **4,30 m**."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "L'enveloppe placée entre les éléments d'ossature s'appelle :",
+     "choix": [
+      "La peau",
+      "Le remplissage",
+      "Le contreventement",
+      "La toiture"
+     ],
+     "rep": 1,
+     "expl": "Entre = remplissage ; devant = peau."
+    },
+    {
+     "type": "qcm",
+     "q": "« Obtenir le plus grand vide possible à l'aide des pleins les plus réduits » est de :",
+     "choix": [
+      "Torroja",
+      "Viollet-le-Duc",
+      "Nervi",
+      "Le Corbusier"
+     ],
+     "rep": 1,
+     "expl": "Théorie du moindre effort, Entretiens sur l'Architecture."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque inventeur à sa spécialité.",
+     "paires": [
+      [
+       "Freyssinet",
+       "Béton précontraint"
+      ],
+      [
+       "Nervi",
+       "Ferro-ciment"
+      ],
+      [
+       "Fuller",
+       "Dômes géodésiques"
+      ],
+      [
+       "Frei Otto",
+       "Structures tendues"
+      ],
+      [
+       "Choukhov",
+       "Tours en treillis"
+      ]
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Pour Torroja, le projet de structure résulte surtout du calcul.",
+     "rep": false,
+     "expl": "Beaucoup plus de l'art et du bon sens ; le calcul apporte la garantie."
+    },
+    {
+     "type": "qcm",
+     "q": "La trilogie du cours est :",
+     "choix": [
+      "Forme – Force – Fonction",
+      "Béton – Acier – Bois",
+      "Plan – Coupe – Façade",
+      "Poteau – Poutre – Dalle"
+     ],
+     "rep": 0,
+     "expl": "Forme-Force-Fonction."
+    },
+    {
+     "type": "num",
+     "q": "Une poutre de 30 cm porte des dalles de 4 m de chaque côté. Largeur de reprise (m) ?",
+     "rep": 4.3,
+     "tol": 0,
+     "unite": "m",
+     "etapes": [
+      "Moitié de chaque dalle : 4/2 = 2 m",
+      "L = 2 + 0,30 + 2",
+      "= 4,30 m"
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Une construction bien conçue doit être stable, peu déformable, résistante et réalisable.",
+     "rep": true,
+     "expl": "Définition de l'objectif du cours."
+    },
+    {
+     "type": "ordre",
+     "q": "Remets dans l'ordre le processus de conception structurale.",
+     "items": [
+      "Identifier critères et contraintes",
+      "Explorer les possibilités",
+      "Choisir une approche",
+      "Développer une proposition",
+      "Modéliser / prototype",
+      "Tester et évaluer",
+      "Affiner",
+      "Produire les plans et communiquer"
+     ]
+    },
+    {
+     "type": "redaction",
+     "q": "Cite la phrase de Viollet-le-Duc sur la structure et explique-la.",
+     "corrige": "« Toute architecture possède de la structure, et la première condition qu'elle doit remplir, c'est de mettre sa forme apparente d'accord avec cette structure. » La forme visible doit exprimer honnêtement la façon dont le bâtiment porte ses charges.",
+     "motscles": [
+      "structure",
+      "forme",
+      "accord"
+     ]
+    }
+   ],
+   "video": {
+    "titre": "Structure et enveloppe",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Structure & enveloppe",
+      "sous": "Ce qui tient, ce qui protège",
+      "narration": "Un bâtiment, c'est deux choses : une structure qui le tient debout, et une enveloppe qui le protège. Comment les deux font l'architecture ? C'est tout l'objet de ce cours."
+     },
+     {
+      "type": "trois",
+      "titre": "La trilogie du cours",
+      "items": [
+       "🔷 Forme",
+       "💪 Force",
+       "🎯 Fonction"
+      ],
+      "narration": "Retiens la trilogie : forme, force, fonction. Et une bonne structure doit être stable, peu déformable, résistante, et réalisable."
+     },
+     {
+      "type": "image",
+      "titre": "L'ossature",
+      "imgs": [
+       "img/st1/linteau.jpg",
+       "img/st1/ossature.jpg"
+      ],
+      "legende": "Des poteaux, des poutres : le **squelette**",
+      "narration": "Regarde. Un linteau antique posé sur deux colonnes, et une ossature en béton d'aujourd'hui. Le principe n'a pas changé : des éléments verticaux, des éléments horizontaux. C'est le squelette du bâtiment."
+     },
+     {
+      "type": "enveloppe",
+      "titre": "Remplissage ou peau ?",
+      "narration": "Et l'enveloppe, on la met où ? Deux possibilités. Entre les poteaux et les poutres : c'est un remplissage. Ou devant l'ossature : c'est une peau, comme un mur rideau."
+     },
+     {
+      "type": "citation",
+      "titre": "Viollet-le-Duc",
+      "texte": "Obtenir le plus grand vide possible à l'aide des pleins les plus réduits.",
+      "narration": "Viollet-le-Duc appelle ça la théorie du moindre effort : le plus grand vide possible, avec le moins de matière possible. Et pour lui, la forme visible doit être d'accord avec la structure."
+     },
+     {
+      "type": "citation",
+      "titre": "Eduardo Torroja",
+      "texte": "Le calcul n'ajoute que la garantie.",
+      "narration": "L'ingénieur Torroja va plus loin : un projet de structure, c'est beaucoup plus de l'art et du bon sens que du calcul. Le calcul vérifie, c'est tout. Architecte et ingénieur, c'est un seul corps de pensée."
+     },
+     {
+      "type": "image",
+      "titre": "Les typologies",
+      "imgs": [
+       "img/st1/coques.jpg",
+       "img/st1/geodesique.jpg"
+      ],
+      "legende": "Voûtes, **coques**, treillis, **dômes géodésiques**",
+      "narration": "Les grandes familles de structures : les portiques, les arcs, les voûtes et les coques, les treillis et les dômes géodésiques, et les structures tendues."
+     },
+     {
+      "type": "image",
+      "titre": "Des exemples du cours",
+      "imgs": [
+       "img/st1/lotus.jpg",
+       "img/st1/eden.jpg"
+      ],
+      "legende": "Lotus Temple · Eden Project",
+      "narration": "Quelques exemples vus en cours. Le Lotus Temple, avec ses coques en pétales. Et l'Eden Project, avec ses dômes géodésiques."
+     },
+     {
+      "type": "image",
+      "titre": "Et encore…",
+      "imgs": [
+       "img/st1/pekin.jpg",
+       "img/st1/casa.jpg"
+      ],
+      "legende": "Opéra de Pékin · Casa da Musica",
+      "narration": "L'Opéra de Pékin, une grande coque posée sur l'eau. Et la Casa da Musica, à Porto, un volume taillé comme un bloc."
+     },
+     {
+      "type": "tableau",
+      "titre": "5 inventeurs à connaître",
+      "lignes": [
+       [
+        "Freyssinet",
+        "Béton précontraint"
+       ],
+       [
+        "Nervi",
+        "Ferro-ciment"
+       ],
+       [
+        "Fuller",
+        "Dômes géodésiques"
+       ],
+       [
+        "Frei Otto",
+        "Structures tendues"
+       ],
+       [
+        "Prouvé",
+        "Préfabrication"
+       ]
+      ],
+      "narration": "Cinq noms à retenir. Freyssinet, le béton précontraint. Nervi, le ferro-ciment. Fuller, les dômes géodésiques. Frei Otto, les structures tendues. Et Jean Prouvé, la préfabrication."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Forme – Force – Fonction",
+       "Remplissage ou peau",
+       "Moindre effort (Viollet-le-Duc)",
+       "Le calcul vérifie (Torroja)"
+      ],
+      "narration": "On résume. Forme, force, fonction. Remplissage ou peau. Le moindre effort de Viollet-le-Duc. Et pour Torroja, le calcul ne fait que vérifier."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st2",
+   "titre": "Ossature BA poteaux-poutres et détails",
+   "duree": 35,
+   "sources": [
+    "BA Ossature Poteaux-Poutres et Détails chantier p.1-46"
+   ],
+   "fiche": [
+    {
+     "h": "Composantes d'un bâtiment BA"
+    },
+    {
+     "list": [
+      "**Enveloppe, forme, remplissage** (briques, parpaings)",
+      "**Ossature BA** : poteaux, poutres, planchers (dalles)",
+      "**Fondations** : semelles, longrines",
+      "**Détails techniques** de structure et **détails d'exécution** (chantier)"
+     ]
+    },
+    {
+     "h": "Cheminement (descente) des charges"
+    },
+    {
+     "formule": "Dalle → poutres → poteaux → semelles → sol"
+    },
+    {
+     "p": "Exemple du cours : dalle BA ép. 15 cm, poutre Po2 **30×50**, poteau P3 **30×30**, semelle S1, portée **4,40 m**. Modélisation RDM de la poutre : charge répartie du mur, poids propre, force concentrée d'un poteau ; appui double A, appui simple B."
+    },
+    {
+     "h": "Les ponts (cheminement des efforts)"
+    },
+    {
+     "tableau": [
+      [
+       "Type",
+       "Éléments"
+      ],
+      [
+       "Ponts à poutres",
+       "Tablier, piles/culées, appuis, fondations"
+      ],
+      [
+       "Ponts à haubans",
+       "Tablier, haubans (tension), pylônes, fondations"
+      ],
+      [
+       "Ponts suspendus",
+       "Tablier, suspentes, câbles, pylônes, câbles de retenue, massifs d'ancrage"
+      ],
+      [
+       "Ponts en arc",
+       "Tablier, arc (compression), poteaux, reports de charge, fondations"
+      ]
+     ]
+    },
+    {
+     "h": "Fondations"
+    },
+    {
+     "list": [
+      "**Semelle isolée** sous poteau : dimensions A×B, hauteur H, aciers en nappe inférieure (ex. S1 120×120, 6T8)",
+      "**Béton de propreté** (≈ 10 cm) sous la semelle",
+      "**Semelle filante / maçonnerie en moellons** sous les murs",
+      "**Longrines** et **chaînages** reliant les poteaux"
+     ]
+    },
+    {
+     "h": "Armatures (lecture des plans)"
+    },
+    {
+     "list": [
+      "Notation **4T12** = 4 barres HA de Ø 12 mm",
+      "**Cad Ø6 e = 20** = cadres de 6 mm espacés de 20 cm (plus serrés près des nœuds, ex. e = 20 sur h = 1,50 puis e = 35)",
+      "Poteau : barres longitudinales + **cadres**, **losanges**, **épingles**",
+      "Poutre : ① aciers inférieurs (travée), ② renforts, ③ aciers de montage (haut), ④ **chapeaux** sur appuis ; cadres + étriers"
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Ø (mm)",
+       "1 barre (cm²)",
+       "Masse (kg/m)"
+      ],
+      [
+       "6",
+       "0,28",
+       "0,222"
+      ],
+      [
+       "8",
+       "0,50",
+       "0,395"
+      ],
+      [
+       "10",
+       "0,79",
+       "0,617"
+      ],
+      [
+       "12",
+       "1,13",
+       "0,888"
+      ],
+      [
+       "14",
+       "1,54",
+       "1,208"
+      ],
+      [
+       "16",
+       "2,01",
+       "1,578"
+      ],
+      [
+       "20",
+       "3,14",
+       "2,466"
+      ]
+     ]
+    },
+    {
+     "formule": "Section d'une barre = π·Ø²/4 ; n barres = n × section"
+    },
+    {
+     "h": "Planchers à hourdis (armatures des poutrelles)"
+    },
+    {
+     "tableau": [
+      [
+       "Portée (m)",
+       "Acier inférieur",
+       "Chapeau",
+       "Hourdis"
+      ],
+      [
+       "2,5 – 3,0",
+       "1T12",
+       "1T10",
+       "15+5"
+      ],
+      [
+       "3,0 – 3,5",
+       "1T12 + 1T8",
+       "1T10",
+       "15+5"
+      ],
+      [
+       "3,5 – 4,0",
+       "1T12 + 1T10",
+       "1T10",
+       "15+5"
+      ],
+      [
+       "4,0 – 4,5",
+       "1T12 + 1T12",
+       "1T10",
+       "15+5"
+      ],
+      [
+       "4,5 – 4,7",
+       "1T12 + 1T12",
+       "1T12",
+       "20+5"
+      ],
+      [
+       "4,7 – 5,2",
+       "1T14 + 1T12",
+       "1T12",
+       "20+5"
+      ]
+     ]
+    },
+    {
+     "p": "Acier de montage : **1T8**. « 15+5 » = hourdis de 15 cm + **dalle de compression** de 5 cm. Épaisseur du plancher ≈ portée de la poutrelle / 22."
+    },
+    {
+     "h": "Étapes de chantier (photos du cours)"
+    },
+    {
+     "list": [
+      "Terrassement et fouilles",
+      "Béton de propreté, ferraillage et coulage des semelles",
+      "Murs de soutènement / voiles du sous-sol, poteaux (coffrages)",
+      "Coffrage et étaiement des planchers, poutrelles + hourdis, ferraillage, coulage",
+      "Élévation des étages (ossature)",
+      "Maçonnerie de remplissage (briques)",
+      "Enduits puis finitions de façade"
+     ]
+    }
+   ],
+   "exercices": [
+    {
+     "type": "ordre",
+     "q": "Remets dans l'ordre la descente des charges.",
+     "items": [
+      "Dalle",
+      "Poutres",
+      "Poteaux",
+      "Semelles",
+      "Sol"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Section d'acier de 4T12 (cm², arrondi 0,01) ?",
+     "rep": 4.52,
+     "tol": 0.01,
+     "unite": "cm²",
+     "etapes": [
+      "1 barre Ø12 : π × 1,2²/4 = 1,131 cm²",
+      "4 barres : 4 × 1,131",
+      "≈ 4,52 cm²"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Section d'acier de 3T10 (cm², arrondi 0,01) ?",
+     "rep": 2.36,
+     "tol": 0.01,
+     "unite": "cm²",
+     "etapes": [
+      "1 Ø10 = π × 1²/4 = 0,785 cm²",
+      "3 × 0,785",
+      "≈ 2,36 cm²"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Masse de 6 barres T12 de 4 m (kg, arrondi 0,1) ? (T12 = 0,888 kg/m)",
+     "rep": 21.3,
+     "tol": 0.1,
+     "unite": "kg",
+     "etapes": [
+      "Longueur totale = 6 × 4 = 24 m",
+      "Masse = 24 × 0,888",
+      "≈ 21,3 kg"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "« Cad Ø6 e = 20 » signifie :",
+     "choix": [
+      "6 cadres de 20 mm",
+      "Cadres de 6 mm espacés de 20 cm",
+      "Un poteau de 6×20",
+      "6 barres de 20 cm"
+     ],
+     "rep": 1,
+     "expl": "Diamètre 6 mm, espacement 20 cm."
+    },
+    {
+     "type": "qcm",
+     "q": "Une poutrelle de 4,2 m de portée nécessite (tableau du cours) :",
+     "choix": [
+      "1T12 et hourdis 15+5",
+      "1T12 + 1T12 et hourdis 15+5",
+      "1T14 + 1T12 et hourdis 20+5",
+      "1T8"
+     ],
+     "rep": 1,
+     "expl": "Portée 4,0 – 4,5 m."
+    },
+    {
+     "type": "vf",
+     "q": "Dans un pont suspendu, les câbles travaillent en compression.",
+     "rep": false,
+     "expl": "Les câbles et suspentes sont en tension (traction)."
+    },
+    {
+     "type": "vf",
+     "q": "Dans un pont en arc, l'arc travaille principalement en compression.",
+     "rep": true,
+     "expl": "L'arc reporte les charges vers les fondations en compression."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque type de pont à son élément caractéristique.",
+     "paires": [
+      [
+       "Pont à haubans",
+       "Haubans reliés aux pylônes"
+      ],
+      [
+       "Pont suspendu",
+       "Câbles + suspentes + massifs d'ancrage"
+      ],
+      [
+       "Pont en arc",
+       "Arc et reports de charge"
+      ],
+      [
+       "Pont à poutres",
+       "Tablier sur piles et culées"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Dans « hourdis 15+5 », le 5 désigne :",
+     "choix": [
+      "5 poutrelles",
+      "La dalle de compression de 5 cm",
+      "5 barres",
+      "L'espacement en cm"
+     ],
+     "rep": 1,
+     "expl": "15 cm de hourdis + 5 cm de dalle de compression."
+    },
+    {
+     "type": "ordre",
+     "q": "Remets dans l'ordre les étapes du chantier.",
+     "items": [
+      "Terrassement et fouilles",
+      "Semelles (propreté, ferraillage, coulage)",
+      "Poteaux et voiles du sous-sol",
+      "Planchers (coffrage, hourdis, coulage)",
+      "Élévation des étages",
+      "Maçonnerie de remplissage",
+      "Enduits et finitions"
+     ]
+    }
+   ],
+   "video": {
+    "titre": "L'ossature en béton armé",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "L'ossature en béton armé",
+      "sous": "Des fondations aux finitions",
+      "narration": "Comment on construit un immeuble en béton armé ? On va suivre le chemin des charges, puis le chantier, étape par étape."
+     },
+     {
+      "type": "image",
+      "titre": "L'immeuble du cours",
+      "img": "img/st2/batiment3d.jpg",
+      "legende": "Dalle **15 cm** · poutre **30 × 50** · poteau **30 × 30**",
+      "narration": "Voici l'exemple du cours. Une dalle de quinze centimètres, des poutres de trente sur cinquante, des poteaux de trente sur trente, posés sur des semelles."
+     },
+     {
+      "type": "descente",
+      "titre": "Le chemin des charges",
+      "narration": "Les charges suivent toujours le même chemin. La dalle porte sur les poutres. Les poutres reportent sur les poteaux. Les poteaux descendent sur les semelles. Et les semelles transmettent tout au sol."
+     },
+     {
+      "type": "ponts",
+      "titre": "4 types de ponts",
+      "narration": "Pareil pour les ponts. Le pont à poutres repose sur des piles. Le pont à haubans est tenu par des câbles tendus vers les pylônes. Le pont suspendu a des câbles porteurs et des suspentes. Et le pont en arc travaille en compression."
+     },
+     {
+      "type": "ferraillage",
+      "titre": "Lire un ferraillage",
+      "narration": "Sur un plan, quatre T douze, ça veut dire quatre barres de douze millimètres. Les cadres de six, espacés de vingt centimètres, tiennent les barres, et on les serre près des nœuds. Dans une poutre : les aciers du bas en travée, les aciers de montage en haut, et des chapeaux sur les appuis."
+     },
+     {
+      "type": "image",
+      "titre": "Le chantier : en bas",
+      "imgs": [
+       "img/st2/terrassement.jpg",
+       "img/st2/planchers.jpg"
+      ],
+      "legende": "Terrassement, semelles → coffrage, étais, poutrelles",
+      "narration": "Maintenant, le vrai chantier. D'abord le terrassement et les semelles. Puis les poteaux et les voiles du sous-sol. Ensuite les planchers : coffrage, étais, poutrelles et hourdis."
+     },
+     {
+      "type": "image",
+      "titre": "Le chantier : en haut",
+      "imgs": [
+       "img/st2/briques.jpg",
+       "img/st2/fini.jpg"
+      ],
+      "legende": "Remplissage en briques → enduits et finitions",
+      "narration": "On monte les étages. On remplit entre les poteaux avec des briques. Et on termine par les enduits. L'ossature disparaît derrière, mais c'est elle qui porte tout."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Dalle → poutre → poteau → semelle → sol",
+       "4T12 = 4 barres de 12 mm",
+       "Cadres Ø6 tous les 20 cm",
+       "Haubans = tension ; arc = compression"
+      ],
+      "narration": "On résume. La descente des charges, de la dalle jusqu'au sol. Quatre T douze, quatre barres de douze. Des cadres de six tous les vingt centimètres. Et pour les ponts : les haubans tirent, l'arc comprime."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st3",
+   "titre": "Conception parasismique",
+   "duree": 40,
+   "sources": [
+    "conception parasismique p.1-84"
+   ],
+   "fiche": [
+    {
+     "h": "Dommages selon l'intensité (ossature BA sans conception sismique)"
+    },
+    {
+     "tableau": [
+      [
+       "Intensité (EMS) / Magnitude (Richter)",
+       "Dommages"
+      ],
+      [
+       "VI-VII / M = 4,5",
+       "Dégâts **locaux, non structurels** : structure intacte, remplissages légèrement fissurés"
+      ],
+      [
+       "VIII-IX / M = 6,0",
+       "Séisme **destructeur** : dommages structuraux **locaux**, remplissages détruits localement"
+      ],
+      [
+       "X / M = 7,0",
+       "**Gravement destructeur** : poteaux et poutres sévèrement endommagés, effondrements"
+      ]
+     ]
+    },
+    {
+     "h": "Séismes au Maroc"
+    },
+    {
+     "list": [
+      "**Agadir**, 29 février **1960** (Mw 6) : liquéfaction des remblais du port",
+      "**Al Hoceima**, 24 février **2004** (Mw 6,3)",
+      "**Méditerranée**, 25 janvier **2016** (Mw 6,3)",
+      "**Al Haouz**, 8 septembre **2023** (Mw 6,7 à 6,9)",
+      "Zones sismiques : coefficient d'accélération 0,04 g (zone 0) → 0,18 g (zone 4)",
+      "Règlement : **RPS 2011**"
+     ]
+    },
+    {
+     "h": "Types de dommages"
+    },
+    {
+     "list": [
+      "**Murs de remplissage** : les plus touchés ; fissures obliques en **X** (cisaillement), fissures aux angles des ouvertures, sous/au-dessus des fenêtres",
+      "**Poteaux** : plus endommagés que les poutres (poutres plus rigides grâce aux planchers) ; dommages concentrés **aux extrémités**, surtout **en tête**",
+      "**Nœuds poteaux-poutres** : cisaillement + pression verticale + flexion → fissures obliques ou croisées, **plastification des nœuds**",
+      "**Rez-de-chaussée** : plus endommagé (faible rigidité, grands espaces ouverts) → **étage souple**"
+     ]
+    },
+    {
+     "h": "Forme et disposition des bâtiments"
+    },
+    {
+     "p": "**La conception parasismique commence dès le choix de la forme.** Les formes **irrégulières** (en plan : L, triangle, dissymétrie ; en élévation : retraits) souffrent beaucoup plus → **torsion** et majoration des efforts. Ex. Taiwan 1999 : mêmes matériaux, seule la conception différait."
+    },
+    {
+     "h": "Contreventement"
+    },
+    {
+     "tableau": [
+      [
+       "Système",
+       "Caractéristique"
+      ],
+      [
+       "Portique (cadre BA)",
+       "Souple, ductile"
+      ],
+      [
+       "Voiles",
+       "Bonne reprise des efforts, **faible déformabilité** ; voiles **symétriques** par rapport au centre des masses, régularité en élévation"
+      ],
+      [
+       "Mixte portique-voiles",
+       "Combine les deux"
+      ],
+      [
+       "Noyau / tube",
+       "Noyau central rigide (cages d'escalier, ascenseurs)"
+      ]
+     ]
+    },
+    {
+     "attention": "Absence de contreventement → effondrement en **« mille-feuilles »** des planchers (Cariaco, Venezuela 1997)."
+    },
+    {
+     "h": "Les 4 paramètres de la rigidité (raideur)"
+    },
+    {
+     "list": [
+      "**Nature des liaisons** : un encastrement est plus raide qu'une articulation (flèche plus faible)",
+      "**Matériau** : la raideur croît avec le module E",
+      "**Inertie des sections** : la raideur croît selon le **cube** de la dimension (h³)",
+      "**Longueur / hauteur** des éléments : la raideur **décroît selon le cube** de la longueur"
+     ]
+    },
+    {
+     "h": "Recommandations de conception"
+    },
+    {
+     "list": [
+      "Éviter les **rez-de-chaussée flexibles** et les **étages supérieurs flexibles**",
+      "Éviter les **discontinuités** de stabilisation et les **sauts de rigidité**",
+      "Soigner le **remplissage** des cadres (maçonnerie rigide mais fragile)",
+      "**Décomposer les formes complexes en formes simples** par des **joints** plans (sans décrochement)",
+      "Formes simples (cercle, carré, rectangle), contreventements **symétriques** dans 2 directions perpendiculaires, **masses régulières**",
+      "Attention aux **sols sableux/argileux** saturés : **liquéfaction**",
+      "Éviter l'**entrechoquement** de bâtiments adjacents de hauteurs différentes (joint sismique)"
+     ]
+    },
+    {
+     "p": "Ces règles ne freinent pas la création : porte-à-faux, transparence et décrochements sont possibles s'ils sont pensés **dès la conception** par architecte et ingénieur ensemble."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Le séisme d'Al Haouz a eu lieu le :",
+     "choix": [
+      "29 février 1960",
+      "24 février 2004",
+      "8 septembre 2023",
+      "25 janvier 2016"
+     ],
+     "rep": 2,
+     "expl": "Mw 6,7 à 6,9."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque séisme à sa date.",
+     "paires": [
+      [
+       "Agadir",
+       "1960"
+      ],
+      [
+       "Al Hoceima",
+       "2004"
+      ],
+      [
+       "Méditerranée",
+       "2016"
+      ],
+      [
+       "Al Haouz",
+       "2023"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Une fissure en X dans un mur de remplissage traduit :",
+     "choix": [
+      "De la traction pure",
+      "Du cisaillement",
+      "De la torsion",
+      "Un tassement"
+     ],
+     "rep": 1,
+     "expl": "Fissures obliques croisées = cisaillement."
+    },
+    {
+     "type": "vf",
+     "q": "Dans un portique BA, les poteaux sont souvent plus endommagés que les poutres.",
+     "rep": true,
+     "expl": "Les poutres sont plus rigides (planchers)."
+    },
+    {
+     "type": "vf",
+     "q": "Les dommages aux poteaux sont plus intenses à leur partie inférieure.",
+     "rep": false,
+     "expl": "Concentrés aux extrémités, plus intenses en partie supérieure."
+    },
+    {
+     "type": "qcm",
+     "q": "Un rez-de-chaussée commercial très ouvert sous des étages en maçonnerie crée :",
+     "choix": [
+      "Un étage souple",
+      "Un joint sismique",
+      "Un voile",
+      "Un noyau"
+     ],
+     "rep": 0,
+     "expl": "Faible rigidité au RDC → mécanisme de colonnes dangereux."
+    },
+    {
+     "type": "num",
+     "q": "La raideur varie selon le cube de la longueur. Si la hauteur d'un poteau double, sa raideur est divisée par :",
+     "rep": 8,
+     "tol": 0,
+     "unite": "",
+     "etapes": [
+      "Raideur ∝ 1/L³",
+      "(2L)³ = 8 L³",
+      "Raideur divisée par 8"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "La raideur croît selon le cube de la dimension de la section. Si la hauteur de section passe de 30 à 45 cm, la raideur est multipliée par (arrondi 0,01) :",
+     "rep": 3.38,
+     "tol": 0.01,
+     "unite": "",
+     "etapes": [
+      "Rapport = (45/30)³",
+      "= 1,5³",
+      "≈ 3,38"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Pour un bâtiment en L, la meilleure solution est :",
+     "choix": [
+      "Ajouter des étages",
+      "Le découper en 2 rectangles par un joint sismique",
+      "Supprimer les voiles",
+      "Ouvrir le rez-de-chaussée"
+     ],
+     "rep": 1,
+     "expl": "Décomposer les formes complexes en formes simples par des joints."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque paramètre à son effet sur la raideur.",
+     "paires": [
+      [
+       "Encastrement vs articulation",
+       "Encastrement plus raide"
+      ],
+      [
+       "Module E",
+       "Raideur croît avec E"
+      ],
+      [
+       "Inertie de la section",
+       "Croît selon le cube de la dimension"
+      ],
+      [
+       "Longueur de l'élément",
+       "Décroît selon le cube"
+      ]
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Les voiles doivent être placés symétriquement par rapport au centre des masses.",
+     "rep": true,
+     "expl": "Pour éviter la torsion."
+    },
+    {
+     "type": "qcm",
+     "q": "La liquéfaction concerne surtout :",
+     "choix": [
+      "Les sols rocheux secs",
+      "Les sols sableux saturés d'eau",
+      "Les toitures",
+      "Les poutres en acier"
+     ],
+     "rep": 1,
+     "expl": "Ex. remblais du port d'Agadir, 1960."
+    },
+    {
+     "type": "redaction",
+     "q": "Donne 4 recommandations de conception parasismique.",
+     "corrige": "Formes simples et régulières ; contreventements symétriques dans deux directions ; éviter rez-de-chaussée et étages flexibles ; éviter les sauts de rigidité et discontinuités ; joints sismiques pour découper les formes complexes ; répartition régulière des masses ; soigner le remplissage ; tenir compte de la liquéfaction.",
+     "motscles": [
+      "simple",
+      "symétrique",
+      "joint",
+      "rigidité"
+     ]
+    }
+   ],
+   "video": {
+    "titre": "Construire face aux séismes",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Conception parasismique",
+      "sous": "Concevoir pour que ça tienne",
+      "narration": "Le Maroc est un pays sismique. Agadir, Al Hoceima, Al Haouz. La bonne nouvelle : beaucoup de choses se jouent dès l'esquisse, sur ta planche."
+     },
+     {
+      "type": "frise",
+      "titre": "Séismes au Maroc",
+      "items": [
+       [
+        "1960",
+        "Agadir · Mw 6"
+       ],
+       [
+        "2004",
+        "Al Hoceima · Mw 6,3"
+       ],
+       [
+        "2016",
+        "Méditerranée · Mw 6,3"
+       ],
+       [
+        "2023",
+        "Al Haouz · Mw 6,7–6,9"
+       ]
+      ],
+      "narration": "Quatre dates. Agadir en 1960. Al Hoceima en 2004. La Méditerranée en 2016. Et Al Haouz, le 8 septembre 2023."
+     },
+     {
+      "type": "image",
+      "titre": "Même qualité, destin différent",
+      "img": "img/st3/taiwan.jpg",
+      "legende": "Taïwan, 1999 : seule la **conception** différait",
+      "narration": "Regarde cette photo de Taïwan, en 1999. Ces immeubles avaient la même qualité de matériaux et de construction. Seule la conception architecturale et structurelle était différente. Certains sont restés debout, d'autres non. La conception, c'est toi."
+     },
+     {
+      "type": "seisme",
+      "titre": "Où apparaissent les dommages ?",
+      "narration": "Quand le sol bouge, le bâtiment oscille. Les murs de remplissage se fissurent en X : c'est du cisaillement. Les poteaux souffrent plus que les poutres, surtout en tête. Et les nœuds se plastifient."
+     },
+     {
+      "type": "image",
+      "titre": "Les nœuds qui cèdent",
+      "img": "img/st3/noeuds.jpg",
+      "legende": "Plastification des **nœuds** poteaux-poutres",
+      "narration": "Ici, tu vois les nœuds entre poteaux et poutres qui se plastifient sous l'effet du basculement de la dalle."
+     },
+     {
+      "type": "etagesouple",
+      "titre": "Le piège de l'étage souple",
+      "narration": "Le grand piège : l'étage souple. Un rez-de-chaussée très ouvert, des étages rigides au-dessus. Toute la déformation se concentre en bas."
+     },
+     {
+      "type": "image",
+      "titre": "L'étage souple en vrai",
+      "imgs": [
+       "img/st3/etage_souple.jpg",
+       "img/st3/effondre.jpg"
+      ],
+      "legende": "Commerces ouverts en bas = **danger**",
+      "narration": "Et en vrai, ça donne ça. Des commerces grands ouverts au rez-de-chaussée, des étages pleins au-dessus. Au séisme, le rez-de-chaussée cède, et le bâtiment bascule."
+     },
+     {
+      "type": "formesplan",
+      "titre": "Formes simples + joints",
+      "narration": "Ça commence dès le choix de la forme. Une forme en L se tord. On la découpe en rectangles simples, avec un joint sismique. Et les contreventements doivent être symétriques, dans les deux directions."
+     },
+     {
+      "type": "rigidite",
+      "titre": "4 paramètres de la rigidité",
+      "narration": "La raideur dépend de quatre choses : les liaisons, le matériau avec son module E, l'inertie de la section, qui joue au cube, et la longueur, qui joue aussi au cube, mais à l'envers. Un poteau deux fois plus haut est huit fois moins raide."
+     },
+     {
+      "type": "image",
+      "titre": "Attention au sol",
+      "imgs": [
+       "img/st3/liquefaction.jpg",
+       "img/st3/sol.jpg"
+      ],
+      "legende": "Sol sableux gorgé d'eau : **liquéfaction**",
+      "narration": "Et attention au sol. Un sol sableux, gorgé d'eau, peut se liquéfier pendant un séisme. Le bâtiment s'enfonce ou bascule, même s'il est bien construit."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Remplissage : fissures en X",
+       "Poteaux touchés en tête",
+       "Pas d'étage souple",
+       "Formes simples + joints",
+       "Rigidité au cube de h"
+      ],
+      "narration": "On résume. Fissures en X dans les remplissages. Poteaux touchés en tête. Jamais d'étage souple. Des formes simples avec des joints. Et la rigidité qui chute au cube de la hauteur."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st4",
+   "titre": "Étude de cas : aérogare de Marrakech-Ménara",
+   "duree": 15,
+   "sources": [
+    "Cours N°7 AEROGARE MARRAKECH STRUCTURE 2017"
+   ],
+   "fiche": [
+    {
+     "h": "Contexte"
+    },
+    {
+     "list": [
+      "**2e plate-forme aéroportuaire** du Royaume, plus de **3,5 millions** de passagers, **620 ha**, à moins de **3 km** du centre",
+      "Extension et mise à niveau par l'**ONDA** : croissance du trafic + normes internationales (sûreté, sécurité, qualité)",
+      "Extension achevée en **mai 2008** : aérogare de **20 000 m² → 35 000 m²**",
+      "Contraintes : urbanisation des terrains voisins, nuisances, enclavement"
+     ]
+    },
+    {
+     "h": "Extension du Terminal 1"
+    },
+    {
+     "list": [
+      "Architectes : **Abdellah El Ghrari (AGA Architecture)** et **CR Architecture (Costantini et Regembal)**",
+      "Conception en **15 jours**, exécution en **moins d'un an** (au lieu de 3-4 ans)",
+      "Entreprise : **TGCC** (pilotage et coordination) ; 180 à 420 ouvriers",
+      "Emprise : ancien parking de **15 000 m²** ; dimensions **168 m × 48 m × 12,8 m** ; terrassement 1,80 à 2,20 m",
+      "Structure **verticale en BA tramée à 12 m** ; structure **horizontale métallique** (pour les délais)",
+      "Habillage en **Alucobond blanc** : 2 tôles d'alu de 0,5 mm + noyau minéral ou polyéthylène (2 à 6 mm), léger, stable, flexible",
+      "Façade principale : **24 alvéoles de 12 m × 6 m** vitrées et sérigraphiées ; hall en plâtre traditionnel ; jeu d'ombres et de lumières",
+      "Coût hors équipements : **240 M DH**"
+     ]
+    },
+    {
+     "h": "Projet Terminal 2"
+    },
+    {
+     "p": "Grande **structure métallique spatiale** (treillis) portée par des poteaux arborescents, **coupole vitrée** et **panneaux perforés à motifs géométriques** marocains."
+    },
+    {
+     "astuce": "Cas typique du principe **« enveloppe devant l'ossature » (peau)** : l'Alucobond et les panneaux perforés habillent la structure."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "La trame de la structure verticale en BA du T1 est de :",
+     "choix": [
+      "6 m",
+      "8 m",
+      "12 m",
+      "24 m"
+     ],
+     "rep": 2,
+     "expl": "Structure BA tramée à 12 m."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi la partie horizontale est-elle en métal ?",
+     "choix": [
+      "Pour l'acoustique",
+      "Pour les délais de livraison",
+      "Pour le séisme uniquement",
+      "Pour le prix"
+     ],
+     "rep": 1,
+     "expl": "Structure métallique pour les délais."
+    },
+    {
+     "type": "num",
+     "q": "Surface au sol de l'extension 168 m × 48 m (m²) ?",
+     "rep": 8064,
+     "tol": 0,
+     "unite": "m²",
+     "etapes": [
+      "S = 168 × 48",
+      "= 8 064 m²"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "L'aérogare passe de 20 000 à 35 000 m². Augmentation en % ?",
+     "rep": 75,
+     "tol": 0,
+     "unite": "%",
+     "etapes": [
+      "(35 000 − 20 000) / 20 000 × 100",
+      "= 15 000 / 20 000 × 100",
+      "= 75 %"
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "L'Alucobond est un panneau composite de deux tôles d'aluminium avec un noyau.",
+     "rep": true,
+     "expl": "Tôles de 0,5 mm + noyau minéral ou polyéthylène."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle entreprise marocaine a piloté le chantier ?",
+     "choix": [
+      "ONDA",
+      "TGCC",
+      "OCP",
+      "ONCF"
+     ],
+     "rep": 1,
+     "expl": "TGCC = maître d'œuvre d'exécution ; ONDA = maître d'ouvrage."
+    },
+    {
+     "type": "vf",
+     "q": "L'extension du T1 a été réalisée en moins d'un an.",
+     "rep": true,
+     "expl": "Au lieu de 3 à 4 ans pour une aérogare classique."
+    }
+   ],
+   "video": {
+    "titre": "L'aérogare de Marrakech",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "L'aérogare de Marrakech",
+      "sous": "Un cas concret marocain",
+      "narration": "Un cas concret, chez nous : l'extension de l'aérogare de Marrakech-Ménara."
+     },
+     {
+      "type": "chiffres",
+      "titre": "En chiffres",
+      "items": [
+       [
+        "3,5 M",
+        "passagers"
+       ],
+       [
+        "20 000 → 35 000 m²",
+        "en 2008"
+       ],
+       [
+        "168 × 48 × 12,8 m",
+        "extension T1"
+       ],
+       [
+        "240 M DH",
+        "coût"
+       ]
+      ],
+      "narration": "C'est la deuxième plateforme aéroportuaire du royaume, avec plus de trois millions et demi de passagers. L'aérogare passe de vingt mille à trente-cinq mille mètres carrés. L'extension fait cent soixante-huit mètres sur quarante-huit, et douze mètres quatre-vingts de haut."
+     },
+     {
+      "type": "image",
+      "titre": "Le chantier",
+      "imgs": [
+       "img/st4/charpente.jpg",
+       "img/st4/chantier.jpg"
+      ],
+      "legende": "Béton en vertical, **métal** en horizontal",
+      "narration": "Le choix malin : la partie verticale est en béton armé, tramée tous les douze mètres. La toiture est métallique, pour aller vite. Quinze jours de conception, moins d'un an de chantier."
+     },
+     {
+      "type": "image",
+      "titre": "La peau",
+      "imgs": [
+       "img/st4/interieur.jpg",
+       "img/st4/alveoles.jpg"
+      ],
+      "legende": "**24 alvéoles** vitrées de 12 × 6 m",
+      "narration": "L'enveloppe, c'est de l'Alucobond blanc, un panneau composite léger : deux tôles d'aluminium avec un noyau. La façade compte vingt-quatre alvéoles vitrées de douze mètres sur six. Regarde le jeu d'ombre et de lumière. C'est une peau, placée devant l'ossature."
+     },
+     {
+      "type": "image",
+      "titre": "Le Terminal 2",
+      "imgs": [
+       "img/st4/t2_nuit.jpg",
+       "img/st4/t2_facade.jpg"
+      ],
+      "legende": "Le projet **Terminal 2**",
+      "narration": "Et voici le projet du Terminal 2, avec sa façade ajourée."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "ONDA (maître d'ouvrage), TGCC (chantier)",
+       "Béton trame 12 m + toiture métal",
+       "Alucobond = une peau",
+       "Moins d'un an de travaux"
+      ],
+      "narration": "On résume. L'ONDA comme maître d'ouvrage, la TGCC sur le chantier. Du béton tramé à douze mètres, une toiture en métal. L'Alucobond comme peau. Et moins d'un an de travaux."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st5",
+   "titre": "Le règlement parasismique RPS 2000 (version 2011)",
+   "duree": 35,
+   "sources": [
+    "Cours N°3 RPS2000 Version 2011, chap. II à VI"
+   ],
+   "fiche": [
+    {
+     "h": "Objectifs et performance"
+    },
+    {
+     "list": [
+      "**Sécurité du public** pendant un séisme",
+      "**Protection des biens** matériels",
+      "**Continuité** des services de base"
+     ]
+    },
+    {
+     "p": "Séisme de calcul : probabilité de dépassement de **10 % en 50 ans** (durée de vie utile), soit une **période de retour de 475 ans**."
+    },
+    {
+     "tableau": [
+      [
+       "Niveau",
+       "Séisme",
+       "Comportement attendu"
+      ],
+      [
+       "**PS1**",
+       "Faible",
+       "Dommages **négligeables**, fonctionnalité intacte"
+      ],
+      [
+       "**PS2**",
+       "Modéré",
+       "Dommages **économiquement réparables**, sans renforcement"
+      ],
+      [
+       "**PS3**",
+       "Violent",
+       "Dommages importants **sans effondrement**"
+      ]
+     ]
+    },
+    {
+     "p": "**Philosophie** : séisme faible → **rigidité** (limiter les déformations) ; moyen → rigidité + **résistance** (rester élastique) ; violent → rigidité + résistance + **ductilité** (absorber l'énergie par grandes déformations inélastiques, sans s'effondrer)."
+    },
+    {
+     "h": "Classes de bâtiments et coefficient d'importance I"
+    },
+    {
+     "tableau": [
+      [
+       "Classe",
+       "Exemples",
+       "I"
+      ],
+      [
+       "**I** : importance vitale",
+       "Protection civile, hôpitaux, cliniques, centres de décision, châteaux d'eau, centrales, police, stockage à haut risque",
+       "**1,3**"
+      ],
+      [
+       "**II** : grand public",
+       "Écoles, universités, musées, salles de sport, mosquées, salles de plus de **300 personnes**, centres commerciaux",
+       "**1,2**"
+      ],
+      [
+       "**III** : ordinaires",
+       "Habitation, bureaux, commerce",
+       "**1,0**"
+      ]
+     ]
+    },
+    {
+     "h": "Régularité structurale"
+    },
+    {
+     "list": [
+      "**En plan** : forme simple (rectangle), masses et rigidités symétriques selon 2 directions orthogonales",
+      "Saillies ou rentrants : **a + b ≤ 0,25 B**",
+      "Excentricité centre de masse / centre de rigidité ≤ 0,20 × √(raideur de torsion / raideur de translation)",
+      "Élancement en plan : **L / B ≤ 3,5**"
+     ]
+    },
+    {
+     "list": [
+      "**En élévation** : variation de rigidité et de masse entre 2 étages **≤ 30 %**",
+      "Rétrécissement : saillie ≤ **15 %** par niveau, retrait global ≤ **25 %**",
+      "Élargissement : ≤ **10 %** par niveau, débordement global ≤ **25 %**",
+      "Hauteur totale ≤ **4 ×** la plus petite dimension de la base",
+      "Pas de **décalage** des éléments verticaux : trajet des forces **continu**",
+      "Résistance au cisaillement d'un niveau ≥ **80 %** de celle du niveau supérieur"
+     ]
+    },
+    {
+     "h": "Ductilité et facteur de comportement K"
+    },
+    {
+     "p": "Trois niveaux : **ND1** (faible, réponse élastique), **ND2** (moyenne), **ND3** (élevée, grande dissipation). Le facteur **K** réduit la force sismique selon la capacité à dissiper l'énergie."
+    },
+    {
+     "tableau": [
+      [
+       "Système de contreventement",
+       "ND1",
+       "ND2",
+       "ND3"
+      ],
+      [
+       "Portiques en béton armé",
+       "2",
+       "3,5",
+       "5"
+      ],
+      [
+       "Voiles et portiques",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "Voiles",
+       "1,4",
+       "2,1",
+       "2,8"
+      ],
+      [
+       "Voiles couplés",
+       "1,8",
+       "2,5",
+       "3,5"
+      ],
+      [
+       "Acier : portique à nœuds rigides",
+       "3",
+       "4,5",
+       "6"
+      ],
+      [
+       "Acier : ossature contreventée",
+       "2",
+       "3",
+       "4"
+      ]
+     ]
+    },
+    {
+     "astuce": "Si plusieurs systèmes de contreventement travaillent dans la même direction, on retient la **plus faible** valeur de K."
+    },
+    {
+     "h": "Règles de base de conception"
+    },
+    {
+     "list": [
+      "Béton : résistance à la compression **> 22 MPa** ; acier **haute adhérence**, fy ≤ **500 MPa**, coefficient **1,15**",
+      "Séisme et vent **ne sont pas cumulés**",
+      "**Classes I et II interdites** près des failles ; classe III à **120 m** minimum de part et d'autre, avec une protection **1,5 fois** plus élevée",
+      "Études de sol **obligatoires** ; attention aux remblais, nappes (**liquéfaction**), glissements",
+      "Fondations **homogènes et rigides** (radier, semelles filantes croisées, semelles liées par **longrines** dans les 2 sens)",
+      "La rupture doit se produire **dans la structure, pas dans les fondations**",
+      "Formes en **H, L, T, U, Z** : découper par des **joints sismiques**",
+      "Joint obligatoire si hauteurs ou masses diffèrent de plus de **15 %**"
+     ]
+    },
+    {
+     "formule": "Largeur de joint ≥ a · H2 (H2 = hauteur du bloc le moins haut ; a = 0,003 béton, 0,005 acier) et ≥ 50 mm"
+    },
+    {
+     "h": "Données sismiques et effort sismique"
+    },
+    {
+     "p": "Maroc : zone de **collision** des plaques **africaine et eurasienne** (faille Açores-Gibraltar : séisme de **1755**, magnitude 9, tsunami ; mer d'Alboran : séisme de **1522**). Deux cartes de zonage (**Amax** et **Vmax**), chacune en **5 zones (0 à 4)**."
+    },
+    {
+     "tableau": [
+      [
+       "Zone Zv",
+       "0",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "Coefficient de vitesse v",
+       "0",
+       "0,07",
+       "0,10",
+       "0,13",
+       "0,17"
+      ]
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Site",
+       "Nature du sol",
+       "S"
+      ],
+      [
+       "S1",
+       "Rocher ; sols fermes < 30 m",
+       "1"
+      ],
+      [
+       "S2",
+       "Sols fermes ≥ 30 m ; meubles < 30 m",
+       "1,2"
+      ],
+      [
+       "S3",
+       "Sols meubles ≥ 15 m ; mous < 10 m",
+       "1,4"
+      ],
+      [
+       "S4",
+       "Sols mous ≥ 10 m",
+       "1,8"
+      ],
+      [
+       "S5",
+       "Conditions spéciales",
+       "spécialiste"
+      ]
+     ]
+    },
+    {
+     "p": "Faute d'information sur le sol, on adopte **S2**. Méthode **statique équivalente** si le bâtiment est **régulier**, **H ≤ 60 m** et **T ≤ 2 s**."
+    },
+    {
+     "formule": "V = v · S · D · I · W / K    avec    W = G + ψ·Q"
+    },
+    {
+     "tableau": [
+      [
+       "Usage",
+       "ψ"
+      ],
+      [
+       "Habitation, administratif",
+       "0,20"
+      ],
+      [
+       "Utilisation périodique (expositions, fêtes)",
+       "0,30"
+      ],
+      [
+       "Restaurants, salles de classe",
+       "0,40"
+      ],
+      [
+       "Charge de longue durée (entrepôts, bibliothèques, silos)",
+       "1,00"
+      ]
+     ]
+    },
+    {
+     "formule": "Période (portiques BA) : T = 0,075 · H^(3/4) · Force au sommet : Ft = 0 si T ≤ 0,7 s, sinon Ft = 0,07 · T · V · Répartition : Fn = (V − Ft) · Wn·hn / Σ Wi·hi"
+    },
+    {
+     "attention": "Le document mélange les noms « RPS 2000 », « RPS 2002 » et « RPS 2008 » (même règlement, versions successives ; version 2011). Et il écrit que la classe III regroupe ce qui n'appartient pas « à la classe 1 » : lire « aux classes **I et II** »."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Le séisme de calcul du RPS correspond à une probabilité de dépassement de :",
+     "choix": [
+      "2 % en 50 ans",
+      "10 % en 50 ans (retour 475 ans)",
+      "50 % en 10 ans",
+      "10 % en 100 ans"
+     ],
+     "rep": 1,
+     "expl": "Durée de vie utile 50 ans, période de retour 475 ans."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque niveau de performance à son comportement.",
+     "paires": [
+      [
+       "PS1",
+       "Dommages négligeables"
+      ],
+      [
+       "PS2",
+       "Dommages économiquement réparables"
+      ],
+      [
+       "PS3",
+       "Dommages importants sans effondrement"
+      ]
+     ]
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque bâtiment à sa classe RPS.",
+     "paires": [
+      [
+       "Hôpital",
+       "Classe I"
+      ],
+      [
+       "École",
+       "Classe II"
+      ],
+      [
+       "Immeuble d'habitation",
+       "Classe III"
+      ],
+      [
+       "Caserne de protection civile",
+       "Classe I"
+      ]
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Bâtiment rectangulaire de 42 m × 12 m. Calcule l'élancement en plan L/B.",
+     "rep": 3.5,
+     "tol": 0.01,
+     "unite": "",
+     "etapes": [
+      "L/B = 42 / 12",
+      "= 3,5",
+      "Limite RPS : L/B ≤ 3,5 → tout juste régulier"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Côté B = 20 m. Quelle est la somme maximale a + b des saillies pour rester régulier en plan (m) ?",
+     "rep": 5,
+     "tol": 0,
+     "unite": "m",
+     "etapes": [
+      "a + b ≤ 0,25 B",
+      "= 0,25 × 20",
+      "= 5 m"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Deux blocs en béton : le moins haut mesure H2 = 12 m. Quelle largeur minimale de joint retenir (mm) ?",
+     "rep": 50,
+     "tol": 0,
+     "unite": "mm",
+     "etapes": [
+      "a · H2 = 0,003 × 12 = 0,036 m = 36 mm",
+      "Mais la largeur minimale est 50 mm",
+      "On retient 50 mm"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Immeuble d'habitation : G = 8 000 kN, Q = 2 000 kN. Calcule W = G + ψQ (kN).",
+     "rep": 8400,
+     "tol": 0,
+     "unite": "kN",
+     "etapes": [
+      "Habitation : ψ = 0,20",
+      "W = 8 000 + 0,20 × 2 000",
+      "= 8 400 kN"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Portiques en BA, hauteur H = 16 m. Période T = 0,075·H^(3/4) en s ?",
+     "rep": 0.6,
+     "tol": 0.01,
+     "unite": "s",
+     "etapes": [
+      "16^(3/4) = (16^(1/4))³ = 2³ = 8",
+      "T = 0,075 × 8",
+      "= 0,6 s"
+     ]
+    },
+    {
+     "type": "probleme",
+     "q": "École (classe II) en zone Zv = 2, site S2, portiques BA en ND2. W = 10 000 kN, D = 2,5 (lu sur le spectre). Calcule l'effort sismique V à la base.",
+     "etapes": [
+      "Zone 2 : v = 0,10 ; site S2 : S = 1,2 ; classe II : I = 1,2",
+      "Portiques BA, ND2 : K = 3,5",
+      "V = v·S·D·I·W / K = 0,10 × 1,2 × 2,5 × 1,2 × 10 000 / 3,5",
+      "= 3 600 / 3,5 ≈ 1 028,6 kN"
+     ],
+     "reponse": 1028.57
+    },
+    {
+     "type": "num",
+     "q": "Même bâtiment avec T = 1,0 s et V ≈ 1 028,6 kN : force Ft affectée au sommet (kN) ?",
+     "rep": 72.0,
+     "tol": 0.1,
+     "unite": "kN",
+     "etapes": [
+      "T = 1,0 s > 0,7 s → Ft = 0,07·T·V",
+      "= 0,07 × 1,0 × 1 028,6",
+      "≈ 72,0 kN"
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Un hôpital peut être construit à 150 m d'une faille active si on augmente sa protection.",
+     "rep": false,
+     "expl": "Classes I et II interdites au voisinage des failles. La règle des 120 m concerne la classe III."
+    },
+    {
+     "type": "qcm",
+     "q": "Quand plusieurs systèmes de contreventement agissent dans la même direction, on retient :",
+     "choix": [
+      "La plus grande valeur de K",
+      "La plus faible valeur de K",
+      "La moyenne des K",
+      "K = 1"
+     ],
+     "rep": 1,
+     "expl": "Commentaire 3.2 du règlement."
+    },
+    {
+     "type": "redaction",
+     "q": "Citez les critères de régularité en élévation du RPS.",
+     "corrige": "Distribution de rigidité et de masse régulière sur la hauteur : variation ≤ 30 % entre deux étages successifs. Rétrécissement graduel : saillie ≤ 15 % par niveau et retrait global ≤ 25 % de la dimension au sol. Élargissement graduel : ≤ 10 % par niveau et débordement global ≤ 25 %. Hauteur totale ≤ 4 fois la plus petite dimension de la base. Pas de décalage des éléments verticaux résistant aux forces latérales (trajet continu). Résistance au cisaillement d'un niveau ≥ 80 % de celle du niveau supérieur."
+    }
+   ],
+   "video": {
+    "titre": "Le RPS 2000",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Le RPS 2000",
+      "sous": "Le règlement parasismique",
+      "narration": "Le règlement parasismique marocain. Trois questions : comment classer un bâtiment, comment vérifier qu'il est régulier, et comment calculer la force du séisme."
+     },
+     {
+      "type": "trois",
+      "titre": "3 niveaux de performance",
+      "items": [
+       "PS1 : dommages négligeables",
+       "PS2 : réparables",
+       "PS3 : sans effondrement"
+      ],
+      "narration": "Ce qu'on demande au bâtiment. Séisme faible : presque rien. Séisme modéré : des dégâts réparables. Séisme violent : des dégâts importants, mais il ne s'effondre pas."
+     },
+     {
+      "type": "tableau",
+      "titre": "Classes et coefficient I",
+      "lignes": [
+       [
+        "Classe I : vitale (hôpitaux…)",
+        "I = 1,3"
+       ],
+       [
+        "Classe II : grand public (écoles…)",
+        "I = 1,2"
+       ],
+       [
+        "Classe III : ordinaire",
+        "I = 1,0"
+       ]
+      ],
+      "narration": "On classe selon l'usage. Classe un, vitale, comme un hôpital : un virgule trois. Classe deux, grand public, comme une école : un virgule deux. Classe trois, ordinaire : un."
+     },
+     {
+      "type": "image",
+      "titre": "Régulier ou pas ?",
+      "imgs": [
+       "img/st5/reg1.jpg",
+       "img/st5/reg2.jpg"
+      ],
+      "legende": "Saillies **a + b ≤ 0,25 B** · pas de décalage vertical",
+      "narration": "Un bâtiment régulier, c'est un trajet des forces continu. Pas de décalage des éléments verticaux. Des saillies limitées à vingt-cinq pour cent du côté. Un élancement en plan sous trois virgule cinq. Et des étages qui ne varient pas de plus de trente pour cent."
+     },
+     {
+      "type": "image",
+      "titre": "Les cartes de zonage",
+      "imgs": [
+       "img/st5/zones_v.jpg",
+       "img/st5/zones_a.jpg"
+      ],
+      "legende": "Zones **0 à 4** : vitesse et accélération",
+      "narration": "Le Maroc est découpé en zones, de zéro à quatre, sur deux cartes : une en vitesse, une en accélération. Plus on va vers le nord, plus c'est fort."
+     },
+     {
+      "type": "formule",
+      "titre": "L'effort sismique",
+      "formules": [
+       "V = v · S · D · I · W / K",
+       "W = G + ψ · Q",
+       "T = 0,075 · H^(3/4)"
+      ],
+      "narration": "La formule à connaître. L'effort à la base, c'est le coefficient de la zone, fois le site, fois l'amplification, fois l'importance, fois le poids, le tout divisé par K, qui dépend de la ductilité. Plus la structure est ductile, plus K est grand, et plus l'effort diminue."
+     },
+     {
+      "type": "chiffres",
+      "titre": "Chiffres clés",
+      "items": [
+       [
+        "475 ans",
+        "période de retour"
+       ],
+       [
+        "22 MPa",
+        "béton minimum"
+       ],
+       [
+        "120 m",
+        "d'une faille (classe III)"
+       ],
+       [
+        "50 mm",
+        "joint minimum"
+       ]
+      ],
+      "narration": "Quatre chiffres. Un séisme de calcul qui revient tous les quatre cent soixante-quinze ans. Un béton d'au moins vingt-deux mégapascals. Cent vingt mètres d'une faille pour un bâtiment ordinaire. Et un joint d'au moins cinquante millimètres."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "10 % en 50 ans",
+       "Classes I, II, III",
+       "Régularité plan + élévation",
+       "V = vSDIW/K"
+      ],
+      "narration": "On résume. Dix pour cent en cinquante ans. Trois classes. La régularité, en plan et en hauteur. Et la formule de l'effort sismique."
+     }
+    ]
+   }
+  },
+  {
+   "id": "st6",
+   "titre": "Étude de cas : le Parc olympique de Montréal",
+   "duree": 15,
+   "sources": [
+    "Cours N°5 STADE MONTREAL"
+   ],
+   "fiche": [
+    {
+     "h": "Le Parc olympique (arch. Roger Taillibert)"
+    },
+    {
+     "list": [
+      "Trois ouvrages : le **Palais des sports (vélodrome)**, le **centre de natation + le mât**, le **stade olympique**",
+      "Site : formation de **calcaire** très puissante et étendue",
+      "Zone de **sismicité faible**",
+      "**Neige** : surcharge de **500 daN/m²**",
+      "Le calcaire local alimente la fabrication du **ciment** et des **agrégats** du béton"
+     ]
+    },
+    {
+     "h": "Le stade olympique"
+    },
+    {
+     "tableau": [
+      [
+       "Donnée",
+       "Valeur"
+      ],
+      [
+       "Forme",
+       "**Elliptique**, une coquille géante"
+      ],
+      [
+       "Dimensions en plan",
+       "**326 m × 269 m**"
+      ],
+      [
+       "Hauteur au-dessus de la pelouse",
+       "**45 à 55 m**"
+      ],
+      [
+       "Surface projetée totale",
+       "**69 000 m²**"
+      ],
+      [
+       "Sur la pelouse",
+       "**15 000 m²** : toiture **mobile** (toile tendue)"
+      ],
+      [
+       "Toiture fixe",
+       "**54 000 m²**"
+      ]
+     ]
+    },
+    {
+     "list": [
+      "**34 consoles et fléaux**",
+      "**Anneau** : structure **tubulaire** de section **ellipsoïdale** (voile de **14 cm**), **500 m** de long, **118 voussoirs**",
+      "Distance moyenne entre consoles : **13 m** au droit de l'anneau, **26 m** à la base"
+     ]
+    },
+    {
+     "h": "Les structures textiles tendues"
+    },
+    {
+     "p": "Elles profitent des **fibres synthétiques**, plus résistantes en traction que les fibres naturelles (environ **10 fois** plus que les fibres végétales). Une **membrane** = une **âme textile** (armature en fibres) + une couche de fond ou « **d'adhérisation** » qui l'enrobe."
+    },
+    {
+     "list": [
+      "Critères de choix des fibres : **module d'élasticité E**",
+      "**Résistance à la rupture**",
+      "**Masse volumique**",
+      "**Prix**",
+      "**Compatibilité** avec la matrice"
+     ]
+    },
+    {
+     "p": "En architecture textile : **polyester-PVC** à **95 %**, **tissu de verre enduit (Téflon)** à **5 %**. Le **kevlar** (aramide, polyparaphénylène-téréphtalamide) est léger (**1,45 g/cm³**), stable en température, mais l'adhérence fibre / matrice est moyenne."
+    },
+    {
+     "tableau": [
+      [
+       "Fibre",
+       "Masse volumique (kg/dm³)",
+       "Résistance à la rupture (MPa)"
+      ],
+      [
+       "Polyester",
+       "1,20",
+       "750"
+      ],
+      [
+       "Verre",
+       "2,54",
+       "2 200"
+      ],
+      [
+       "Carbone",
+       "1,74",
+       "2 100"
+      ],
+      [
+       "Kevlar",
+       "1,45",
+       "2 900"
+      ],
+      [
+       "Acier",
+       "7,85",
+       "2 800"
+      ]
+     ]
+    },
+    {
+     "formule": "1 daN/mm² = 10 MPa · 1 kg/dm³ = 1 000 kg/m³"
+    },
+    {
+     "attention": "Le tableau du cours écrit « 1 Kg/m³ = 1000 Kg/dm³ » : c'est l'inverse, **1 kg/dm³ = 1 000 kg/m³**."
+    },
+    {
+     "astuce": "Résistance spécifique (résistance ÷ masse volumique) : kevlar 2 900 / 1,45 = **2 000**, acier 2 800 / 7,85 ≈ **357** → le kevlar est environ **5,6 fois** plus performant à poids égal."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Qui est l'architecte du Parc olympique de Montréal ?",
+     "choix": [
+      "Le Corbusier",
+      "Roger Taillibert",
+      "Frei Otto",
+      "Pier Luigi Nervi"
+     ],
+     "rep": 1,
+     "expl": "Arch. R. Taillibert."
+    },
+    {
+     "type": "num",
+     "q": "Surface projetée totale 69 000 m², dont 15 000 m² en toiture mobile. Surface de la toiture fixe (m²) ?",
+     "rep": 54000,
+     "tol": 0,
+     "unite": "m²",
+     "etapes": [
+      "Toiture fixe = 69 000 − 15 000",
+      "= 54 000 m²"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "L'anneau fait 500 m de long et compte 118 voussoirs. Longueur moyenne d'un voussoir (m, à 0,01 près) ?",
+     "rep": 4.24,
+     "tol": 0.01,
+     "unite": "m",
+     "etapes": [
+      "500 / 118",
+      "≈ 4,24 m"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Résistance spécifique du kevlar : 2 900 MPa ÷ 1,45 kg/dm³ = ?",
+     "rep": 2000,
+     "tol": 0,
+     "unite": "",
+     "etapes": [
+      "2 900 / 1,45",
+      "= 2 000"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle fibre a la plus grande masse volumique ?",
+     "choix": [
+      "Kevlar",
+      "Carbone",
+      "Verre",
+      "Acier"
+     ],
+     "rep": 3,
+     "expl": "Acier 7,85 kg/dm³ ; verre 2,54 ; carbone 1,74 ; kevlar 1,45."
+    },
+    {
+     "type": "vf",
+     "q": "En architecture textile, le tissu de verre enduit de Téflon représente 95 % des usages.",
+     "rep": false,
+     "expl": "Polyester-PVC 95 %, verre-Téflon 5 %."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque donnée du stade à sa valeur.",
+     "paires": [
+      [
+       "Dimensions en plan",
+       "326 m × 269 m"
+      ],
+      [
+       "Consoles et fléaux",
+       "34"
+      ],
+      [
+       "Voussoirs de l'anneau",
+       "118"
+      ],
+      [
+       "Épaisseur du voile de l'anneau",
+       "14 cm"
+      ]
+     ]
+    },
+    {
+     "type": "redaction",
+     "q": "Qu'est-ce qu'une membrane textile et comment choisit-on ses fibres ?",
+     "corrige": "Les structures textiles tendues utilisent des fibres synthétiques, plus résistantes en traction que les fibres naturelles (environ 10 fois plus que les végétales). Une membrane est formée d'une âme textile (armature en fibres) et d'une couche de fond, ou d'adhérisation, qui l'enrobe. On choisit les fibres selon le module d'élasticité, la résistance à la rupture, la masse volumique, le prix et la compatibilité avec la matrice. En architecture : polyester-PVC (95 %) et tissu de verre enduit de Téflon (5 %). Le kevlar est léger (1,45) et très résistant (2 900 MPa) mais adhère moyennement à la matrice."
+    }
+   ],
+   "video": {
+    "titre": "Le stade de Montréal",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Le stade de Montréal",
+      "sous": "Arch. Roger Taillibert",
+      "narration": "Étude de cas : le Parc olympique de Montréal, de l'architecte Roger Taillibert."
+     },
+     {
+      "type": "image",
+      "titre": "Le Parc olympique",
+      "imgs": [
+       "img/st6/stade.jpg",
+       "img/st6/parc.jpg"
+      ],
+      "legende": "Vélodrome · centre de natation + mât · **stade**",
+      "narration": "Trois ouvrages : le palais des sports, qui est un vélodrome, le centre de natation avec son mât, et le stade. Le site repose sur un calcaire très puissant, qui a aussi servi à fabriquer le ciment."
+     },
+     {
+      "type": "chiffres",
+      "titre": "Le stade",
+      "items": [
+       [
+        "326 × 269 m",
+        "en plan"
+       ],
+       [
+        "69 000 m²",
+        "couverts"
+       ],
+       [
+        "34",
+        "consoles"
+       ],
+       [
+        "118",
+        "voussoirs de l'anneau"
+       ]
+      ],
+      "narration": "Le stade, c'est une coquille elliptique géante : trois cent vingt-six mètres sur deux cent soixante-neuf. Soixante-neuf mille mètres carrés couverts. Trente-quatre consoles. Et un anneau de cent dix-huit voussoirs."
+     },
+     {
+      "type": "image",
+      "titre": "Les consoles",
+      "imgs": [
+       "img/st6/consoles.jpg",
+       "img/st6/consoles2.jpg"
+      ],
+      "legende": "**34** consoles et fléaux en béton",
+      "narration": "Regarde ces consoles pendant le chantier. Ce sont elles qui portent la toiture fixe. Entre deux consoles : treize mètres au niveau de l'anneau, vingt-six à la base."
+     },
+     {
+      "type": "image",
+      "titre": "L'anneau",
+      "img": "img/st6/anneau.jpg",
+      "legende": "Section ellipsoïdale, voile de **14 cm**, **500 m** de long",
+      "narration": "L'anneau est un tube de section ellipsoïdale, avec un voile de quatorze centimètres. Cinq cents mètres de long, en cent dix-huit voussoirs."
+     },
+     {
+      "type": "image",
+      "titre": "La toiture mobile",
+      "imgs": [
+       "img/st6/toile.jpg",
+       "img/st6/kevlar.jpg"
+      ],
+      "legende": "**15 000 m²** de toile en **kevlar**",
+      "narration": "Au-dessus de la pelouse, quinze mille mètres carrés de toiture mobile, en toile tendue de kevlar. Le reste, cinquante-quatre mille mètres carrés, c'est la toiture fixe."
+     },
+     {
+      "type": "tableau",
+      "titre": "Pourquoi le kevlar ?",
+      "lignes": [
+       [
+        "Polyester",
+        "1,20 · 750 MPa"
+       ],
+       [
+        "Verre",
+        "2,54 · 2 200 MPa"
+       ],
+       [
+        "Kevlar",
+        "1,45 · 2 900 MPa"
+       ],
+       [
+        "Acier",
+        "7,85 · 2 800 MPa"
+       ]
+      ],
+      "narration": "Compare. Le kevlar pèse un virgule quarante-cinq kilos par décimètre cube, et résiste à deux mille neuf cents mégapascals. Plus que l'acier, qui pèse plus de cinq fois plus lourd."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Taillibert",
+       "Coquille elliptique 326 × 269 m",
+       "34 consoles, anneau de 118 voussoirs",
+       "Toile mobile en kevlar : 15 000 m²"
+      ],
+      "narration": "On résume. Taillibert. Une coquille elliptique. Trente-quatre consoles et un anneau de cent dix-huit voussoirs. Et une toile mobile en kevlar, légère et très résistante."
+     }
+    ]
+   }
+  }
+ ]
+}

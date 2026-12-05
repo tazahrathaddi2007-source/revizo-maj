@@ -1,0 +1,38 @@
+[
+ {
+  "fichier": "00 - Fiches de revision.pdf",
+  "titre": "Fiches de révision",
+  "type": "fiches",
+  "minutes": 0
+ },
+ {
+  "fichier": "01 - Exercices corriges.pdf",
+  "titre": "Exercices corrigés",
+  "type": "exercices",
+  "minutes": 0
+ },
+ {
+  "fichier": "02 - Examen blanc 1.pdf",
+  "titre": "Examen blanc n°1",
+  "type": "examen",
+  "minutes": 120
+ },
+ {
+  "fichier": "03 - Examen blanc 2.pdf",
+  "titre": "Examen blanc n°2",
+  "type": "examen",
+  "minutes": 120
+ },
+ {
+  "fichier": "04 - Examen blanc 3.pdf",
+  "titre": "Examen blanc n°3",
+  "type": "examen",
+  "minutes": 120
+ },
+ {
+  "fichier": "05 - Examen blanc 4.pdf",
+  "titre": "Examen blanc n°4",
+  "type": "examen",
+  "minutes": 120
+ }
+]

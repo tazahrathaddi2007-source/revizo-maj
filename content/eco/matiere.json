@@ -1,0 +1,2139 @@
+{
+ "id": "eco",
+ "nom": "Économie générale",
+ "couleur": "#f59e0b",
+ "icone": "📈",
+ "description": "Introduction à l'économie (Pr. Samihi) + économie marocaine : croissance, chômage, inflation, commerce extérieur, loi de finances, dette.",
+ "sources": [
+  "Introduction-economie-SA-2022-23 ENA PPT V2.pdf",
+  "economie-2.pdf",
+  "Cours economie.pdf (version scannée 2023-2024)",
+  "Notes de cours Salwa"
+ ],
+ "chapitres": [
+  {
+   "id": "eco1",
+   "titre": "Qu'est-ce que l'économie ?",
+   "duree": 25,
+   "sources": [
+    "PPT Samihi p.3-17",
+    "Notes Salwa p.1-2"
+   ],
+   "fiche": [
+    {
+     "h": "Étymologie"
+    },
+    {
+     "p": "**Économie** vient du grec **Oikos** (la maison, le domaine) + **Nomos** (les règles, les lois) = l'ensemble des règles qui aident l'homme à gérer sa maison, puis par extension une nation."
+    },
+    {
+     "p": "En **1615**, **Antoine de Montchrestien** publie le « Traité de l'économie politique » : il ajoute le mot *politique* à l'économie."
+    },
+    {
+     "h": "Pourquoi étudier l'économie ? (3 objectifs)"
+    },
+    {
+     "list": [
+      "**Comprendre** (à travers une analyse) le monde : rareté des ressources, crises…",
+      "**Aider à la décision** : prendre la bonne décision à court, moyen et long terme",
+      "**Évaluer** les politiques économiques : comparer actions et résultats et proposer des ajustements"
+     ]
+    },
+    {
+     "formule": "Objectif ultime : allocation optimale des ressources rares à la satisfaction des besoins potentiellement infinis"
+    },
+    {
+     "h": "Objet de l'économie"
+    },
+    {
+     "p": "C'est une **science humaine** (elle étudie l'être humain) et une **science sociale** (comportement des individus dans la société). Ses définitions divergent pour 2 raisons : la **complexité de la réalité socio-économique** (évolutive) et la **complexité du comportement des individus**."
+    },
+    {
+     "h": "1) L'économie, science de la richesse"
+    },
+    {
+     "tableau": [
+      [
+       "Auteur",
+       "Idée clé"
+      ],
+      [
+       "Jean-Baptiste Say (1803, Traité d'économie politique)",
+       "« L'économie politique enseigne comment se forment et se consomment les richesses »"
+      ],
+      [
+       "Adam Smith (père fondateur)",
+       "« Recherches sur la nature et les causes de la richesse des nations »"
+      ],
+      [
+       "Jean Fourastié (1959)",
+       "Production, consommation et échange de biens et services **rares**"
+      ]
+     ]
+    },
+    {
+     "attention": "Le support indique 1676 pour le livre d'Adam Smith : la date historique est **1776**."
+    },
+    {
+     "h": "2) L'économie, science de la rareté"
+    },
+    {
+     "tableau": [
+      [
+       "Auteur",
+       "Idée clé"
+      ],
+      [
+       "Lionel Robbins",
+       "Le comportement humain comme relation entre les **fins** et les **moyens rares à usage alternatif**"
+      ],
+      [
+       "Raymond Barre (1959)",
+       "Science de **l'administration des ressources rares** (désirs illimités / moyens limités)"
+      ],
+      [
+       "Paul Samuelson (Nobel 1970)",
+       "« La rareté est une loi qui s'impose à tous » → problème du **choix**"
+      ]
+     ]
+    },
+    {
+     "h": "3) Définition de synthèse (Samuelson)"
+    },
+    {
+     "p": "« L'économie est l'étude de la façon dont l'homme et la société **choisissent**, avec ou sans recours à la monnaie, d'employer des **ressources productives rares**, susceptibles d'emplois alternatifs, pour produire divers biens et les distribuer en vue de la consommation présente ou future. »"
+    },
+    {
+     "formule": "3 questions : Que produire ? Comment produire ? Pour qui produire ?"
+    },
+    {
+     "p": "Ces questions ramènent l'activité économique à **3 actes fondamentaux** : la **production**, la **consommation** et la **répartition**. **Malinvaud** ajoute les **institutions** qui facilitent ces opérations."
+    },
+    {
+     "astuce": "Notions à citer dans une définition : besoins, ressources rares, comportements, utilité (= satisfaction), circuit économique, bien économique."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Que signifie « Nomos » ?",
+     "choix": [
+      "La maison",
+      "Les règles, les lois",
+      "La richesse",
+      "Le marché"
+     ],
+     "rep": 1,
+     "expl": "Oikos = la maison ; Nomos = les règles."
+    },
+    {
+     "type": "qcm",
+     "q": "Qui a ajouté le mot « politique » à l'économie en 1615 ?",
+     "choix": [
+      "Adam Smith",
+      "Jean-Baptiste Say",
+      "Antoine de Montchrestien",
+      "Paul Samuelson"
+     ],
+     "rep": 2,
+     "expl": "Montchrestien, « Traité de l'économie politique », 1615."
+    },
+    {
+     "type": "vf",
+     "q": "Pour Lionel Robbins, l'économie est une science de la rareté.",
+     "rep": true,
+     "expl": "Robbins : relation entre les fins et les moyens rares à usage alternatif."
+    },
+    {
+     "type": "vf",
+     "q": "J.-B. Say définit l'économie comme la science de la rareté.",
+     "rep": false,
+     "expl": "Say est classé dans « science de la richesse » : comment se forment et se consomment les richesses."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque auteur à son approche.",
+     "paires": [
+      [
+       "Adam Smith",
+       "Science de la richesse"
+      ],
+      [
+       "Lionel Robbins",
+       "Science de la rareté"
+      ],
+      [
+       "Paul Samuelson",
+       "Définition de synthèse (le choix)"
+      ],
+      [
+       "Raymond Barre",
+       "Administration des ressources rares"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Les 3 actes fondamentaux de l'activité économique sont :",
+     "choix": [
+      "Épargne, crédit, investissement",
+      "Production, consommation, répartition",
+      "Offre, demande, prix",
+      "Import, export, change"
+     ],
+     "rep": 1,
+     "expl": "Que / comment / pour qui produire → production, consommation, répartition."
+    },
+    {
+     "type": "qcm",
+     "q": "Quels sont les 3 objectifs de l'étude de l'économie ?",
+     "choix": [
+      "Comprendre, aider à la décision, évaluer",
+      "Produire, vendre, épargner",
+      "Planifier, contrôler, sanctionner",
+      "Calculer, prévoir, imposer"
+     ],
+     "rep": 0,
+     "expl": "Comprendre le monde, aider à la décision, évaluer les politiques."
+    },
+    {
+     "type": "vf",
+     "q": "Les définitions de l'économie divergent à cause de la complexité de la réalité socio-économique et du comportement humain.",
+     "rep": true,
+     "expl": "Ce sont exactement les 2 raisons du cours."
+    },
+    {
+     "type": "redaction",
+     "q": "Donne la définition de synthèse de l'économie (Samuelson) et les 3 questions fondamentales.",
+     "corrige": "L'économie est l'étude de la façon dont l'homme et la société choisissent, avec ou sans monnaie, d'employer des ressources productives rares, susceptibles d'emplois alternatifs, pour produire des biens et les distribuer pour la consommation présente ou future. Questions : que produire ? comment produire ? pour qui produire ?",
+     "motscles": [
+      "choix",
+      "ressources",
+      "rares",
+      "produire",
+      "consommation"
+     ]
+    }
+   ],
+   "video": {
+    "titre": "C'est quoi l'économie ?",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "C'est quoi l'économie ?",
+      "sous": "Chapitre 1 · Économie générale",
+      "narration": "Bienvenue. En quelques minutes, tu vas comprendre ce qu'est l'économie, d'où vient le mot, et les grandes définitions à connaître pour l'examen."
+     },
+     {
+      "type": "etymologie",
+      "titre": "D'où vient le mot ?",
+      "a": "OIKOS",
+      "a2": "la maison",
+      "b": "NOMOS",
+      "b2": "les règles",
+      "narration": "Le mot économie vient du grec. Oikos veut dire la maison. Nomos veut dire les règles. L'économie, c'est donc l'ensemble des règles pour bien gérer sa maison, et par extension, un pays. En mille six cent quinze, Antoine de Montchrestien y ajoute le mot politique."
+     },
+     {
+      "type": "puces",
+      "titre": "Pourquoi l'étudier ?",
+      "puces": [
+       "Comprendre le monde",
+       "Aider à la décision",
+       "Évaluer les politiques"
+      ],
+      "narration": "On étudie l'économie pour trois raisons. Comprendre le monde, avec la rareté et les crises. Aider à prendre la bonne décision. Et évaluer les politiques économiques en comparant les actions et les résultats."
+     },
+     {
+      "type": "balance",
+      "titre": "Le problème central",
+      "gauche": "Besoins illimités",
+      "droite": "Ressources rares",
+      "narration": "Voici le cœur de l'économie. D'un côté, nos besoins sont illimités. De l'autre, les ressources sont rares. Il faut donc faire des choix. L'objectif : l'allocation optimale des ressources rares."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Richesse ou rareté ?",
+      "gauche": {
+       "t": "Science de la richesse",
+       "l": [
+        "J.-B. Say",
+        "Adam Smith",
+        "Jean Fourastié"
+       ]
+      },
+      "droite": {
+       "t": "Science de la rareté",
+       "l": [
+        "Lionel Robbins",
+        "Raymond Barre",
+        "Paul Samuelson"
+       ]
+      },
+      "narration": "Deux grandes familles de définitions. Pour Say et Adam Smith, l'économie est la science de la richesse. Pour Robbins, Barre et Samuelson, c'est la science de la rareté : il faut choisir comment utiliser des moyens limités."
+     },
+     {
+      "type": "trois",
+      "titre": "Définition de synthèse : Samuelson",
+      "items": [
+       "Que produire ?",
+       "Comment produire ?",
+       "Pour qui produire ?"
+      ],
+      "narration": "Samuelson fait la synthèse. L'économie étudie comment l'homme et la société choisissent d'employer des ressources rares pour produire et distribuer des biens. Elle répond à trois questions : que produire, comment produire, et pour qui produire."
+     },
+     {
+      "type": "cycle",
+      "titre": "3 actes fondamentaux",
+      "items": [
+       "Production",
+       "Consommation",
+       "Répartition"
+      ],
+      "narration": "Ces trois questions ramènent toute l'activité économique à trois actes : la production, la consommation, et la répartition. Retiens bien ce trio, il tombe souvent."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Oikos + Nomos",
+       "Montchrestien 1615",
+       "Richesse : Say, Smith",
+       "Rareté : Robbins, Barre, Samuelson",
+       "Que / comment / pour qui produire"
+      ],
+      "narration": "Récapitulons. Oikos plus Nomos. Montchrestien en seize cent quinze. Science de la richesse avec Say et Smith. Science de la rareté avec Robbins, Barre et Samuelson. Et les trois questions. Passe maintenant à la fiche et aux exercices."
+     }
+    ]
+   }
+  },
+  {
+   "id": "eco2",
+   "titre": "Les concepts fondamentaux",
+   "duree": 30,
+   "sources": [
+    "PPT Samihi p.17-34",
+    "Notes Salwa p.2-3"
+   ],
+   "fiche": [
+    {
+     "h": "1. Le besoin"
+    },
+    {
+     "p": "Le besoin est une **sensation de manque ou de privation** (l'expression d'un désir). Il est **économique** s'il peut être satisfait par un bien ou un service **rare**. La satisfaction des besoins est le **but de l'activité économique**."
+    },
+    {
+     "p": "Exemple : faim → désir de faire cesser la sensation → besoin d'acheter du pain. Mal aux dents → appel à un **service** (dentiste)."
+    },
+    {
+     "h": "Pyramide de Maslow (du bas vers le haut)"
+    },
+    {
+     "list": [
+      "1. **Physiologiques** : respirer, manger, boire, dormir (survie)",
+      "2. **Sécurité** : abri, revenus, santé, stabilité, protection",
+      "3. **Appartenance** : être accepté par un groupe (famille, amis…)",
+      "4. **Estime** : réussite, confiance, être reconnu et apprécié",
+      "5. **Accomplissement de soi** : réaliser pleinement son potentiel"
+     ]
+    },
+    {
+     "p": "On ne passe au niveau supérieur que si le niveau inférieur est satisfait."
+    },
+    {
+     "attention": "Une diapo dit que l'estime de soi est « au sommet » : c'est l'**accomplissement de soi** qui est au sommet (5e niveau)."
+    },
+    {
+     "h": "2. La rareté"
+    },
+    {
+     "p": "La rareté = les biens existent en **quantités limitées** par rapport au besoin. À la différence de la **pénurie**, qui est **momentanée**, conjoncturelle ou limitée dans l'espace, la rareté est un phénomène **général et absolu**."
+    },
+    {
+     "h": "3. Les biens"
+    },
+    {
+     "list": [
+      "**Biens libres** (non économiques) : gratuits, illimités, pas de production (ex. l'air)",
+      "**Biens économiques** : rares, produits par l'homme, s'échangent sur un marché"
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Critère",
+       "Catégories"
+      ],
+      [
+       "Nature",
+       "Matériels / immatériels (services, droits : licences, brevets)"
+      ],
+      [
+       "Durée",
+       "Durables (voiture, ordinateur) / non durables (pain, eau)"
+      ],
+      [
+       "Usage",
+       "Consommation / production (ex. voiture de taxi = bien d'investissement)"
+      ],
+      [
+       "Relations",
+       "Substituables / complémentaires / indépendants"
+      ]
+     ]
+    },
+    {
+     "list": [
+      "**Substituables** : peuvent se remplacer (thé/café, bus/tram)",
+      "**Complémentaires** : consommés ensemble (voiture/essence, imprimante/cartouches)",
+      "**Indépendants** : aucun lien (pommes/chaussures, stylo/voiture)"
+     ]
+    },
+    {
+     "p": "Un **service** est consommé au moment de sa production et ne se stocke pas."
+    },
+    {
+     "h": "4. L'agent économique"
+    },
+    {
+     "p": "Personne **physique ou morale** qui prend des décisions et réalise des opérations économiques. 3 fonctions : **production**, **consommation**, **répartition**."
+    },
+    {
+     "h": "5. L'utilité"
+    },
+    {
+     "p": "L'utilité est la **mesure du bien-être ou de la satisfaction** obtenue par la consommation de biens et services. Elle est liée au besoin."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "ordre",
+     "q": "Range les besoins de Maslow du bas (base) vers le haut (sommet).",
+     "items": [
+      "Besoins physiologiques",
+      "Besoin de sécurité",
+      "Besoin d'appartenance",
+      "Besoin d'estime",
+      "Accomplissement de soi"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Avoir un logement et un revenu stable relève du besoin :",
+     "choix": [
+      "Physiologique",
+      "De sécurité",
+      "D'appartenance",
+      "D'estime"
+     ],
+     "rep": 1,
+     "expl": "Abri, sécurité des revenus = besoin de sécurité (niveau 2)."
+    },
+    {
+     "type": "qcm",
+     "q": "Le thé et le café sont des biens :",
+     "choix": [
+      "Complémentaires",
+      "Indépendants",
+      "Substituables",
+      "Libres"
+     ],
+     "rep": 2,
+     "expl": "Ils répondent au même besoin et peuvent se remplacer."
+    },
+    {
+     "type": "qcm",
+     "q": "Une imprimante et ses cartouches sont des biens :",
+     "choix": [
+      "Substituables",
+      "Complémentaires",
+      "Indépendants",
+      "Immatériels"
+     ],
+     "rep": 1,
+     "expl": "La consommation de A entraîne celle de B."
+    },
+    {
+     "type": "vf",
+     "q": "La rareté est momentanée alors que la pénurie est générale et absolue.",
+     "rep": false,
+     "expl": "C'est l'inverse : la pénurie est momentanée, la rareté est générale et absolue."
+    },
+    {
+     "type": "vf",
+     "q": "L'air est un exemple de bien libre.",
+     "rep": true,
+     "expl": "Gratuit, illimité, aucune production nécessaire."
+    },
+    {
+     "type": "qcm",
+     "q": "Une voiture achetée par un chauffeur de taxi est :",
+     "choix": [
+      "Un bien de consommation durable",
+      "Un bien d'investissement (de production)",
+      "Un bien libre",
+      "Un service"
+     ],
+     "rep": 1,
+     "expl": "Elle génère des revenus futurs. Achetée par un particulier, ce serait un bien de consommation durable."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque bien à sa catégorie.",
+     "paires": [
+      [
+       "Consultation chez le médecin",
+       "Service (immatériel)"
+      ],
+      [
+       "Brevet",
+       "Droit (immatériel)"
+      ],
+      [
+       "Pain",
+       "Bien non durable"
+      ],
+      [
+       "Ordinateur",
+       "Bien durable"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "L'utilité en économie désigne :",
+     "choix": [
+      "Le prix d'un bien",
+      "La satisfaction obtenue par la consommation",
+      "La quantité produite",
+      "Le coût de production"
+     ],
+     "rep": 1,
+     "expl": "Utilité = mesure du bien-être / satisfaction."
+    },
+    {
+     "type": "redaction",
+     "q": "Différencie la rareté de la pénurie.",
+     "corrige": "La rareté est l'insuffisance des ressources par rapport aux besoins : c'est un phénomène général et absolu. La pénurie est momentanée, conjoncturelle et/ou limitée dans l'espace.",
+     "motscles": [
+      "générale",
+      "absolu",
+      "momentanée",
+      "conjoncturelle"
+     ]
+    }
+   ],
+   "video": {
+    "titre": "Besoins, rareté et biens",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Besoins, rareté et biens",
+      "sous": "Chapitre 2 · Économie générale",
+      "narration": "Dans ce chapitre : le besoin, la pyramide de Maslow, la rareté, et les différents types de biens."
+     },
+     {
+      "type": "puces",
+      "titre": "Le besoin",
+      "puces": [
+       "Sensation de manque",
+       "Économique si satisfait par un bien rare",
+       "But de l'activité économique"
+      ],
+      "narration": "Le besoin est une sensation de manque. Il devient économique quand il est satisfait par un bien ou un service rare. Satisfaire les besoins, c'est le but de toute l'activité économique."
+     },
+     {
+      "type": "maslow",
+      "titre": "La pyramide de Maslow",
+      "niveaux": [
+       "Physiologiques",
+       "Sécurité",
+       "Appartenance",
+       "Estime",
+       "Accomplissement"
+      ],
+      "narration": "Abraham Maslow classe les besoins en cinq niveaux. À la base, les besoins physiologiques : manger, boire, dormir. Puis la sécurité : un logement, un revenu, la santé. Ensuite l'appartenance à un groupe. Puis l'estime : être reconnu. Et au sommet, l'accomplissement de soi. On ne monte qu'une fois le niveau du dessous satisfait."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Rareté ≠ pénurie",
+      "gauche": {
+       "t": "Rareté",
+       "l": [
+        "Générale",
+        "Absolue",
+        "Quantités limitées"
+       ]
+      },
+      "droite": {
+       "t": "Pénurie",
+       "l": [
+        "Momentanée",
+        "Conjoncturelle",
+        "Limitée dans l'espace"
+       ]
+      },
+      "narration": "Attention au piège classique. La rareté est générale et absolue. La pénurie, elle, est momentanée, conjoncturelle, ou limitée à un endroit."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Bien libre ou économique ?",
+      "gauche": {
+       "t": "Bien libre",
+       "l": [
+        "Gratuit",
+        "Illimité",
+        "Ex : l'air"
+       ]
+      },
+      "droite": {
+       "t": "Bien économique",
+       "l": [
+        "Rare",
+        "Produit par l'homme",
+        "Échangé sur un marché"
+       ]
+      },
+      "narration": "Un bien libre est gratuit et illimité, comme l'air. Un bien économique est rare, produit par l'homme, et s'échange sur un marché."
+     },
+     {
+      "type": "trois",
+      "titre": "Relations entre biens",
+      "items": [
+       "Substituables : thé / café",
+       "Complémentaires : voiture / essence",
+       "Indépendants : pommes / chaussures"
+      ],
+      "narration": "Les biens peuvent être substituables, comme le thé et le café. Complémentaires, comme la voiture et l'essence. Ou indépendants, comme les pommes et les chaussures."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Maslow : 5 niveaux, accomplissement au sommet",
+       "Rareté générale / pénurie momentanée",
+       "Biens libres vs économiques",
+       "Substituables, complémentaires, indépendants",
+       "Utilité = satisfaction"
+      ],
+      "narration": "À retenir : les cinq niveaux de Maslow, la différence rareté pénurie, biens libres et économiques, les trois relations entre biens, et l'utilité qui mesure la satisfaction."
+     }
+    ]
+   }
+  },
+  {
+   "id": "eco3",
+   "titre": "Agents économiques et circuit",
+   "duree": 30,
+   "sources": [
+    "PPT Samihi p.32-33, 57-69",
+    "Notes Salwa p.3, 6-7"
+   ],
+   "fiche": [
+    {
+     "h": "Agent économique (unité institutionnelle)"
+    },
+    {
+     "p": "Centre de **décision économique indépendant** qui effectue des opérations économiques (production, distribution, consommation…). Les agents sont **interdépendants** : chacun est spécialisé dans un rôle."
+    },
+    {
+     "h": "Les 6 agents / secteurs institutionnels"
+    },
+    {
+     "tableau": [
+      [
+       "Agent",
+       "Fonction principale",
+       "Ressources",
+       "Dépenses"
+      ],
+      [
+       "Ménages",
+       "Consommation finale",
+       "Salaires, allocations",
+       "Achats de biens et services finis"
+      ],
+      [
+       "Entreprises (SNF)",
+       "Production de biens et services **marchands**",
+       "Ventes (chiffre d'affaires)",
+       "Salaires, consommations intermédiaires"
+      ],
+      [
+       "Administrations publiques (État)",
+       "Services **non marchands** + redistribution",
+       "Impôts et cotisations (prélèvements obligatoires)",
+       "Éducation, armée, justice, police…"
+      ],
+      [
+       "Institutions financières (banques)",
+       "Collecter l'épargne, accorder des prêts, créer la monnaie",
+       "Épargne collectée, intérêts",
+       "Salaires"
+      ],
+      [
+       "ISBLSM",
+       "Services non marchands pour les ménages",
+       "Contributions volontaires, subventions",
+       "Aides diverses"
+      ],
+      [
+       "Reste du monde",
+       "Échanger avec les agents nationaux",
+       "Exportations",
+       "Importations"
+      ]
+     ]
+    },
+    {
+     "h": "Définitions clés"
+    },
+    {
+     "list": [
+      "**Ménage** : un ou plusieurs individus sous le même toit, centre de décision indépendant",
+      "**Consommation finale** : destruction de biens par l'usage, par les ménages",
+      "**Consommation intermédiaire** : biens utilisés par les entreprises pour produire",
+      "**Revenus primaires** : du travail (salaires), du capital (intérêts, dividendes, loyers), mixtes",
+      "**Revenus de transfert** : versés par l'État sans contrepartie (retraites, allocations chômage, familiales…)",
+      "**Production marchande** : vendue à un prix supérieur au coût (profit)",
+      "**Production non marchande** : gratuite ou semi-gratuite (< 50 % du coût) : école publique, justice, santé",
+      "**Chiffre d'affaires** = quantités vendues × prix moyen",
+      "**Épargne** = revenu − consommation",
+      "**Prélèvements obligatoires** : impôts directs (IR, IS), indirects (TVA) et cotisations sociales"
+     ]
+    },
+    {
+     "formule": "Épargne = Revenu − Consommation      CA = Quantités vendues × Prix moyen"
+    },
+    {
+     "h": "Les marchés"
+    },
+    {
+     "list": [
+      "**Marché des biens et services** : rencontre offre (production) / demande (consommation)",
+      "**Marché du travail** : offre de travail des salariés / demande des entreprises",
+      "**Marché des capitaux** : financier (moyen-long terme ; primaire = neuf, secondaire = occasion) et monétaire (court terme, interbancaire)",
+      "**Marché des changes** : échange des devises"
+     ]
+    },
+    {
+     "h": "Échanges et circuit économique"
+    },
+    {
+     "p": "Toute relation entre agents est un **échange**. Le **flux** est sa matérialisation : **flux réel** (biens et services) et **flux monétaire** (monnaie), qui est la **contrepartie** du flux réel."
+    },
+    {
+     "p": "Le **circuit économique** est un schéma qui représente toutes les interactions entre les agents."
+    },
+    {
+     "formule": "Population active = population totale − population inactive      Profit = recettes − dépenses"
+    }
+   ],
+   "exercices": [
+    {
+     "type": "associer",
+     "q": "Associe chaque agent à sa fonction principale.",
+     "paires": [
+      [
+       "Ménages",
+       "Consommer"
+      ],
+      [
+       "Entreprises",
+       "Produire des biens et services marchands"
+      ],
+      [
+       "Administrations",
+       "Services non marchands et redistribution"
+      ],
+      [
+       "Banques",
+       "Collecter l'épargne et prêter"
+      ],
+      [
+       "Reste du monde",
+       "Échanger avec les agents nationaux"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Une allocation familiale est un revenu :",
+     "choix": [
+      "Primaire du travail",
+      "Primaire du capital",
+      "De transfert",
+      "Mixte"
+     ],
+     "rep": 2,
+     "expl": "Versé par l'État sans contrepartie productive."
+    },
+    {
+     "type": "qcm",
+     "q": "Un dividende est un revenu :",
+     "choix": [
+      "Du travail",
+      "Du capital",
+      "De transfert",
+      "Non marchand"
+     ],
+     "rep": 1,
+     "expl": "Intérêts, dividendes, loyers = revenus du capital."
+    },
+    {
+     "type": "num",
+     "q": "Un ménage gagne 9 000 DH par mois et consomme 7 200 DH. Calcule son épargne (en DH).",
+     "rep": 1800,
+     "tol": 0,
+     "unite": "DH",
+     "etapes": [
+      "Épargne = Revenu − Consommation",
+      "= 9 000 − 7 200",
+      "= 1 800 DH"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Une entreprise vend 1 200 unités à un prix moyen de 45 DH. Calcule son chiffre d'affaires (DH).",
+     "rep": 54000,
+     "tol": 0,
+     "unite": "DH",
+     "etapes": [
+      "CA = Quantités × Prix moyen",
+      "= 1 200 × 45",
+      "= 54 000 DH"
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "L'enseignement public est une production non marchande.",
+     "rep": true,
+     "expl": "Fournie gratuitement ou à moins de 50 % de son coût."
+    },
+    {
+     "type": "vf",
+     "q": "La TVA est un impôt direct.",
+     "rep": false,
+     "expl": "La TVA est un impôt indirect. IR et IS sont des impôts directs."
+    },
+    {
+     "type": "qcm",
+     "q": "Le flux monétaire est :",
+     "choix": [
+      "Le mouvement des biens",
+      "La contrepartie du flux réel",
+      "Un impôt",
+      "Une exportation"
+     ],
+     "rep": 1,
+     "expl": "Les flux monétaires sont la contrepartie des flux réels."
+    },
+    {
+     "type": "qcm",
+     "q": "Le marché secondaire est :",
+     "choix": [
+      "Le marché du neuf",
+      "Le marché des titres « d'occasion »",
+      "Le marché du travail",
+      "Le marché interbancaire"
+     ],
+     "rep": 1,
+     "expl": "Primaire = neuf ; secondaire = titres déjà émis."
+    },
+    {
+     "type": "num",
+     "q": "Population totale 37 millions, population inactive 25 millions. Population active (en millions) ?",
+     "rep": 12,
+     "tol": 0,
+     "unite": "millions",
+     "etapes": [
+      "Pop. active = pop. totale − pop. inactive",
+      "= 37 − 25",
+      "= 12 millions"
+     ]
+    }
+   ],
+   "video": {
+    "titre": "Les agents et le circuit économique",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Agents et circuit économique",
+      "sous": "Chapitre 3 · Économie générale",
+      "narration": "Qui fait quoi dans l'économie ? Découvrons les agents économiques et le circuit qui les relie."
+     },
+     {
+      "type": "puces",
+      "titre": "Agent économique",
+      "puces": [
+       "Centre de décision indépendant",
+       "Produire, consommer, répartir",
+       "Agents interdépendants"
+      ],
+      "narration": "Un agent économique est un centre de décision indépendant. Il produit, consomme ou répartit. Et surtout, les agents dépendent les uns des autres."
+     },
+     {
+      "type": "circuit",
+      "titre": "Le circuit économique",
+      "narration": "Voici le circuit. Les ménages offrent leur travail aux entreprises et reçoivent des salaires. Avec ces revenus, ils achètent les biens produits par les entreprises. L'État prélève des impôts et verse des revenus de transfert. Les banques collectent l'épargne et prêtent. Et le reste du monde échange avec nous par les exportations et les importations."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Deux types de revenus",
+      "gauche": {
+       "t": "Revenus primaires",
+       "l": [
+        "Travail : salaires",
+        "Capital : intérêts, dividendes, loyers",
+        "Mixtes"
+       ]
+      },
+      "droite": {
+       "t": "Revenus de transfert",
+       "l": [
+        "Versés par l'État",
+        "Sans contrepartie",
+        "Retraites, allocations"
+       ]
+      },
+      "narration": "Les ménages ont deux types de revenus. Les revenus primaires, du travail ou du capital. Et les revenus de transfert, versés par l'État sans contrepartie, comme les retraites et les allocations."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Marchand ou non marchand ?",
+      "gauche": {
+       "t": "Production marchande",
+       "l": [
+        "Entreprises",
+        "Prix > coût",
+        "Profit"
+       ]
+      },
+      "droite": {
+       "t": "Production non marchande",
+       "l": [
+        "Administrations",
+        "Gratuite ou < 50 % du coût",
+        "École, justice, santé"
+       ]
+      },
+      "narration": "Les entreprises font de la production marchande, vendue plus cher que son coût. Les administrations font de la production non marchande, gratuite ou à moins de cinquante pour cent du coût."
+     },
+     {
+      "type": "formule",
+      "titre": "Formules simples",
+      "formules": [
+       "Épargne = Revenu − Consommation",
+       "CA = Quantités × Prix moyen",
+       "Pop. active = Pop. totale − Pop. inactive"
+      ],
+      "narration": "Trois formules simples à connaître. L'épargne égale le revenu moins la consommation. Le chiffre d'affaires égale les quantités vendues fois le prix moyen. Et la population active égale la population totale moins la population inactive."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "6 agents institutionnels",
+       "Revenus primaires / de transfert",
+       "Marchand / non marchand",
+       "Flux réel ↔ flux monétaire",
+       "4 marchés : B&S, travail, capitaux, changes"
+      ],
+      "narration": "À retenir : les six agents, les deux types de revenus, production marchande et non marchande, flux réels et monétaires, et les quatre marchés."
+     }
+    ]
+   }
+  },
+  {
+   "id": "eco4",
+   "titre": "Micro, macro, méso et méthodes",
+   "duree": 20,
+   "sources": [
+    "PPT Samihi p.34-46",
+    "Notes Salwa p.4"
+   ],
+   "fiche": [
+    {
+     "h": "Les échelles de l'analyse économique"
+    },
+    {
+     "tableau": [
+      [
+       "",
+       "Microéconomie",
+       "Macroéconomie"
+      ],
+      [
+       "Point de départ",
+       "Comportements **individuels** (agent type)",
+       "**Agrégats** (revenu, investissement, chômage, inflation…)"
+      ],
+      [
+       "Approche",
+       "Individualisme méthodologique",
+       "Analyse **holiste**, globale"
+      ],
+      [
+       "Outils",
+       "Rationalité, calcul à la marge (utilité marginale), contrainte budgétaire",
+       "Grandeurs synthétiques, propensions marginales à consommer / épargner"
+      ],
+      [
+       "Objectif",
+       "Choix du consommateur (max. utilité) et du producteur (max. profit)",
+       "Éclairer la décision publique"
+      ]
+     ]
+    },
+    {
+     "p": "**Hypothèses de la micro** : rationalité des agents, équilibre spontané des marchés (personne n'intervient), recherche de l'optimum sous contrainte."
+    },
+    {
+     "p": "**Méso-économie** : niveau **intermédiaire** qui concilie micro et macro (analyse simultanée des deux)."
+    },
+    {
+     "h": "La méthode scientifique en économie"
+    },
+    {
+     "p": "L'économie veut produire des connaissances exactes, universelles et vérifiables, exprimées par des **lois**. Ex. : quand le prix d'un bien augmente, sa consommation diminue."
+    },
+    {
+     "tableau": [
+      [
+       "Méthode inductive (empirique)",
+       "Méthode déductive (théorique)"
+      ],
+      [
+       "Part de l'**observation des faits réels**",
+       "Part d'une **hypothèse** ou d'une théorie"
+      ],
+      [
+       "Du particulier au général (généralisation)",
+       "Démonstration logique, confrontation à la réalité"
+      ],
+      [
+       "Démarche d'**exploration**, plutôt descriptive",
+       "Démarche d'**explication**"
+      ],
+      [
+       "Utile quand un sujet est peu étudié",
+       "Tester hypothèses, modèles, théories"
+      ]
+     ]
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "L'étude du chômage et de l'inflation d'un pays relève de :",
+     "choix": [
+      "La microéconomie",
+      "La macroéconomie",
+      "La comptabilité",
+      "Le marketing"
+     ],
+     "rep": 1,
+     "expl": "Ce sont des agrégats : macroéconomie."
+    },
+    {
+     "type": "qcm",
+     "q": "Le choix d'un consommateur qui maximise son utilité relève de :",
+     "choix": [
+      "La microéconomie",
+      "La macroéconomie",
+      "La méso-économie",
+      "La politique budgétaire"
+     ],
+     "rep": 0,
+     "expl": "Comportement individuel = micro."
+    },
+    {
+     "type": "vf",
+     "q": "La méso-économie se situe à un niveau intermédiaire entre micro et macro.",
+     "rep": true,
+     "expl": "Elle analyse simultanément les deux niveaux."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque méthode à sa caractéristique.",
+     "paires": [
+      [
+       "Part de l'observation des faits",
+       "Inductive"
+      ],
+      [
+       "Part d'une hypothèse",
+       "Déductive"
+      ],
+      [
+       "Démarche d'exploration",
+       "Inductive"
+      ],
+      [
+       "Démarche d'explication",
+       "Déductive"
+      ]
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "La macroéconomie repose sur l'individualisme méthodologique.",
+     "rep": false,
+     "expl": "L'individualisme méthodologique est le propre de la micro ; la macro est holiste."
+    },
+    {
+     "type": "qcm",
+     "q": "Laquelle est une hypothèse de la microéconomie ?",
+     "choix": [
+      "L'État fixe tous les prix",
+      "Les agents sont rationnels",
+      "Le chômage est permanent",
+      "Les marchés sont toujours en déséquilibre"
+     ],
+     "rep": 1,
+     "expl": "Rationalité des agents, équilibre spontané, recherche de l'optimum."
+    }
+   ],
+   "video": {
+    "titre": "Micro, macro et méthodes",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Micro, macro, méso",
+      "sous": "Chapitre 4 · Économie générale",
+      "narration": "On peut regarder l'économie de près, ou de loin. C'est la différence entre micro et macroéconomie."
+     },
+     {
+      "type": "zoom",
+      "titre": "Changer d'échelle",
+      "gauche": "Micro : l'individu",
+      "droite": "Macro : le pays entier",
+      "narration": "La microéconomie part du comportement de chaque individu : un consommateur, une entreprise. La macroéconomie regarde l'économie dans sa globalité, avec des agrégats comme le revenu national, le chômage ou l'inflation."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Micro vs macro",
+      "gauche": {
+       "t": "Micro",
+       "l": [
+        "Agent type",
+        "Rationalité",
+        "Max utilité / profit"
+       ]
+      },
+      "droite": {
+       "t": "Macro",
+       "l": [
+        "Agrégats",
+        "Analyse holiste",
+        "Éclaire la décision publique"
+       ]
+      },
+      "narration": "En micro, on suppose des agents rationnels qui maximisent leur utilité ou leur profit. En macro, on analyse les relations entre les grandes variables pour éclairer les décisions publiques. Et la méso-économie fait le lien entre les deux."
+     },
+     {
+      "type": "image",
+      "titre": "Trois niveaux d'action",
+      "img": "img/eco4/echelles.jpg",
+      "legende": "**Micro** · **méso** · **macro**",
+      "narration": "Regarde ce schéma du cours. Au niveau micro, on aide chaque entreprise à exporter. Au niveau méso, on agit sur les secteurs et les régions. Et au niveau macro, sur le capital, les infrastructures, le capital humain et l'innovation."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Deux méthodes",
+      "gauche": {
+       "t": "Inductive",
+       "l": [
+        "Observation des faits",
+        "Particulier → général",
+        "Exploration"
+       ]
+      },
+      "droite": {
+       "t": "Déductive",
+       "l": [
+        "Hypothèse de départ",
+        "Démonstration",
+        "Explication"
+       ]
+      },
+      "narration": "Côté méthode, l'approche inductive part de l'observation des faits pour généraliser : c'est une exploration. L'approche déductive part d'une hypothèse et la confronte à la réalité : c'est une explication."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Micro : individus, rationalité",
+       "Macro : agrégats, holisme",
+       "Méso : niveau intermédiaire",
+       "Inductive = observation",
+       "Déductive = hypothèse"
+      ],
+      "narration": "Récap : micro pour les individus, macro pour les agrégats, méso entre les deux. Inductive part des faits, déductive part d'une hypothèse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "eco5",
+   "titre": "Les systèmes économiques",
+   "duree": 25,
+   "sources": [
+    "PPT Samihi p.47-57",
+    "Notes Salwa p.4-6"
+   ],
+   "fiche": [
+    {
+     "h": "Définition"
+    },
+    {
+     "p": "Un système économique est un **schéma d'organisation sociétale de la production, de la distribution et de la consommation** des biens et services. Il répond à un même problème : assurer la subsistance des populations dans un monde de rareté."
+    },
+    {
+     "p": "Il se distingue par : le **rôle de l'État**, le **rôle du marché** dans la fixation des prix, la place des **libertés économiques**, la place de la **propriété privée**."
+    },
+    {
+     "tableau": [
+      [
+       "",
+       "Socialiste (planifié)",
+       "Capitaliste (marché)",
+       "Mixte"
+      ],
+      [
+       "Propriété des moyens de production",
+       "**Collective** (terre et capital), nationalisation",
+       "**Privée**",
+       "Privée + publique"
+      ],
+      [
+       "Rôle de l'État",
+       "Central : plan, répartit les revenus, **fixe les prix**",
+       "« Gardien du système » (gendarme) : propriété, concurrence, services publics",
+       "Régule et intervient parfois (nationalisations)"
+      ],
+      [
+       "Mécanisme",
+       "Plan sur 1 ou plusieurs années",
+       "Loi de l'**offre et de la demande**",
+       "Liberté d'entreprise + intervention"
+      ],
+      [
+       "Exemples",
+       "URSS (1917), Cuba, Corée du Nord",
+       "Pays occidentaux",
+       "La majorité des pays occidentaux aujourd'hui"
+      ]
+     ]
+    },
+    {
+     "p": "**Karl Marx** est la référence du socialisme : il critique le capitalisme et le libéralisme."
+    },
+    {
+     "p": "**4 piliers du capitalisme** : propriété privée des moyens de production, liberté économique (entreprendre, faire du profit), marché et concurrence, État gardien du système."
+    },
+    {
+     "attention": "Les notes Salwa disent « quand les prix augmentent, la demande augmente » : c'est faux. Loi de la demande : **quand le prix augmente, la demande diminue** (et l'offre augmente)."
+    },
+    {
+     "p": "En pratique la distinction n'est pas nette : les USA (marché) régulent certains prix ; pendant la COVID-19 les États sont intervenus (vaccins). Il n'existe pas de modèle unique : chaque pays construit sa trajectoire (ex. Maroc : **Nouveau Modèle de Développement**, NMD)."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Dans le système socialiste, les prix sont fixés par :",
+     "choix": [
+      "Le marché",
+      "L'État",
+      "Les banques",
+      "Les syndicats"
+     ],
+     "rep": 1,
+     "expl": "Économie planifiée : l'État fixe la production et les prix."
+    },
+    {
+     "type": "qcm",
+     "q": "Le capitalisme repose principalement sur :",
+     "choix": [
+      "La propriété collective",
+      "La loi de l'offre et de la demande",
+      "Le plan quinquennal",
+      "La gratuité"
+     ],
+     "rep": 1,
+     "expl": "Économie de marché."
+    },
+    {
+     "type": "vf",
+     "q": "Dans le capitalisme, l'État joue le rôle de « gardien du système ».",
+     "rep": true,
+     "expl": "Il protège la propriété privée, assure la concurrence et les services publics."
+    },
+    {
+     "type": "vf",
+     "q": "Quand le prix d'un bien augmente, sa demande augmente.",
+     "rep": false,
+     "expl": "Loi de la demande : prix ↑ → demande ↓."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque système à sa caractéristique.",
+     "paires": [
+      [
+       "Socialiste",
+       "Propriété collective des moyens de production"
+      ],
+      [
+       "Capitaliste",
+       "Propriété privée et concurrence"
+      ],
+      [
+       "Mixte",
+       "État et entreprise privée ont chacun un rôle"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Quel exemple montre l'intervention de l'État dans une économie de marché ?",
+     "choix": [
+      "La distribution des vaccins COVID-19 par l'État",
+      "La concurrence entre deux cafés",
+      "Une entreprise qui fixe son prix",
+      "Un ménage qui épargne"
+     ],
+     "rep": 0,
+     "expl": "Exemple cité dans le cours."
+    },
+    {
+     "type": "qcm",
+     "q": "Qui est la référence du socialisme ?",
+     "choix": [
+      "Adam Smith",
+      "Karl Marx",
+      "Keynes",
+      "Maslow"
+     ],
+     "rep": 1,
+     "expl": "Karl Marx."
+    },
+    {
+     "type": "redaction",
+     "q": "Cite les 4 critères qui distinguent les systèmes économiques.",
+     "corrige": "Le rôle de l'État dans l'économie, le rôle du marché dans la détermination des prix, la place des libertés économiques, la place accordée à la propriété privée.",
+     "motscles": [
+      "État",
+      "marché",
+      "libertés",
+      "propriété"
+     ]
+    }
+   ],
+   "video": {
+    "titre": "Socialisme, capitalisme, économie mixte",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Les systèmes économiques",
+      "sous": "Chapitre 5 · Économie générale",
+      "narration": "Un même problème, la rareté. Mais plusieurs réponses possibles : ce sont les systèmes économiques."
+     },
+     {
+      "type": "puces",
+      "titre": "4 critères pour les distinguer",
+      "puces": [
+       "Rôle de l'État",
+       "Rôle du marché (prix)",
+       "Libertés économiques",
+       "Propriété privée"
+      ],
+      "narration": "Un système économique organise la production, la distribution et la consommation. On les distingue grâce à quatre critères : le rôle de l'État, le rôle du marché dans les prix, les libertés économiques, et la place de la propriété privée."
+     },
+     {
+      "type": "trois",
+      "titre": "Trois systèmes",
+      "items": [
+       "Socialiste : l'État planifie",
+       "Capitaliste : le marché décide",
+       "Mixte : les deux"
+      ],
+      "narration": "Le système socialiste, ou économie planifiée, avec Karl Marx comme référence : propriété collective, l'État planifie et fixe les prix. Le système capitaliste : propriété privée, liberté et loi de l'offre et de la demande. Et le système mixte, où l'État et les entreprises privées ont chacun un rôle."
+     },
+     {
+      "type": "offredemande",
+      "titre": "Loi de l'offre et de la demande",
+      "narration": "Dans le capitalisme, le prix se fixe là où l'offre rencontre la demande. Attention : quand le prix monte, la demande baisse, et l'offre augmente. C'est le point d'équilibre."
+     },
+     {
+      "type": "puces",
+      "titre": "En pratique…",
+      "puces": [
+       "Distinction pas toujours claire",
+       "COVID-19 : l'État distribue les vaccins",
+       "Chaque pays sa trajectoire (NMD au Maroc)"
+      ],
+      "narration": "En pratique, la frontière est floue. Pendant la COVID dix-neuf, les États sont intervenus même dans les économies de marché. Il n'existe pas de modèle unique : chaque pays trace sa trajectoire, comme le Maroc avec le Nouveau Modèle de Développement."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Socialiste : collectif, planifié, prix fixés",
+       "Capitaliste : privé, marché, État gendarme",
+       "Mixte : majorité des pays occidentaux",
+       "Prix ↑ → demande ↓"
+      ],
+      "narration": "À retenir : socialiste planifié, capitaliste de marché, mixte entre les deux. Et n'oublie pas : prix en hausse, demande en baisse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "eco6",
+   "titre": "Croissance et conjoncture",
+   "duree": 25,
+   "sources": [
+    "economie-2.pdf p.1-4",
+    "Cours economie (scanné)"
+   ],
+   "fiche": [
+    {
+     "h": "La croissance"
+    },
+    {
+     "p": "La croissance est l'**augmentation de la production sur une longue période** (augmentation durable de l'activité). Selon **F. Perroux** (1961) : « l'augmentation soutenue pendant une ou plusieurs périodes longues d'un indicateur de dimension, pour une nation le produit global brut ou net en termes réels »."
+    },
+    {
+     "p": "Elle se distingue de l'**expansion** par le critère de la **durée**."
+    },
+    {
+     "h": "Facteurs et moteurs"
+    },
+    {
+     "list": [
+      "**Facteurs endogènes** : le **travail** et le **capital**",
+      "**Résidu** (exogène) : le **progrès technique**",
+      "Autres facteurs : capital humain, Recherche & Développement, qualification",
+      "**Moteurs** : investissement, consommation, commerce extérieur, dépenses publiques",
+      "**Causes immédiates** : productivité horaire, dépenses d'éducation, capital par personne…",
+      "**Causes ultimes** : institutions, idéologies, ordre international, climat politique"
+     ]
+    },
+    {
+     "h": "Les phases de la conjoncture"
+    },
+    {
+     "tableau": [
+      [
+       "Phase",
+       "Définition"
+      ],
+      [
+       "Expansion",
+       "Hausse **momentanée et réversible** de la production (court terme), phase ascendante du cycle"
+      ],
+      [
+       "Ralentissement",
+       "Le taux de croissance diminue mais **reste positif**"
+      ],
+      [
+       "Récession",
+       "Baisse de l'activité : **PIB en recul sur au moins 2 trimestres consécutifs**"
+      ],
+      [
+       "Dépression",
+       "Crise **grave et durable** : baisse de la production, des prix, forte hausse du chômage (ex. 1929-1930)"
+      ]
+     ]
+    },
+    {
+     "p": "**Causes de récession** : surcoût durable de l'énergie et des matières premières, chômage de masse, bulles financières/immobilières, inflation excessive, surendettement…"
+    },
+    {
+     "p": "**Grandes récessions depuis 1945** : 1974-1975 (choc pétrolier 1973), 1992-1993 (bulles + crise du SME), 2008-2009 (subprimes 2007)."
+    },
+    {
+     "h": "Le PIB"
+    },
+    {
+     "p": "Le **Produit Intérieur Brut** est le résultat synthétique de l'activité de production : la **richesse créée pendant une période sur le territoire** du pays."
+    },
+    {
+     "h": "Le Maroc (chiffres du cours)"
+    },
+    {
+     "list": [
+      "COVID-19 : première récession depuis **1995** ; décroissance de plus de 7 % en 2020",
+      "PIB 2020 : 112,22 Mds $ (5e puissance d'Afrique) ; 2024 : **154 Mds $** ; ~165,8 Mds $ prévus en 2025",
+      "Croissance 2023 prévue à 3,1 % (BERD)",
+      "Population 2024 (RGPH) : **36 828 330** habitants"
+     ]
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui distingue la croissance de l'expansion ?",
+     "choix": [
+      "Le pays",
+      "La durée",
+      "La monnaie",
+      "Le secteur"
+     ],
+     "rep": 1,
+     "expl": "La croissance est durable (long terme), l'expansion est momentanée."
+    },
+    {
+     "type": "qcm",
+     "q": "On parle de récession quand le PIB recule pendant au moins :",
+     "choix": [
+      "1 mois",
+      "2 trimestres consécutifs",
+      "5 ans",
+      "10 ans"
+     ],
+     "rep": 1,
+     "expl": "Définition du cours."
+    },
+    {
+     "type": "ordre",
+     "q": "Range de la plus légère à la plus grave.",
+     "items": [
+      "Ralentissement",
+      "Récession",
+      "Dépression"
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Le progrès technique est appelé le « résidu » de la croissance.",
+     "rep": true,
+     "expl": "Ce que travail et capital n'expliquent pas."
+    },
+    {
+     "type": "qcm",
+     "q": "La Grande dépression a suivi le krach de :",
+     "choix": [
+      "1929",
+      "1973",
+      "2008",
+      "1995"
+     ],
+     "rep": 0,
+     "expl": "Années 1930."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque récession à sa cause.",
+     "paires": [
+      [
+       "1974-1975",
+       "Choc pétrolier de 1973"
+      ],
+      [
+       "1992-1993",
+       "Bulles financières et crise du SME"
+      ],
+      [
+       "2008-2009",
+       "Crise des subprimes"
+      ]
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Le PIB passe de 119,7 Mds $ (2019) à 112,22 Mds $ (2020). Calcule le taux de variation en % (arrondi à 0,1).",
+     "rep": -6.2,
+     "tol": 0.1,
+     "unite": "%",
+     "etapes": [
+      "Taux = (valeur finale − valeur initiale) / valeur initiale × 100",
+      "= (112,22 − 119,7) / 119,7 × 100",
+      "≈ −6,2 %"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Le PIB mesure :",
+     "choix": [
+      "La richesse créée sur le territoire pendant une période",
+      "La dette de l'État",
+      "Les exportations seules",
+      "Le nombre de chômeurs"
+     ],
+     "rep": 0,
+     "expl": "Résultat synthétique de l'activité de production."
+    }
+   ],
+   "video": {
+    "titre": "Croissance, récession, dépression",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Croissance et conjoncture",
+      "sous": "Chapitre 6 · Économie",
+      "narration": "Comment évolue une économie dans le temps ? Croissance, expansion, récession, dépression : on fait le point."
+     },
+     {
+      "type": "puces",
+      "titre": "La croissance",
+      "puces": [
+       "Hausse durable de la production",
+       "Mesurée par le PIB",
+       "Perroux : sur longue période"
+      ],
+      "narration": "La croissance, c'est l'augmentation durable de la production, sur une longue période, selon François Perroux. On la mesure avec le PIB, la richesse créée sur le territoire."
+     },
+     {
+      "type": "cyclecourbe",
+      "titre": "Le cycle économique",
+      "narration": "L'activité ne monte pas en ligne droite. Il y a des phases. L'expansion est une hausse momentanée. Puis un ralentissement, où la croissance reste positive. La récession, quand le PIB recule au moins deux trimestres de suite. Et la dépression, une crise grave et durable, comme après le krach de mille neuf cent vingt-neuf."
+     },
+     {
+      "type": "puces",
+      "titre": "Facteurs de croissance",
+      "puces": [
+       "Travail + capital (endogènes)",
+       "Progrès technique = le résidu",
+       "Moteurs : investissement, consommation, commerce extérieur, dépenses publiques"
+      ],
+      "narration": "Deux facteurs principaux : le travail et le capital. Ce qu'ils n'expliquent pas, c'est le résidu : le progrès technique. Les moteurs sont l'investissement, la consommation, le commerce extérieur et les dépenses publiques."
+     },
+     {
+      "type": "chiffres",
+      "titre": "Le Maroc",
+      "items": [
+       [
+        "1995",
+        "dernière récession avant la COVID"
+       ],
+       [
+        "−7 %",
+        "décroissance en 2020"
+       ],
+       [
+        "154 Mds $",
+        "PIB 2024"
+       ],
+       [
+        "36,8 M",
+        "habitants (RGPH 2024)"
+       ]
+      ],
+      "narration": "Au Maroc, la COVID a provoqué la première récession depuis mille neuf cent quatre-vingt-quinze, avec une chute de plus de sept pour cent en deux mille vingt. En deux mille vingt-quatre, le PIB atteint cent cinquante-quatre milliards de dollars."
+     },
+     {
+      "type": "image",
+      "titre": "Le RGPH 2024",
+      "imgs": [
+       "img/eco6/rgph.jpg",
+       "img/eco6/jeunes.jpg"
+      ],
+      "legende": "La population par région · **5,9 millions** de jeunes de 15 à 24 ans",
+      "narration": "Le recensement de deux mille vingt-quatre donne la population de chaque région. Et le Maroc compte cinq virgule neuf millions de jeunes de quinze à vingt-quatre ans."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Croissance = durable ; expansion = momentanée",
+       "Récession = PIB ↓ 2 trimestres",
+       "Dépression = grave et durable",
+       "Progrès technique = résidu"
+      ],
+      "narration": "À retenir : croissance durable, expansion momentanée, récession deux trimestres de recul, dépression grave et durable."
+     }
+    ]
+   }
+  },
+  {
+   "id": "eco7",
+   "titre": "Chômage, inflation, stagflation",
+   "duree": 25,
+   "sources": [
+    "economie-2.pdf p.4-6, 9",
+    "Cours economie (scanné) 2023-2024"
+   ],
+   "fiche": [
+    {
+     "h": "Le chômage"
+    },
+    {
+     "formule": "Taux de chômage = Nombre de chômeurs / Population active (15 ans et +) × 100"
+    },
+    {
+     "p": "**3 grandes causes** :"
+    },
+    {
+     "list": [
+      "**Vision classique / libérale** : marché du travail trop rigide, coût du travail trop élevé (cotisations, SMIG, syndicats), règles administratives lourdes (licenciement, contrats)",
+      "**Vision keynésienne** : demande et activité **insuffisantes** (consommation, investissement, exportations) → faible croissance",
+      "**Inadéquation** entre offre et demande de travail (qualification, mobilité)"
+     ]
+    },
+    {
+     "p": "**Chômage conjoncturel** : lié à la croissance. Croissance ↓ → chômage ↑ ; croissance ↑ → chômage ↓."
+    },
+    {
+     "h": "L'inflation"
+    },
+    {
+     "p": "Hausse **générale, durable, irréversible et auto-entretenue** des prix → **diminution du pouvoir d'achat** de la monnaie. Mesurée au Maroc par l'**indice du coût de la vie (ICV)** / l'IPC (HCP)."
+    },
+    {
+     "formule": "Taux d'inflation = (Indice année N − Indice année N−1) / Indice N−1 × 100"
+    },
+    {
+     "list": [
+      "**Causes** : masse monétaire excessive, demande > offre, hausse des prix importés, hausse des coûts de production, hausses structurelles, anticipations (spirale)",
+      "**Défavorable** à : détenteurs de monnaie, créanciers imprévoyants, exportateurs",
+      "**Favorable** à : débiteurs, détenteurs d'actifs et de stocks, importateurs",
+      "**Contrôle** : politique monétaire (banque centrale, taux directeurs), politique budgétaire et fiscale, politique de change, contrôle des prix et salaires (indexation)"
+     ]
+    },
+    {
+     "h": "La stagflation"
+    },
+    {
+     "p": "**Croissance nulle ou très faible + inflation** (et en général chômage élevé). Terme utilisé en **1965** par **Iain Macleod** (Royaume-Uni) ; caractérise les années **1970** (hausse du pétrole)."
+    },
+    {
+     "h": "Chiffres Maroc (cours)"
+    },
+    {
+     "list": [
+      "Chômage ≈ 9,2 % avant 2020 → 12,7 % fin T3 2020 ; jeunes 15-24 ans > 32 % ; 62 000 postes perdus en 2020",
+      "12,8 % → 11,2 % entre T2 2021 et T2 2022 ; 12,4 % au T2 2023 (HCP)",
+      "Inflation : 7,7 % fin juillet 2022 ; 5,5 % en juin 2023 (alimentaire +12,7 %)"
+     ]
+    }
+   ],
+   "exercices": [
+    {
+     "type": "num",
+     "q": "Un pays compte 1 387 000 chômeurs pour 12 380 000 actifs. Taux de chômage en % (arrondi 0,1) ?",
+     "rep": 11.2,
+     "tol": 0.1,
+     "unite": "%",
+     "etapes": [
+      "Taux = chômeurs / actifs × 100",
+      "= 1 387 000 / 12 380 000 × 100",
+      "≈ 11,2 %"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "L'indice des prix passe de 120 à 126,6. Taux d'inflation en % ?",
+     "rep": 5.5,
+     "tol": 0.05,
+     "unite": "%",
+     "etapes": [
+      "Taux = (126,6 − 120) / 120 × 100",
+      "= 6,6 / 120 × 100",
+      "= 5,5 %"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Pour Keynes, le chômage vient surtout :",
+     "choix": [
+      "D'un coût du travail trop élevé",
+      "D'une demande insuffisante",
+      "D'un excès de monnaie",
+      "Des syndicats"
+     ],
+     "rep": 1,
+     "expl": "Vision keynésienne : demande et activité insuffisantes."
+    },
+    {
+     "type": "qcm",
+     "q": "La stagflation associe :",
+     "choix": [
+      "Forte croissance et inflation",
+      "Croissance faible ou nulle et inflation",
+      "Déflation et croissance",
+      "Plein emploi et baisse des prix"
+     ],
+     "rep": 1,
+     "expl": "Stagnation + inflation."
+    },
+    {
+     "type": "vf",
+     "q": "L'inflation est favorable aux débiteurs.",
+     "rep": true,
+     "expl": "La valeur réelle de leur dette diminue."
+    },
+    {
+     "type": "vf",
+     "q": "L'inflation augmente le pouvoir d'achat de la monnaie.",
+     "rep": false,
+     "expl": "Elle le diminue."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque politique à son outil.",
+     "paires": [
+      [
+       "Politique monétaire",
+       "Taux directeurs de la banque centrale"
+      ],
+      [
+       "Politique budgétaire",
+       "Équilibre offre / demande par dépenses et impôts"
+      ],
+      [
+       "Politique de change",
+       "Appréciation ou dépréciation de la monnaie"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Qui a employé le mot « stagflation » pour la première fois ?",
+     "choix": [
+      "Keynes en 1936",
+      "Iain Macleod en 1965",
+      "Samuelson en 1970",
+      "Marx en 1867"
+     ],
+     "rep": 1,
+     "expl": "Chancelier de l'Échiquier britannique, 1965."
+    },
+    {
+     "type": "redaction",
+     "q": "Cite 4 causes de l'inflation.",
+     "corrige": "Augmentation excessive de la masse monétaire ; demande supérieure à l'offre ; hausse des prix des produits importés ; hausse des coûts de production ; hausses structurelles (défaut de concurrence, prix administrés) ; anticipations psychologiques (spirale).",
+     "motscles": [
+      "monétaire",
+      "demande",
+      "import",
+      "coûts"
+     ]
+    }
+   ],
+   "video": {
+    "titre": "Chômage, inflation, stagflation",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Chômage et inflation",
+      "sous": "Chapitre 7 · Économie",
+      "narration": "Deux indicateurs que tout le monde surveille : le chômage et l'inflation. Et quand les deux s'additionnent, on parle de stagflation."
+     },
+     {
+      "type": "formule",
+      "titre": "Taux de chômage",
+      "formules": [
+       "Taux = Chômeurs / Population active × 100"
+      ],
+      "narration": "Le taux de chômage, c'est le nombre de chômeurs divisé par la population active de quinze ans et plus, fois cent."
+     },
+     {
+      "type": "trois",
+      "titre": "3 causes du chômage",
+      "items": [
+       "Classique : travail trop cher et rigide",
+       "Keynésienne : demande insuffisante",
+       "Inadéquation offre / demande"
+      ],
+      "narration": "Trois explications. Pour les classiques, le travail coûte trop cher et le marché est trop rigide. Pour Keynes, c'est la demande qui est insuffisante. Et enfin, l'inadéquation : des offres d'emploi sans candidats qualifiés."
+     },
+     {
+      "type": "inflation",
+      "titre": "L'inflation",
+      "narration": "L'inflation est une hausse générale et durable des prix. Avec le même billet, tu achètes de moins en moins : le pouvoir d'achat baisse. Au Maroc, on la mesure avec l'indice des prix du HCP."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Qui gagne, qui perd ?",
+      "gauche": {
+       "t": "Favorable",
+       "l": [
+        "Débiteurs",
+        "Détenteurs d'actifs, de stocks",
+        "Importateurs"
+       ]
+      },
+      "droite": {
+       "t": "Défavorable",
+       "l": [
+        "Détenteurs de monnaie",
+        "Créanciers imprévoyants",
+        "Exportateurs"
+       ]
+      },
+      "narration": "L'inflation favorise ceux qui ont des dettes et ceux qui possèdent des actifs. Elle pénalise ceux qui gardent de la monnaie, les créanciers imprévoyants et les exportateurs."
+     },
+     {
+      "type": "puces",
+      "titre": "La stagflation",
+      "puces": [
+       "Croissance nulle ou faible",
+       "+ inflation",
+       "+ chômage élevé",
+       "Macleod 1965 · années 1970"
+      ],
+      "narration": "La stagflation combine une croissance faible ou nulle et de l'inflation, souvent avec du chômage. Le mot est utilisé en mille neuf cent soixante-cinq par Iain Macleod, et décrit les années soixante-dix et le choc pétrolier."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Chômage : classique, keynésien, inadéquation",
+       "Inflation = pouvoir d'achat ↓",
+       "Outils : monétaire, budgétaire, change",
+       "Stagflation = stagnation + inflation"
+      ],
+      "narration": "À retenir : trois causes du chômage, l'inflation réduit le pouvoir d'achat, trois politiques pour la contrôler, et la stagflation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "eco8",
+   "titre": "Économie marocaine : échanges, budget, dette",
+   "duree": 30,
+   "sources": [
+    "economie-2.pdf p.6-19",
+    "Cours economie (scanné) 2023-2025"
+   ],
+   "fiche": [
+    {
+     "h": "Commerce extérieur"
+    },
+    {
+     "formule": "Balance commerciale = Exportations − Importations      Taux de couverture = Exportations / Importations × 100"
+    },
+    {
+     "p": "Balance **négative** = importations > exportations = **déficit commercial**. Le Maroc adopte le **système du commerce spécial** (définition assouplie)."
+    },
+    {
+     "list": [
+      "Exportations clés : **phosphates et dérivés**, automobile, agriculture/agroalimentaire, textile et cuir, aéronautique",
+      "Importations clés : énergie (gas-oils, fuel), biens d'équipement, demi-produits (ammoniac)",
+      "Fin mars 2022 : import 165,55 MMDH, export 99,98 MMDH → taux de couverture 60,4 %",
+      "Avril 2023 : taux de couverture 61,5 % (contre 61,2 %)",
+      "Le Maroc est le **premier destinataire des IDE** dans le continent africain (cours)"
+     ]
+    },
+    {
+     "p": "**IDE** = Investissements Directs Étrangers ; **IDME** = Investissements Directs Marocains à l'Étranger ; **MRE** = transferts des Marocains Résidents à l'Étranger."
+    },
+    {
+     "h": "Politique économique du Maroc"
+    },
+    {
+     "list": [
+      "Depuis les années **80** : ouverture et libéralisation des échanges",
+      "Accords de libre-échange (UE, USA, Turquie, pays arabes)",
+      "Infrastructures : **Tanger Med**, autoroutes, ferroviaire, Plan Azur",
+      "Libéralisation : énergie (> 70 % privé), télécoms (Orange, Maroc Telecom, INWI), concessions eau/électricité",
+      "Instruments : contrats-programmes sectoriels, promotion des PME, attractivité des IDE (baisse de l'IS…)"
+     ]
+    },
+    {
+     "h": "La loi de finances"
+    },
+    {
+     "p": "Loi qui **présente les recettes et les dépenses de l'État** ; c'est le cadre qui permet au **Parlement d'approuver le budget**. PLF = Projet de Loi de Finances."
+    },
+    {
+     "list": [
+      "PLF 2021 : déficit budgétaire ≈ 7,5 % du PIB (contre 3,5 % prévu), contexte COVID",
+      "PLF 2023 : État social (allocations familiales, santé, retraites), relance par l'investissement, justice spatiale, marges budgétaires ; programme AWRACH (250 000 emplois), Intelaka, FORSA",
+      "PLF 2025 : loi-cadre **69-19** portant réforme fiscale (assises de Skhirat, 3-4 mai 2019)"
+     ]
+    },
+    {
+     "h": "La dette publique"
+    },
+    {
+     "p": "Totalité des **engagements de l'État** à une date donnée. Quand les recettes ne couvrent pas les dépenses → **déficit public** → l'État **émet des obligations** sur les marchés. Si les taux montent trop → **crise de la dette** (Grèce, Italie, Espagne)."
+    },
+    {
+     "attention": "Ne pas confondre **dette publique** (dette de l'État) et **dette extérieure** (emprunts de tous les agents auprès de prêteurs étrangers)."
+    },
+    {
+     "list": [
+      "Dette publique : 45,4 % du PIB (2008) → 58,2 % (2012)",
+      "Dette extérieure publique fin 2019 : 339,9 Mds DH (29,5 % du PIB) ; créanciers multilatéraux (BIRD 1er), bilatéraux (France 1er), privés",
+      "Dette du Trésor 2022 ≈ 960 Mds DH ; dette publique directe ≈ 77,1 % du PIB (FMI)",
+      "Gestion active de la dette intérieure : rachats/échanges de titres pour réduire le **risque de refinancement**"
+     ]
+    }
+   ],
+   "exercices": [
+    {
+     "type": "num",
+     "q": "Exportations 99,98 MMDH, importations 165,55 MMDH. Taux de couverture en % (arrondi 0,1) ?",
+     "rep": 60.4,
+     "tol": 0.1,
+     "unite": "%",
+     "etapes": [
+      "Taux de couverture = Export / Import × 100",
+      "= 99,98 / 165,55 × 100",
+      "≈ 60,4 %"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "Avec les mêmes chiffres, calcule la balance commerciale (MMDH).",
+     "rep": -65.57,
+     "tol": 0.01,
+     "unite": "MMDH",
+     "etapes": [
+      "Balance = Export − Import",
+      "= 99,98 − 165,55",
+      "= −65,57 MMDH → déficit commercial"
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Une balance commerciale négative signifie un excédent commercial.",
+     "rep": false,
+     "expl": "Négative = importations > exportations = déficit."
+    },
+    {
+     "type": "qcm",
+     "q": "La loi de finances présente :",
+     "choix": [
+      "Les recettes et dépenses de l'État",
+      "Les comptes des entreprises",
+      "Les salaires du privé",
+      "Les prix du marché"
+     ],
+     "rep": 0,
+     "expl": "Elle permet au Parlement d'approuver le budget."
+    },
+    {
+     "type": "qcm",
+     "q": "Pour financer son déficit, un État :",
+     "choix": [
+      "Emprunte surtout auprès d'une banque comme un ménage",
+      "Émet des obligations sur les marchés",
+      "Imprime des billets sans limite",
+      "Vend ses ministères"
+     ],
+     "rep": 1,
+     "expl": "Il émet des titres, essentiellement des obligations."
+    },
+    {
+     "type": "vf",
+     "q": "Dette publique et dette extérieure, c'est la même chose.",
+     "rep": false,
+     "expl": "La dette extérieure concerne tous les agents envers des prêteurs étrangers."
+    },
+    {
+     "type": "qcm",
+     "q": "Premier produit d'exportation cité pour le Maroc :",
+     "choix": [
+      "Le pétrole",
+      "Les phosphates et dérivés",
+      "Le café",
+      "L'acier"
+     ],
+     "rep": 1,
+     "expl": "Le Maroc est le principal exportateur de phosphates."
+    },
+    {
+     "type": "qcm",
+     "q": "Que signifie IDE ?",
+     "choix": [
+      "Indice des Dépenses de l'État",
+      "Investissements Directs Étrangers",
+      "Impôt Direct sur l'Épargne",
+      "Importations Diverses Européennes"
+     ],
+     "rep": 1,
+     "expl": "Investissements Directs Étrangers."
+    },
+    {
+     "type": "num",
+     "q": "Le Trésor passe de 886 Mds DH (2021) à 960 Mds DH (2022) de dette. Hausse en % (arrondi 0,1) ?",
+     "rep": 8.4,
+     "tol": 0.1,
+     "unite": "%",
+     "etapes": [
+      "(960 − 886) / 886 × 100",
+      "= 74 / 886 × 100",
+      "≈ 8,4 %"
+     ]
+    }
+   ],
+   "video": {
+    "titre": "Le Maroc : échanges, budget et dette",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Économie marocaine",
+      "sous": "Chapitre 8 · Économie",
+      "narration": "Dernier chapitre : le commerce extérieur du Maroc, la loi de finances, et la dette publique."
+     },
+     {
+      "type": "balancecom",
+      "titre": "Balance commerciale",
+      "export": 99.98,
+      "import": 165.55,
+      "narration": "La balance commerciale, c'est les exportations moins les importations. Fin mars deux mille vingt-deux, le Maroc exporte environ cent milliards de dirhams et importe cent soixante-cinq milliards. La balance est négative : c'est un déficit commercial."
+     },
+     {
+      "type": "formule",
+      "titre": "Taux de couverture",
+      "formules": [
+       "Taux de couverture = Export / Import × 100",
+       "99,98 / 165,55 × 100 ≈ 60,4 %"
+      ],
+      "narration": "Le taux de couverture mesure la part des importations payée par les exportations : exportations divisées par importations, fois cent. Ici, environ soixante virgule quatre pour cent."
+     },
+     {
+      "type": "puces",
+      "titre": "Ce que le Maroc échange",
+      "puces": [
+       "Export : phosphates, automobile, textile, aéronautique, agroalimentaire",
+       "Import : énergie, biens d'équipement, demi-produits",
+       "1er destinataire des IDE en Afrique"
+      ],
+      "narration": "Le Maroc exporte surtout des phosphates, des voitures, du textile, de l'aéronautique et de l'agroalimentaire. Il importe de l'énergie, des biens d'équipement et des demi-produits."
+     },
+     {
+      "type": "image",
+      "titre": "Les importations en images",
+      "imgs": [
+       "img/eco8/importations.jpg",
+       "img/eco8/gasoil.jpg"
+      ],
+      "legende": "Importations 2024 · gasoil et fuel : **poids** et **prix**",
+      "narration": "À gauche, les importations mois par mois en deux mille vingt-quatre. À droite, l'énergie : le gasoil et le fuel, leur poids et leur prix de deux mille dix-neuf à deux mille vingt-trois."
+     },
+     {
+      "type": "puces",
+      "titre": "La loi de finances",
+      "puces": [
+       "Recettes + dépenses de l'État",
+       "Approuvée par le Parlement",
+       "PLF 2023 : État social, investissement",
+       "PLF 2025 : loi-cadre 69-19 (réforme fiscale)"
+      ],
+      "narration": "La loi de finances présente les recettes et les dépenses de l'État. C'est elle qui permet au Parlement d'approuver le budget."
+     },
+     {
+      "type": "dette",
+      "titre": "La dette publique",
+      "narration": "Quand les recettes ne suffisent pas, l'État est en déficit. Il émet alors des obligations sur les marchés et paie des intérêts. Si les taux montent trop, c'est la crise de la dette, comme en Grèce. Attention : la dette publique est celle de l'État, la dette extérieure est celle de tous les agents envers l'étranger."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Balance = Export − Import",
+       "Couverture = Export / Import × 100",
+       "Loi de finances = budget de l'État",
+       "Dette publique ≠ dette extérieure"
+      ],
+      "narration": "À retenir : balance commerciale, taux de couverture, loi de finances, et la différence entre dette publique et dette extérieure. Bon courage pour l'examen !"
+     }
+    ]
+   }
+  }
+ ]
+}

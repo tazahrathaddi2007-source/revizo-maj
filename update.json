@@ -1,0 +1,374 @@
+{
+ "appVersion": "1.1.2",
+ "contentVersion": "2026.12.05.0142",
+ "notes": "Vidéos refaites (animation, sons, formules Manim), exercices RDM avec schémas, 4 examens blancs par matière",
+ "files": [
+  {
+   "p": "amenagement/matiere.json",
+   "s": 70430,
+   "h": "323ef1c8a3d0b5cc28c0961cae5e7133"
+  },
+  {
+   "p": "amenagement/pdf/00 - Fiches de revision.pdf",
+   "s": 400080,
+   "h": "86bb20b952a0d8d3953051fc6ae34754"
+  },
+  {
+   "p": "amenagement/pdf/01 - Exercices corriges.pdf",
+   "s": 302779,
+   "h": "ac0139a439a37906aa348160ce8fc4bb"
+  },
+  {
+   "p": "amenagement/pdf/02 - Examen blanc 1.pdf",
+   "s": 196043,
+   "h": "1ee15498565e95cb1ad9b298b8ea680a"
+  },
+  {
+   "p": "amenagement/pdf/03 - Examen blanc 2.pdf",
+   "s": 182625,
+   "h": "d169652f5ab5d303cbddb1d519386ad6"
+  },
+  {
+   "p": "amenagement/pdf/04 - Examen blanc 3.pdf",
+   "s": 180462,
+   "h": "faf61ae66d5dd006066c3afaf515eee0"
+  },
+  {
+   "p": "amenagement/pdf/05 - Examen blanc 4.pdf",
+   "s": 183947,
+   "h": "df26df4c5a4b674ea7945bf98fb8689c"
+  },
+  {
+   "p": "amenagement/pdf/pdf.json",
+   "s": 746,
+   "h": "c3d4038ef78dcfa2feeebee30a8f8238"
+  },
+  {
+   "p": "amenagement/videos/at1.mp4",
+   "s": 6036082,
+   "h": "cf91da2b4ea2c7097e76cc86ff396496"
+  },
+  {
+   "p": "amenagement/videos/at2.mp4",
+   "s": 5836442,
+   "h": "a51287880a0081823c8ea373b017da40"
+  },
+  {
+   "p": "amenagement/videos/at3.mp4",
+   "s": 5088645,
+   "h": "ce425797d40e0f93af7a74355f0e295a"
+  },
+  {
+   "p": "amenagement/videos/at4.mp4",
+   "s": 5368838,
+   "h": "b018c805bece6b1f6a99d083d540b124"
+  },
+  {
+   "p": "amenagement/videos/at5.mp4",
+   "s": 7065803,
+   "h": "eb1c22c041623a4f9ac1eaefaec150eb"
+  },
+  {
+   "p": "amenagement/videos/at6.mp4",
+   "s": 10180652,
+   "h": "3962dfc03d477495f58463f83bf9fe48"
+  },
+  {
+   "p": "eco/matiere.json",
+   "s": 73975,
+   "h": "c4110aedfe7ce4306f4426c196e969b4"
+  },
+  {
+   "p": "eco/pdf/00 - Fiches de revision.pdf",
+   "s": 356857,
+   "h": "01c94632dc39c9a8ee60470f7a5f4c17"
+  },
+  {
+   "p": "eco/pdf/01 - Exercices corriges.pdf",
+   "s": 375886,
+   "h": "7787d8765a3b52ebcd3a85f620c01ecf"
+  },
+  {
+   "p": "eco/pdf/02 - Examen blanc 1.pdf",
+   "s": 252659,
+   "h": "98093fad3eea5d3418934f828874aa3c"
+  },
+  {
+   "p": "eco/pdf/03 - Examen blanc 2.pdf",
+   "s": 232831,
+   "h": "4b4d52f49f351d1e9730e83a3356997f"
+  },
+  {
+   "p": "eco/pdf/04 - Examen blanc 3.pdf",
+   "s": 240463,
+   "h": "4e0989860a607f7e84c0fff159080605"
+  },
+  {
+   "p": "eco/pdf/05 - Examen blanc 4.pdf",
+   "s": 253091,
+   "h": "f9e383ab277a46afa36d89b7edb1f17d"
+  },
+  {
+   "p": "eco/pdf/pdf.json",
+   "s": 746,
+   "h": "c3d4038ef78dcfa2feeebee30a8f8238"
+  },
+  {
+   "p": "eco/videos/eco1.mp4",
+   "s": 8719666,
+   "h": "da9f81017bd70542cd1b994fd729b23b"
+  },
+  {
+   "p": "eco/videos/eco2.mp4",
+   "s": 6877650,
+   "h": "1e476f1fe99013ef3fbf3cd5fc5adcba"
+  },
+  {
+   "p": "eco/videos/eco3.mp4",
+   "s": 7523344,
+   "h": "bcb95aa1377cd7d25c4fe3bd3599cfb5"
+  },
+  {
+   "p": "eco/videos/eco4.mp4",
+   "s": 6607436,
+   "h": "4c9c985c7815a510560640599e77b9ca"
+  },
+  {
+   "p": "eco/videos/eco5.mp4",
+   "s": 6898519,
+   "h": "ec928eaa3651f149b44095a11731f0d9"
+  },
+  {
+   "p": "eco/videos/eco6.mp4",
+   "s": 8530815,
+   "h": "de60356d63012974edb195da499334fd"
+  },
+  {
+   "p": "eco/videos/eco7.mp4",
+   "s": 7498889,
+   "h": "5c3dfb66c6d3c07597120c7e76207693"
+  },
+  {
+   "p": "eco/videos/eco8.mp4",
+   "s": 9162277,
+   "h": "6d620202d8318d1454b7e517c65d2127"
+  },
+  {
+   "p": "hta/matiere.json",
+   "s": 102333,
+   "h": "63e075e64290daf0fb24771911d004b9"
+  },
+  {
+   "p": "hta/pdf/00 - Fiches de revision.pdf",
+   "s": 520762,
+   "h": "ceb5c7941557d389808c018bc297c64e"
+  },
+  {
+   "p": "hta/pdf/01 - Exercices corriges.pdf",
+   "s": 440618,
+   "h": "87f5864059ae26d1fb5fb4ea9c614311"
+  },
+  {
+   "p": "hta/pdf/02 - Examen blanc 1.pdf",
+   "s": 272900,
+   "h": "2b1f6b9d112352941268b0bbce789b71"
+  },
+  {
+   "p": "hta/pdf/03 - Examen blanc 2.pdf",
+   "s": 259935,
+   "h": "eef3b7cf2c77fb2fe4f8e6cf93bd7ff3"
+  },
+  {
+   "p": "hta/pdf/04 - Examen blanc 3.pdf",
+   "s": 268893,
+   "h": "73bc82746f5825dffbdd9663af03260b"
+  },
+  {
+   "p": "hta/pdf/05 - Examen blanc 4.pdf",
+   "s": 266523,
+   "h": "bb8e9dbe45ef607af6039c1f7d6dd63e"
+  },
+  {
+   "p": "hta/pdf/pdf.json",
+   "s": 746,
+   "h": "c3d4038ef78dcfa2feeebee30a8f8238"
+  },
+  {
+   "p": "hta/videos/hta1.mp4",
+   "s": 9302435,
+   "h": "5a3322415e8a4fb5ccc32b698a00574b"
+  },
+  {
+   "p": "hta/videos/hta2.mp4",
+   "s": 7445407,
+   "h": "0b5bce52aeea8d2eaf7a8a6be84817b6"
+  },
+  {
+   "p": "hta/videos/hta3.mp4",
+   "s": 20949486,
+   "h": "953c80ff10bf4d2046439c3c9148482d"
+  },
+  {
+   "p": "hta/videos/hta4.mp4",
+   "s": 10210625,
+   "h": "70fa56be1cff73dedde33b820aac92cd"
+  },
+  {
+   "p": "hta/videos/hta5.mp4",
+   "s": 9895619,
+   "h": "4bbb1a7a3d941ac683b787bb46367e63"
+  },
+  {
+   "p": "hta/videos/hta6.mp4",
+   "s": 11867227,
+   "h": "eaa77d76e82ddf60ae16c5e0b054229a"
+  },
+  {
+   "p": "hta/videos/hta7.mp4",
+   "s": 6612252,
+   "h": "6fecd010c6443cda67315812f7ba34e8"
+  },
+  {
+   "p": "hta/videos/hta8.mp4",
+   "s": 11772576,
+   "h": "f8c67f687bac7ef8429dac192b4e6f2f"
+  },
+  {
+   "p": "rdm/matiere.json",
+   "s": 298323,
+   "h": "9a4cb0b09c6a3b891f145e52bebe845c"
+  },
+  {
+   "p": "rdm/pdf/00 - Fiches de revision.pdf",
+   "s": 257496,
+   "h": "782f69bfd46b299bfd749c81fcff702e"
+  },
+  {
+   "p": "rdm/pdf/01 - Exercices corriges.pdf",
+   "s": 608657,
+   "h": "383e09e4eba5dadd0b3dc02e0dcecde8"
+  },
+  {
+   "p": "rdm/pdf/02 - Examen blanc 1.pdf",
+   "s": 268295,
+   "h": "3e573b994e29264c463de1916bf24442"
+  },
+  {
+   "p": "rdm/pdf/03 - Examen blanc 2.pdf",
+   "s": 268231,
+   "h": "310521c6528fbd1c24020f204f70f49f"
+  },
+  {
+   "p": "rdm/pdf/04 - Examen blanc 3.pdf",
+   "s": 217552,
+   "h": "1f475c79880f22f7cce9cf455829a4aa"
+  },
+  {
+   "p": "rdm/pdf/05 - Examen blanc 4.pdf",
+   "s": 249468,
+   "h": "7067c28ea7551ad81bb6f2b0399bbe6a"
+  },
+  {
+   "p": "rdm/pdf/pdf.json",
+   "s": 746,
+   "h": "c3d4038ef78dcfa2feeebee30a8f8238"
+  },
+  {
+   "p": "rdm/videos/rdm1.mp4",
+   "s": 9921105,
+   "h": "344acf0c3789686375ebba7bfb6fe422"
+  },
+  {
+   "p": "rdm/videos/rdm2.mp4",
+   "s": 9253184,
+   "h": "3d31d50690fd8ee6722666cd467bd11d"
+  },
+  {
+   "p": "rdm/videos/rdm3.mp4",
+   "s": 8470164,
+   "h": "088abd76e70a5f94f874ea09e6e57e9a"
+  },
+  {
+   "p": "rdm/videos/rdm4.mp4",
+   "s": 9442307,
+   "h": "4c7cbec7badc1631b897718e552156df"
+  },
+  {
+   "p": "rdm/videos/rdm5.mp4",
+   "s": 7937545,
+   "h": "b271114de3f6e1b74a745209fa80c495"
+  },
+  {
+   "p": "structure/matiere.json",
+   "s": 70332,
+   "h": "4f439409c58d9b0c05a7617060fc7898"
+  },
+  {
+   "p": "structure/pdf/00 - Fiches de revision.pdf",
+   "s": 430757,
+   "h": "7b2f4cccfe79c033b6bc664e2f24283f"
+  },
+  {
+   "p": "structure/pdf/01 - Exercices corriges.pdf",
+   "s": 394085,
+   "h": "e8415a529dd1e3c32e45f61497b92633"
+  },
+  {
+   "p": "structure/pdf/02 - Examen blanc 1.pdf",
+   "s": 267524,
+   "h": "713cba85cda75e032873a197088da082"
+  },
+  {
+   "p": "structure/pdf/03 - Examen blanc 2.pdf",
+   "s": 250928,
+   "h": "3e17d005a29188f91e105dbc4f6532ee"
+  },
+  {
+   "p": "structure/pdf/04 - Examen blanc 3.pdf",
+   "s": 235739,
+   "h": "9d91446952e5c819afac2048d4cc3f41"
+  },
+  {
+   "p": "structure/pdf/05 - Examen blanc 4.pdf",
+   "s": 240969,
+   "h": "6941cc1f0c05da23c1ae9919c282c103"
+  },
+  {
+   "p": "structure/pdf/pdf.json",
+   "s": 746,
+   "h": "c3d4038ef78dcfa2feeebee30a8f8238"
+  },
+  {
+   "p": "structure/videos/st1.mp4",
+   "s": 13428459,
+   "h": "b7065630fc532aed752a95482d6dc90b"
+  },
+  {
+   "p": "structure/videos/st2.mp4",
+   "s": 15200704,
+   "h": "e46a4894a05598c41e90fd252f17e456"
+  },
+  {
+   "p": "structure/videos/st3.mp4",
+   "s": 14198305,
+   "h": "0dd8216894298afdeb51b3dfe344fe20"
+  },
+  {
+   "p": "structure/videos/st4.mp4",
+   "s": 11033092,
+   "h": "92faee57b07c0089567a452d6951bec0"
+  },
+  {
+   "p": "structure/videos/st5.mp4",
+   "s": 10603804,
+   "h": "7a252777cb33da732bb7255a128a1afa"
+  },
+  {
+   "p": "structure/videos/st6.mp4",
+   "s": 14015981,
+   "h": "404b96706ba8f898bd72efb2d5d73c55"
+  }
+ ],
+ "app": "https://github.com/tazahrathaddi2007-source/revizo-maj/releases/download/v1.1.2/app-1.1.2.zip",
+ "apk": "Revizo.apk"
+}

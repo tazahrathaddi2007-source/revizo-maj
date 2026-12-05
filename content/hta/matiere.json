@@ -1,0 +1,2521 @@
+{
+ "id": "hta",
+ "nom": "Histoire et théorie de l'architecture",
+ "couleur": "#a855f7",
+ "icone": "🏛️",
+ "description": "HTA : de la Renaissance au classicisme français. Brunelleschi, le projet, la perspective, Léonard, Bramante, le maniérisme, les villas, le baroque, les places royales et la ville classique.",
+ "sources": [
+  "Séances 1 à 10 (2022)",
+  "HTA 13 Oct 2022 (Renaissance, scan)",
+  "Dictionnaire HTA"
+ ],
+ "chapitres": [
+  {
+   "id": "hta1",
+   "titre": "La Renaissance : contexte et modernité",
+   "duree": 25,
+   "sources": [
+    "Séance 1 (22-09-2022)",
+    "Séance 2 (29-09-2022) p.1-3",
+    "Photo diapo J.-L. Cohen"
+   ],
+   "fiche": [
+    {
+     "h": "Définition et périodes"
+    },
+    {
+     "p": "La **Renaissance** est un mouvement de l'histoire européenne né en **Italie** après le Moyen Âge, au début des temps modernes. Elle puise à la source de l'**Antiquité** et remplace le **style gothique**."
+    },
+    {
+     "list": [
+      "**Prémices** : du XIIIe au XIVe siècle",
+      "**XVe siècle** : les grandes découvertes lancent l'Europe",
+      "**XVIe siècle** : la Renaissance règne sur l'ensemble de l'Europe"
+     ]
+    },
+    {
+     "p": "On la divise en trois périodes : **haute Renaissance**, **Renaissance classique**, **Renaissance tardive** (= le maniérisme)."
+    },
+    {
+     "h": "Pourquoi l'Europe se lance au XVe siècle"
+    },
+    {
+     "list": [
+      "**Grandes découvertes / expéditions maritimes** : début d'unification du monde, essor économique, croissance des richesses",
+      "**Cités-États d'Italie centrale** : une nouvelle classe sociale cherche une identité, un symbole propre, et recourt à la **commande artistique**",
+      "Les artistes passent du niveau des **artisans** à celui des **intellectuels** (attitude des savants)",
+      "L'art devient une **profession** (avant, on travaillait surtout pour l'Église)",
+      "Accent sur l'**observation** → développement de l'optique et de la **perspective**, outil d'interaction avec l'espace"
+     ]
+    },
+    {
+     "p": "**Alberti** (peintre, architecte, auteur, « médiateur ») : l'art est un **instrument de connaissance objectif** — on quitte les mythes pour l'observation directe de l'univers."
+    },
+    {
+     "tableau": [
+      [
+       "Moyen Âge",
+       "Renaissance"
+      ],
+      [
+       "Un ensemble d'**artisans** discute des solutions, suit les traditions",
+       "Un **individu** impose son point de vue"
+      ],
+      [
+       "La religion montre une réalité « prête »",
+       "**Humanisme** : la vérité est dans l'homme, l'expérience humaine et la réalité matérielle"
+      ],
+      [
+       "Architecture = grands monuments grecs et romains seulement",
+       "Conscience de l'histoire : les autres architectures (islamique, chinoise, gothique) sont cohérentes dans leur système de pensée"
+      ]
+     ]
+    },
+    {
+     "p": "Pour certains historiens, la Renaissance est un moment fondé sur une **rupture**, ou plutôt une **conscience de rupture** (ex. : la religion questionnée par la découverte d'autres cultures). **René Rémond** : comprendre le changement de la représentation du monde. **Jean Delumeau** : terminologie de la Renaissance."
+    },
+    {
+     "h": "Les 4 caractéristiques (René Rémond)"
+    },
+    {
+     "list": [
+      "**1. L'imprimerie**, nouveau mode de diffusion de l'information",
+      "**2. La lecture scientifique des textes** (la Bible traduite en français, anglais…)",
+      "**3. Le changement des représentations du monde** (ex. : la Terre plate)",
+      "**4. La remise en œuvre de la culture antique**"
+     ]
+    },
+    {
+     "p": "Avant l'imprimerie : écriture réservée aux savants, seul le **latin**, quasi-monopole des universités (méthode **scolastique**), ouvrages rares. Le cours ajoute aussi : passage de la **valeur d'usage** à la **valeur d'échange**, et apparition du **mouvement humaniste**."
+    },
+    {
+     "h": "Les Lumières et les 3 processus de modernisation"
+    },
+    {
+     "formule": "Kant (1724-1804) : « libérer l'Homme de sa propre immaturité » · Schiller (1759-1805) : « ne te fie qu'à ton propre entendement »"
+    },
+    {
+     "p": "Seul l'**esprit critique**, déterminé par la **raison**, doit établir la vérité ou la fausseté et définir les normes éthiques, politiques et sociales."
+    },
+    {
+     "tableau": [
+      [
+       "Processus",
+       "Ce qu'il faut retenir"
+      ],
+      [
+       "**Rationalisation**",
+       "Objectivation du monde par les **sciences exactes** et la raison ; l'explication rationnelle remplace tradition, religion et héritage → **sécularisation**"
+      ],
+      [
+       "**Différenciation**",
+       "Séparation de ce qui ne faisait qu'**UN** dans les sociétés archaïques ; relâchement de la triade **Dieu / sujet / monde** ; autonomisation des champs ; spécialisation (→ figure distincte de l'**architecte**)"
+      ],
+      [
+       "**Subjectivation**",
+       "Subjectivation des acteurs, autonomisation voire **atomisation** des individus, regard au départ du « **je** », création = traduction personnelle d'une vision du monde"
+      ]
+     ]
+    },
+    {
+     "p": "**Conséquences pour l'architecture** : effritement des traditions ; abandon de l'**imitation** (construire selon les types en vigueur) au profit de l'**invention** ; émergence de l'idée de **projet** et d'une maîtrise du futur → notion d'**utopie moderne**. L'individu n'est plus confondu avec la communauté."
+    },
+    {
+     "h": "Modernité / modernisation (Jean-Louis Cohen)"
+    },
+    {
+     "tableau": [
+      [
+       "Modernité",
+       "Modernisation"
+      ],
+      [
+       "Question d'**écriture** et de **culture**",
+       "**Transformation sociale** qu'un pays comme le Maroc a subie avec l'industrialisation et la métamorphose d'une partie de son agriculture"
+      ]
+     ]
+    },
+    {
+     "p": "L'**architecture marocaine** est prise entre les deux : déterminée par la modernité (volonté de **formes nouvelles**) et au service d'un **processus de changement social**."
+    },
+    {
+     "attention": "Certaines notes écrivent « processus de schématisation sociale » : la diapo de J.-L. Cohen dit « processus de **changement social** »."
+    },
+    {
+     "astuce": "Plan type en dissertation : contexte (découvertes, cités-États) → caractéristiques (Rémond) → 3 processus → conséquences pour l'architecture (invention, projet)."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Où la Renaissance est-elle née ?",
+     "choix": [
+      "En France",
+      "En Italie",
+      "En Espagne",
+      "En Angleterre"
+     ],
+     "rep": 1,
+     "expl": "Mouvement apparu en Italie après le Moyen Âge, puis répandu en Europe au XVIe siècle."
+    },
+    {
+     "type": "qcm",
+     "q": "Selon René Rémond, laquelle de ces propositions N'EST PAS une caractéristique de la Renaissance ?",
+     "choix": [
+      "L'invention de l'imprimerie",
+      "La lecture scientifique des textes",
+      "Le retour au style gothique",
+      "La remise en œuvre de la culture antique"
+     ],
+     "rep": 2,
+     "expl": "La Renaissance remplace le gothique. Les 4 caractéristiques : imprimerie, lecture scientifique, changement des représentations du monde, culture antique."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque processus de modernisation à son idée clé.",
+     "paires": [
+      [
+       "Objectivation du monde par les sciences et la raison",
+       "Rationalisation"
+      ],
+      [
+       "Relâchement de la triade Dieu / sujet / monde",
+       "Différenciation"
+      ],
+      [
+       "Regard sur le monde au départ du « je »",
+       "Subjectivation"
+      ],
+      [
+       "Sécularisation de la société",
+       "Rationalisation"
+      ]
+     ]
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque citation à son auteur.",
+     "paires": [
+      [
+       "« Libérer l'Homme de sa propre immaturité »",
+       "Kant"
+      ],
+      [
+       "« Ne te fie qu'à ton propre entendement »",
+       "Schiller"
+      ],
+      [
+       "Modernité = question d'écriture et de culture",
+       "Jean-Louis Cohen"
+      ]
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Avant la Renaissance, les artistes travaillaient surtout pour l'Église.",
+     "rep": true,
+     "expl": "À la Renaissance, l'art devient une profession et les artistes s'élèvent au rang d'intellectuels."
+    },
+    {
+     "type": "vf",
+     "q": "La modernisation est d'abord une question d'écriture et de culture.",
+     "rep": false,
+     "expl": "C'est la modernité. La modernisation = transformation sociale (industrialisation, agriculture)."
+    },
+    {
+     "type": "ordre",
+     "q": "Range dans l'ordre chronologique.",
+     "items": [
+      "Prémices de la Renaissance (XIIIe-XIVe s.)",
+      "Grandes découvertes (XVe s.)",
+      "La Renaissance règne sur l'Europe (XVIe s.)",
+      "Les Lumières (Kant, Schiller)"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Pour l'humanisme de la Renaissance, où se trouve la vérité ?",
+     "choix": [
+      "Uniquement dans les textes divins",
+      "Dans l'homme, l'expérience humaine et la réalité matérielle",
+      "Dans la tradition des corporations",
+      "Dans l'imitation des types"
+     ],
+     "rep": 1,
+     "expl": "Rupture : la vérité est dans l'homme lui-même, sans recourir aux textes divins."
+    },
+    {
+     "type": "redaction",
+     "q": "Expliquez les trois processus de modernisation et leurs conséquences sur l'architecture.",
+     "corrige": "Rationalisation : objectivation du monde par les sciences exactes et la raison, l'explication rationnelle remplace tradition et religion (sécularisation). Différenciation : séparation de ce qui ne faisait qu'un, relâchement de la triade Dieu/sujet/monde, autonomisation et spécialisation des champs (naissance de la figure de l'architecte). Subjectivation : autonomisation des individus, regard au départ du « je », création comme vision personnelle. Conséquences : effritement des traditions, abandon de l'imitation des types au profit de l'invention, idée de projet et de maîtrise du futur (utopie moderne)."
+    }
+   ],
+   "video": {
+    "titre": "La Renaissance : contexte et modernité",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "La Renaissance",
+      "sous": "Pourquoi tout change",
+      "narration": "On commence par une question simple. Qu'est-ce qui change, à la Renaissance, dans la façon de penser le monde ? Et pourquoi ça concerne directement l'architecte ?"
+     },
+     {
+      "type": "frise",
+      "titre": "Une naissance progressive",
+      "items": [
+       [
+        "XIIIe-XIVe",
+        "Prémices en Italie"
+       ],
+       [
+        "XVe",
+        "Grandes découvertes"
+       ],
+       [
+        "XVIe",
+        "Toute l'Europe"
+       ],
+       [
+        "XVIIIe",
+        "Les Lumières"
+       ]
+      ],
+      "narration": "Ça ne se fait pas en un jour. Ça démarre en Italie, aux treizième et quatorzième siècles. Au quinzième, les grandes découvertes lancent l'Europe. Au seizième, tout le continent suit. Et plus tard, les Lumières prolongent le mouvement."
+     },
+     {
+      "type": "image",
+      "titre": "L'homme au centre",
+      "img": "img/hta1/joconde.jpg",
+      "legende": "L'**individu** au centre de la composition",
+      "narration": "Regarde la Joconde. Elle est placée au centre du tableau. C'est tout le message de l'humanisme : l'individu passe au centre. Il ne suit plus seulement la tradition, il observe et il décide."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Ce qui change",
+      "gauche": {
+       "t": "Moyen Âge",
+       "l": [
+        "Artisans en groupe",
+        "Tradition",
+        "Vérité révélée"
+       ]
+      },
+      "droite": {
+       "t": "Renaissance",
+       "l": [
+        "Un individu décide",
+        "Observation",
+        "Humanisme"
+       ]
+      },
+      "narration": "Avant, des artisans discutent ensemble et répètent la tradition. Maintenant, un individu impose son point de vue. On observe le monde, et la vérité se cherche dans l'homme lui-même."
+     },
+     {
+      "type": "puces",
+      "titre": "4 caractéristiques (Rémond)",
+      "puces": [
+       "📖 L'imprimerie",
+       "🔎 Lecture scientifique des textes",
+       "🌍 Nouvelle image du monde",
+       "🏛️ Retour à l'Antiquité"
+      ],
+      "narration": "René Rémond résume ça en quatre points. L'imprimerie. Une lecture scientifique des textes. Une nouvelle image du monde. Et le retour à la culture antique."
+     },
+     {
+      "type": "trois",
+      "titre": "3 mots pour la modernité",
+      "items": [
+       "⚙️ Rationalisation",
+       "🧩 Différenciation",
+       "🙋 Subjectivation"
+      ],
+      "narration": "Trois mots à connaître pour l'examen. Rationalisation : la raison explique le monde. Différenciation : ce qui était uni se sépare et se spécialise. Subjectivation : chacun regarde le monde depuis son propre je."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Le piège classique",
+      "gauche": {
+       "t": "Modernité",
+       "l": [
+        "Écriture",
+        "Culture",
+        "Formes nouvelles"
+       ]
+      },
+      "droite": {
+       "t": "Modernisation",
+       "l": [
+        "Transformation sociale",
+        "Industrialisation"
+       ]
+      },
+      "narration": "Attention au piège. Selon Jean-Louis Cohen, la modernité, c'est une question d'écriture et de culture. La modernisation, c'est la transformation sociale d'un pays, comme le Maroc avec son industrialisation. Ce n'est pas la même chose."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Née en Italie, Europe au XVIe",
+       "Rémond : 4 caractéristiques",
+       "Rationalisation, différenciation, subjectivation",
+       "Modernité ≠ modernisation"
+      ],
+      "narration": "On résume. Née en Italie, la Renaissance gagne l'Europe au seizième siècle. Quatre caractéristiques selon Rémond. Trois processus de modernisation. Et modernité, ce n'est pas modernisation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hta2",
+   "titre": "Du gothique au projet : naissance de l'architecte",
+   "duree": 25,
+   "sources": [
+    "Séance 1 p.4-6",
+    "Séance 2 p.3-8",
+    "HTA 13 Oct 2022 (scan)"
+   ],
+   "fiche": [
+    {
+     "h": "Le style gothique : une technique à l'origine d'un goût"
+    },
+    {
+     "list": [
+      "La **voûte d'ogives**",
+      "L'**arc brisé**, plus résistant à la charge que le plein cintre",
+      "Le **report des charges** sur des points renforcés par des **arcs-boutants** → on peut ouvrir la paroi (éclairage, **vitraux**)",
+      "Un **élan vertical** (volume développé en hauteur)"
+     ]
+    },
+    {
+     "p": "Le gothique fixe de **nouveaux critères de beauté** à partir d'une technique de construction."
+    },
+    {
+     "h": "La Renaissance : « une véritable régression, une démarche inverse »"
+    },
+    {
+     "p": "Le **style** devient **indépendant des possibilités de la technique**. Il obéit à des principes esthétiques supérieurs, à des **concepts abstraits** :"
+    },
+    {
+     "list": [
+      "La **symétrie**",
+      "Les **proportions**",
+      "Le **système des ordres**",
+      "Une langue strictement réglementée dans son **vocabulaire** et sa **syntaxe**"
+     ]
+    },
+    {
+     "h": "Une nouvelle discipline"
+    },
+    {
+     "list": [
+      "L'Antiquité n'avait laissé qu'**un seul traité** d'architecture : celui de **Vitruve** (traduit en italien en **1521**)",
+      "Les architectes de la Renaissance **multiplient les traités**, l'imprimerie assure leur diffusion",
+      "L'architecture devient un corps de connaissances **théoriques** : dessin, perspective, géométrie, mathématiques"
+     ]
+    },
+    {
+     "h": "Un nouveau métier"
+    },
+    {
+     "tableau": [
+      [
+       "Moyen Âge",
+       "Renaissance"
+      ],
+      [
+       "Le constructeur = maître maçon, appareilleur, charpentier",
+       "L'architecte est considéré comme un **artiste**"
+      ]
+     ]
+    },
+    {
+     "p": "**Brunelleschi** et **Michelozzo** étaient orfèvres de formation ; **Vasari** et **Bramante** étaient d'abord peintres ; des sculpteurs comme **Michel-Ange** sont tentés par l'architecture. Rares sont les grands architectes issus du métier du bâtiment."
+    },
+    {
+     "h": "Le concours de 1402 : portes du baptistère"
+    },
+    {
+     "p": "Chaque concurrent remet un panneau de **45 × 40 cm** illustrant le **sacrifice d'Isaac**. **Ghiberti gagne**, **Brunelleschi se retire**."
+    },
+    {
+     "tableau": [
+      [
+       "",
+       "Ghiberti",
+       "Brunelleschi"
+      ],
+      [
+       "Démarche",
+       "« Défaire et refaire tant l'ensemble que les détails » : retouches sans cesse",
+       "**Deux temps successifs** : concevoir en pensée, puis exécuter d'un seul trait, « sans l'ombre d'une hésitation »"
+      ],
+      [
+       "Conception / exécution",
+       "Un **seul et même moment**, inséparables",
+       "La conception **précède** et commande l'exécution"
+      ],
+      [
+       "Style",
+       "**La poésie des détails** : panneau pittoresque (roche, têtes bouclées)",
+       "**L'analyse avant la poésie des détails** : composition pyramidale, tout suspendu au coup de couteau arrêté par l'ange"
+      ]
+     ]
+    },
+    {
+     "h": "Le dôme de Florence : naissance de la profession"
+    },
+    {
+     "formule": "J. Castex : « Assez symboliquement, on peut considérer le chantier du dôme de Florence comme le lieu de naissance de la profession d'architecte et de la division du travail sur laquelle repose sa forme actuelle. »"
+    },
+    {
+     "p": "Le changement décisif : la **séparation de la phase de conception de celle de l'exécution**."
+    },
+    {
+     "h": "Le projet"
+    },
+    {
+     "formule": "Alberti : « La construction consiste essentiellement en dessin et maçonnerie. »"
+    },
+    {
+     "list": [
+      "Division en **deux moments distincts** : conception et réalisation",
+      "Nouvelle division **intellectuelle / manuelle** du travail",
+      "La conception = « le dessin d'une préordination arrêtée et rigoureuse, conçue par l'esprit, faite de droites et d'angles »",
+      "Les deux phases sont **séparées et hiérarchisées** : la conception précède la réalisation"
+     ]
+    },
+    {
+     "p": "**Antiquité et Moyen Âge** : pas de projet comme instrument codifié ; dessin secondaire, **maquettes élaborées sur le chantier**. **J.-P. Boutinet** situe au **XVe siècle** « un premier essai de formalisation du projet à travers la création architecturale ». Le projet, c'est le **passage du dessein au dessin**."
+    },
+    {
+     "list": [
+      "Fonctions du dessin : **anticiper** la réalisation",
+      "Permettre la **lecture** du projet",
+      "**Matérialiser** l'instance de la conception",
+      "**Fixer la forme**"
+     ]
+    },
+    {
+     "p": "**Conception** (latin *conceptio*) : se représenter par la pensée, former dans son esprit, créer. C'est l'**opération intellectuelle** par laquelle l'architecte traduit le premier état du projet en dessin : une **image exacte et mesurable** de l'édifice, fidèlement reproduite dans la réalisation → **indissociabilité dessin / projet**."
+    },
+    {
+     "attention": "Les notes écrivent parfois « arc-boutons » : le bon terme est **arc-boutant**."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "En quelle année a lieu le concours des portes de bronze du baptistère de Florence ?",
+     "choix": [
+      "1292",
+      "1402",
+      "1420",
+      "1521"
+     ],
+     "rep": 1,
+     "expl": "Concours de 1402 : Ghiberti gagne, Brunelleschi se retire."
+    },
+    {
+     "type": "vf",
+     "q": "Brunelleschi a gagné le concours de 1402.",
+     "rep": false,
+     "expl": "C'est Ghiberti qui gagne ; Brunelleschi se retire."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque démarche à son auteur.",
+     "paires": [
+      [
+       "« Défaire et refaire » sans cesse",
+       "Ghiberti"
+      ],
+      [
+       "Concevoir en pensée puis exécuter d'un seul trait",
+       "Brunelleschi"
+      ],
+      [
+       "La poésie des détails",
+       "Ghiberti"
+      ],
+      [
+       "L'analyse avant la poésie des détails",
+       "Brunelleschi"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Quel est le seul traité d'architecture laissé par l'Antiquité ?",
+     "choix": [
+      "Le traité d'Alberti",
+      "Le traité de Vitruve",
+      "Le traité de Serlio",
+      "Les carnets de Léonard"
+     ],
+     "rep": 1,
+     "expl": "Vitruve, traduit en italien en 1521."
+    },
+    {
+     "type": "qcm",
+     "q": "« La construction consiste essentiellement en dessin et maçonnerie. » Qui l'a dit ?",
+     "choix": [
+      "Brunelleschi",
+      "Castex",
+      "Alberti",
+      "Boutinet"
+     ],
+     "rep": 2,
+     "expl": "Alberti : énoncé clair de la division conception / réalisation."
+    },
+    {
+     "type": "vf",
+     "q": "Dans l'Antiquité et au Moyen Âge, le projet était déjà un instrument codifié et privilégié.",
+     "rep": false,
+     "expl": "Le dessin avait un rôle secondaire et on élaborait les maquettes sur le chantier."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque élément à son style.",
+     "paires": [
+      [
+       "Voûte d'ogives et arc brisé",
+       "Gothique"
+      ],
+      [
+       "Symétrie, proportions, ordres",
+       "Renaissance"
+      ],
+      [
+       "Arcs-boutants et vitraux",
+       "Gothique"
+      ],
+      [
+       "Style indépendant de la technique",
+       "Renaissance"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Selon Castex, le chantier du dôme de Florence est le lieu de naissance :",
+     "choix": [
+      "Du style gothique",
+      "De la profession d'architecte",
+      "De l'imprimerie",
+      "Du maniérisme"
+     ],
+     "rep": 1,
+     "expl": "… et de la division du travail sur laquelle repose sa forme actuelle."
+    },
+    {
+     "type": "redaction",
+     "q": "Qu'est-ce que le projet architectural à la Renaissance ? Citez Alberti et Boutinet et donnez les fonctions du dessin.",
+     "corrige": "À la Renaissance, la conception est séparée de l'exécution et la précède (hiérarchie). Alberti : « la construction consiste essentiellement en dessin et maçonnerie » : deux moments distincts, division intellectuelle / manuelle. Boutinet situe au XVe siècle un premier essai de formalisation du projet à travers la création architecturale (dôme de Florence, Brunelleschi). Avant (Antiquité, Moyen Âge), le dessin était secondaire et les maquettes se faisaient sur le chantier. Le projet est le passage du dessein au dessin. Fonctions du dessin : anticiper la réalisation, permettre la lecture du projet, matérialiser la conception, fixer la forme."
+    }
+   ],
+   "video": {
+    "titre": "Du gothique au projet",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "La naissance de l'architecte",
+      "sous": "Du maçon au concepteur",
+      "narration": "Au Moyen Âge, c'est le maître maçon qui construit. Comment on passe de lui à l'architecte moderne ? Tout se joue à Florence."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Deux logiques",
+      "gauche": {
+       "t": "Gothique",
+       "l": [
+        "La technique crée le goût",
+        "Ogives, arcs brisés",
+        "Élan vertical"
+       ]
+      },
+      "droite": {
+       "t": "Renaissance",
+       "l": [
+        "Le style se libère",
+        "Symétrie, proportions",
+        "Les ordres"
+       ]
+      },
+      "narration": "Dans le gothique, c'est la technique qui crée le goût : voûte d'ogives, arc brisé, élan vertical. La Renaissance fait l'inverse. Le style devient indépendant de la technique. Il obéit à des idées : symétrie, proportions, ordres."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Le concours de 1402",
+      "gauche": {
+       "t": "Ghiberti gagne",
+       "l": [
+        "Il retouche sans cesse",
+        "Conception = exécution"
+       ]
+      },
+      "droite": {
+       "t": "Brunelleschi se retire",
+       "l": [
+        "Il pense d'abord",
+        "Puis il exécute d'un trait"
+       ]
+      },
+      "narration": "1402, concours pour les portes du baptistère. Ghiberti gagne. Lui, il défait et refait sans arrêt : concevoir et exécuter, c'est pareil. Brunelleschi se retire. Chez lui, on conçoit d'abord dans sa tête, puis on exécute d'un seul trait. Retiens cette différence."
+     },
+     {
+      "type": "image",
+      "titre": "Le lieu de naissance du métier",
+      "imgs": [
+       "img/hta2/dome.jpg",
+       "img/hta2/dome_jour.jpg"
+      ],
+      "legende": "Le chantier du dôme : **conception** séparée de l'**exécution**",
+      "narration": "Pour Jean Castex, c'est ici que naît la profession d'architecte : sur le chantier du dôme de Florence. Pourquoi ? Parce que pour la première fois, on sépare clairement celui qui conçoit de ceux qui exécutent."
+     },
+     {
+      "type": "citation",
+      "titre": "Alberti",
+      "texte": "La construction consiste essentiellement en dessin et maçonnerie.",
+      "narration": "Alberti le dit simplement : construire, c'est du dessin et de la maçonnerie. Deux moments séparés. Et le dessin vient en premier."
+     },
+     {
+      "type": "puces",
+      "titre": "À quoi sert le dessin ?",
+      "puces": [
+       "🔮 Anticiper la réalisation",
+       "👀 Lire le projet",
+       "✏️ Matérialiser l'idée",
+       "📌 Fixer la forme"
+      ],
+      "narration": "Le projet, c'est passer du dessein, l'idée, au dessin. Et le dessin sert à quatre choses : anticiper la réalisation, lire le projet, matérialiser l'idée, et fixer la forme."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Le style se libère de la technique",
+       "1402 : Ghiberti gagne, Brunelleschi se retire",
+       "Castex : le dôme de Florence",
+       "Alberti : dessin + maçonnerie"
+      ],
+      "narration": "On résume. Le style se libère de la technique. En 1402, deux façons de travailler s'opposent. Castex voit naître le métier sur le chantier du dôme. Et pour Alberti, tout commence par le dessin."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hta3",
+   "titre": "Brunelleschi : le dôme, la perspective, l'espace",
+   "duree": 30,
+   "sources": [
+    "Séance 3",
+    "Séance 4 (20-10-2022)",
+    "HTA 13 Oct 2022 (scan : perspectives)"
+   ],
+   "fiche": [
+    {
+     "h": "La cathédrale et le dôme de Florence"
+    },
+    {
+     "list": [
+      "Plan de la cathédrale : **1292** ; fondements jetés par **Arnolfo di Cambio** (architecte et sculpteur, goût gothique) plus d'un siècle avant",
+      "**150 m** de long, nef en travées de **19 m** d'ouverture ; une allée principale, deux latérales, une abside",
+      "**1419** : la commission nomme superviseurs **Brunelleschi**, **Ghiberti** et le maître maçon **Batista d'Antonio**",
+      "**La solution de 1420** : descriptif en 11 points, dont Castex présente 8 sur la structure"
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Élément",
+       "Description"
+      ],
+      [
+       "Deux coques",
+       "Sur **plan octogonal**, profil en **arc brisé**"
+      ],
+      [
+       "Coque interne",
+       "Arc brisé **au quinte point** ; **7 pieds** d'épaisseur à la base, **5 pieds** au sommet"
+      ],
+      [
+       "Coque externe",
+       "Protège la première des intempéries ; arc brisé **au quart point** ; **1,5 pied** à la base, **1,25 pied** au sommet"
+      ],
+      [
+       "Vide entre les coques",
+       "**4 pieds**, contient les **escaliers** d'accès"
+      ],
+      [
+       "Éperons",
+       "Dans des plans verticaux : **un à chaque arête + deux par face** de l'octogone"
+      ],
+      [
+       "Arceaux",
+       "Horizontaux, **tous les 23 pieds**, ils étrésillonnent (solidarisent) les éperons"
+      ],
+      [
+       "Chaînages",
+       "**Trois** chaînages de pierre : à la **base**, au **tiers bas**, au **tiers supérieur** (contrebutée incorporée)"
+      ]
+     ]
+    },
+    {
+     "p": "Brunelleschi invente une forme capable de **se soutenir toute seule pendant la construction**, par un parfait équilibre des poids et des poussées. La coupole n'est plus une simple clôture : c'est un **organisme articulé**, **centre générateur** d'une structure spatiale. Il transforme l'espace indéfini de la cathédrale gothique en un **système rationnel de relations**."
+    },
+    {
+     "p": "**Un enjeu de pouvoir** : les décisions (1367, 1400) prises par plusieurs délégués des corps de métier passent à **un seul professionnel**. Division du travail insupportable pour les artisans → **grèves** ; Brunelleschi licencie et engage des ouvriers adaptés au nouveau procès de production. Naît un nouveau maître d'œuvre, **concepteur et chef de chantier**."
+    },
+    {
+     "attention": "Le cours précise : « Brunelleschi n'a fait que suivre le projet d'Arnolfo : il n'a pas inventé une forme neuve. » Les premières manifestations de la nouvelle architecture sont à chercher **ailleurs** (ses autres œuvres)."
+    },
+    {
+     "h": "La nouvelle architecture : conventions + contrôle"
+    },
+    {
+     "tableau": [
+      [
+       "Conventions",
+       "Contrôle"
+      ],
+      [
+       "Pure construction intellectuelle fournie par l'**architecture antique**",
+       "Contrôler l'espace **tel qu'on le voit**"
+      ],
+      [
+       "Vocabulaire : colonnes, frontons, pilastres ; grammaire : les **ordres** ; schémas spatiaux : la **rotonde**",
+       "Dessiner l'espace avec la plus grande **exactitude**, les **proportions** justes"
+      ],
+      [
+       "Expérimenter : ramener le compliqué au simple, le général avant le particulier",
+       "Seuls comptent les **contours** et les **tailles relatives** des objets"
+      ]
+     ]
+    },
+    {
+     "p": "Dans l'espace nouveau, **un élément n'existe qu'en raison de son rôle**, sinon il disparaît (contrairement à l'espace gothique, « évanoui dans la dérive décorative »)."
+    },
+    {
+     "list": [
+      "Les **7 paramètres** : contrôle",
+      "système rationnel",
+      "convention",
+      "retour à l'Antiquité",
+      "expérimentation",
+      "perspective",
+      "projet"
+     ]
+    },
+    {
+     "p": "L'espace est **perceptible en une fois**, globalement ; volumes simples ; les **ordres** forment un système normalisé ; recherche de **proportionnalité** reliant l'homme, son espace et le cosmos (**modularité**)."
+    },
+    {
+     "h": "La perspective"
+    },
+    {
+     "p": "Appelée **perspective légitime**. Inventée par **Brunelleschi en 1410** avec **deux panneaux** : le **baptistère** de Florence et la **place de la Seigneurie**. La représentation s'obtient par l'**intersection du plan du tableau et de la pyramide visuelle**. Le centre de la pensée passe **de Dieu vers l'Homme**."
+    },
+    {
+     "tableau": [
+      [
+       "Perspective",
+       "Principe"
+      ],
+      [
+       "**Linéaire** (*perspectiva artificialis*)",
+       "Les lignes (arêtes d'un mur, bords d'une route) convergent : aspect **géométrisable**, relation des objets entre eux"
+      ],
+      [
+       "**De la couleur**",
+       "La distance est rendue par un changement des **valeurs et des tons**"
+      ],
+      [
+       "**De la diminution** (Léonard)",
+       "Les objets sont achevés avec d'autant **moins de minutie** qu'ils sont éloignés"
+      ]
+     ]
+    },
+    {
+     "p": "**Au Moyen Âge** : principe de l'**émanation** ; la taille des personnages dépend de leur **importance symbolique**. **À la Renaissance** : l'**apparence visuelle** prend le pas sur le sens symbolique, recherche de l'**unicité du point de vue**."
+    },
+    {
+     "h": "La démarche critique de Brunelleschi"
+    },
+    {
+     "tableau": [
+      [
+       "Œuvre",
+       "Date",
+       "Idée"
+      ],
+      [
+       "**Portique des Innocents** (orphelinat, Arte della Seta)",
+       "1419 (inauguré 1445)",
+       "**L'espace élémentaire**, formes élémentaires"
+      ],
+      [
+       "**Basilique San Lorenzo**",
+       "—",
+       "**Au-delà de la pyramide visuelle**"
+      ],
+      [
+       "**Santo Spirito** (3 nefs, 36 chapelles)",
+       "—",
+       "**Type anti-gothique, forme anti-urbaine**"
+      ],
+      [
+       "**Vieille Sacristie** (Médicis) et **chapelle Pazzi** (Santa Croce)",
+       "1420-1429 / 1429",
+       "**L'espace universel**"
+      ]
+     ]
+    },
+    {
+     "list": [
+      "Santo Spirito, systématisation par modules : **1** = profondeur des niches",
+      "**2** = entraxe de l'ordre bas",
+      "**3** = hauteur de l'ordre bas (naissance des arcs du collatéral)",
+      "**4** = entraxe de l'ordre haut",
+      "**5** = hauteur de l'ordre haut (arcs de la grande nef)"
+     ]
+    },
+    {
+     "astuce": "Mot-clé par œuvre : Innocents = élémentaire · San Lorenzo = pyramide visuelle · Santo Spirito = anti-gothique · Sacristie/Pazzi = universel."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "num",
+     "q": "Le dôme de Florence a des éperons « un à chaque arête, plus deux par face » de l'octogone. Combien d'éperons au total ?",
+     "rep": 24,
+     "tol": 0,
+     "unite": "éperons",
+     "etapes": [
+      "Octogone : 8 arêtes → 8 éperons",
+      "8 faces × 2 = 16 éperons",
+      "Total = 8 + 16 = 24"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "La coque interne mesure 7 pieds à la base et 5 au sommet ; la coque externe 1,5 pied à la base. Quelle épaisseur totale de maçonnerie à la base (deux coques, sans le vide) en pieds ?",
+     "rep": 8.5,
+     "tol": 0,
+     "unite": "pieds",
+     "etapes": [
+      "Coque interne à la base : 7 pieds",
+      "Coque externe à la base : 1,5 pied",
+      "Total = 7 + 1,5 = 8,5 pieds"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Le profil de la coque externe du dôme est :",
+     "choix": [
+      "Un plein cintre",
+      "Un arc brisé au quart point",
+      "Un arc brisé au quinte point",
+      "Une parabole"
+     ],
+     "rep": 1,
+     "expl": "Externe : quart point ; interne : quinte point."
+    },
+    {
+     "type": "qcm",
+     "q": "Où se trouvent les trois chaînages de pierre du dôme ?",
+     "choix": [
+      "Au sommet uniquement",
+      "Base, tiers bas, tiers supérieur",
+      "Base, milieu, lanterne",
+      "Dans le vide entre les coques"
+     ],
+     "rep": 1,
+     "expl": "Ils aident le dôme aux points cruciaux."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque œuvre de Brunelleschi à son idée spatiale.",
+     "paires": [
+      [
+       "Portique des Innocents",
+       "Espace élémentaire"
+      ],
+      [
+       "San Lorenzo",
+       "Au-delà de la pyramide visuelle"
+      ],
+      [
+       "Santo Spirito",
+       "Type anti-gothique, forme anti-urbaine"
+      ],
+      [
+       "Chapelle Pazzi",
+       "Espace universel"
+      ]
+     ]
+    },
+    {
+     "type": "ordre",
+     "q": "Santo Spirito : range les éléments du plus petit au plus grand nombre de modules.",
+     "items": [
+      "Profondeur des niches",
+      "Entraxe de l'ordre bas",
+      "Hauteur de l'ordre bas",
+      "Entraxe de l'ordre haut",
+      "Hauteur de l'ordre haut"
+     ]
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque perspective à son principe.",
+     "paires": [
+      [
+       "Linéaire",
+       "Les lignes convergent, aspect géométrisable"
+      ],
+      [
+       "De la couleur",
+       "Changement des valeurs et des tons"
+      ],
+      [
+       "De la diminution",
+       "Moins de minutie pour les objets éloignés"
+      ]
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Brunelleschi a mis au point la perspective vers 1410 avec deux panneaux (baptistère et place de la Seigneurie).",
+     "rep": true,
+     "expl": "La représentation = intersection du plan du tableau et de la pyramide visuelle."
+    },
+    {
+     "type": "qcm",
+     "q": "Qui sont les superviseurs nommés en 1419 pour le dôme ?",
+     "choix": [
+      "Alberti, Bramante, Vasari",
+      "Brunelleschi, Ghiberti, Batista d'Antonio",
+      "Arnolfo di Cambio seul",
+      "Michel-Ange et Raphaël"
+     ],
+     "rep": 1,
+     "expl": "Nomination conjointe par la commission."
+    },
+    {
+     "type": "redaction",
+     "q": "Quelles sont les deux conditions de l'espace nouveau selon le cours ? Donnez les paramètres de la nouvelle architecture.",
+     "corrige": "Les conventions : pure construction intellectuelle fournie par l'Antiquité (vocabulaire : colonnes, frontons, pilastres ; grammaire : les ordres ; schémas spatiaux : la rotonde) ; on expérimente en ramenant le compliqué au simple. Le contrôle : contrôler l'espace tel qu'on le voit, le dessiner avec exactitude et justes proportions ; seuls comptent contours et tailles relatives. Un élément n'existe qu'en raison de son rôle. Paramètres : contrôle, système rationnel, convention, retour à l'Antiquité, expérimentation, perspective, projet."
+    }
+   ],
+   "video": {
+    "titre": "Brunelleschi",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Brunelleschi",
+      "sous": "L'homme qui a inventé l'architecte",
+      "narration": "Florence, début du quinzième siècle. Un homme va finir la plus grande cathédrale de la ville, inventer la perspective, et changer pour toujours le métier d'architecte. Il s'appelle Brunelleschi."
+     },
+     {
+      "type": "image",
+      "titre": "Le chantier de la cathédrale",
+      "imgs": [
+       "img/hta3/plan.png",
+       "img/hta3/dome.jpg"
+      ],
+      "legende": "Sainte-Marie-de-la-Fleur : plan de **1292**, **150 m** de long",
+      "narration": "Voilà la cathédrale de Florence. Son plan date de 1292, signé Arnolfo di Cambio. Cent cinquante mètres de long. Il reste à la couvrir d'un dôme sur un plan octogonal. En 1419, trois hommes sont nommés pour superviser : Brunelleschi, Ghiberti, et le maître maçon Batista d'Antonio."
+     },
+     {
+      "type": "image",
+      "titre": "L'idée : deux coques",
+      "img": "img/hta3/coques.png",
+      "legende": "Coque interne épaisse + coque externe fine + vide de **4 pieds**",
+      "narration": "Son idée, c'est pas une coupole, c'est deux. Dedans, une coque épaisse : sept pieds à la base, cinq en haut. Dehors, une coque fine qui protège la première de la pluie. Et entre les deux, un vide de quatre pieds, avec les escaliers."
+     },
+     {
+      "type": "image",
+      "titre": "Le squelette du dôme",
+      "img": "img/hta3/squelette.jpg",
+      "legende": "Éperons + arceaux tous les **23 pieds** + **3** chaînages",
+      "narration": "À l'intérieur, regarde : un vrai squelette. Des éperons verticaux, un à chaque angle et deux par face. Des arceaux tous les vingt-trois pieds pour les relier. Et trois chaînages de pierre, comme des ceintures. Résultat : le dôme se tient tout seul, même pendant le chantier."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Un nouveau métier",
+      "gauche": {
+       "t": "Avant",
+       "l": [
+        "Les corps de métier décident",
+        "Des délégués, ensemble"
+       ]
+      },
+      "droite": {
+       "t": "Avec Brunelleschi",
+       "l": [
+        "Un seul professionnel",
+        "Concepteur + chef de chantier"
+       ]
+      },
+      "narration": "Mais le plus gros changement, il est sur le chantier. Avant, les décisions passaient par les délégués des corps de métier. Là, c'est un seul homme qui conçoit et qui dirige. Les artisans font grève. Il les licencie et en embauche d'autres. Le maître d'œuvre moderne est né."
+     },
+     {
+      "type": "trois",
+      "titre": "La perspective (1410)",
+      "items": [
+       "📐 Les lignes fuient vers un point",
+       "🎨 Les couleurs pâlissent au loin",
+       "🔍 Les détails disparaissent au loin"
+      ],
+      "narration": "En 1410, avec deux panneaux peints, le baptistère et la place de la Seigneurie, il invente la perspective. Retiens trois idées. La perspective linéaire : les lignes convergent. Celle de la couleur : les tons changent avec la distance. Et celle de la diminution : plus c'est loin, moins c'est détaillé."
+     },
+     {
+      "type": "image",
+      "titre": "Le portique des Innocents",
+      "img": "img/hta3/innocents.jpg",
+      "legende": "1419 : l'**espace élémentaire**, des proportions simples",
+      "narration": "Ses bâtiments appliquent tout ça. Le portique des Innocents, commencé en 1419 : des arcs tous pareils, des proportions simples, que tu lis d'un seul coup d'œil. C'est l'espace élémentaire."
+     },
+     {
+      "type": "image",
+      "titre": "San Lorenzo",
+      "imgs": [
+       "img/hta3/sanlorenzo_plan.jpg",
+       "img/hta3/sanlorenzo_nef.jpg"
+      ],
+      "legende": "Un plan fait de **carrés standard**",
+      "narration": "San Lorenzo, maintenant. Regarde le plan : il est construit avec des carrés standard. Quatre grands pour la nef, quatre autres pour le chœur, la croisée et les bras du transept. Les chapelles, ce sont des quarts de carré. Tout est proportion."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Dôme : 2 coques sur plan octogonal",
+       "Un seul maître d'œuvre : concepteur + chef de chantier",
+       "Perspective : 1410, 2 panneaux",
+       "Un mot-clé par œuvre"
+      ],
+      "narration": "On résume. Un dôme à deux coques qui tient tout seul. Un seul maître d'œuvre, qui conçoit et dirige. La perspective, en 1410. Et un mot-clé par œuvre. Allez, passe aux exercices."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hta4",
+   "titre": "Renaissance classique : Léonard de Vinci et Bramante",
+   "duree": 25,
+   "sources": [
+    "Séance 6 partie 1 (10-11-2022)",
+    "Séance 6 partie 2"
+   ],
+   "fiche": [
+    {
+     "h": "Milan : un contexte hostile"
+    },
+    {
+     "p": "Dans le **nord de l'Italie**, la Renaissance est plus **ornementale** : un plaquage d'ornements classiques sur des structures spatiales encore **gothiques**. À **Milan**, le gothique reste vivace et les **Sforza** détournent l'humanisme à des fins de **propagande**. On retient surtout le **luxe décoratif** ; la perspective de Brunelleschi laisse place à une **verticalité prononcée** et à des volumes plus autonomes."
+    },
+    {
+     "p": "Trois inventeurs de formes sont attirés à Milan : **Bramante**, **Filarete** et **Léonard de Vinci**. L'axe de tout : le **corps humain** au centre de l'espace, parfait et autonome. La relation **intérieur / extérieur** atteint sa maturité."
+    },
+    {
+     "h": "Léonard de Vinci : l'édifice comme une machine"
+    },
+    {
+     "list": [
+      "Dessins **en volume** et **coupés** pour montrer à la fois l'intérieur et l'extérieur",
+      "Il refuse la séparation plan / volume : il juxtapose **un plan et une axonométrie**",
+      "Objectif : montrer comment se constitue une **structure organique** (comme l'anatomie du corps)",
+      "Il ne néglige pas le **rôle porteur** des murs et des poteaux"
+     ]
+    },
+    {
+     "p": "**Le plan centré** : à partir d'une salle élémentaire (carrée, octogonale, circulaire, à douze côtés), il ajoute par **addition** des « **espaces servants** » (demi-cercles, carrés, octogones, cercles) sur les axes. Il procède par **substitution** : au carré central il substitue un octogone ou un cercle ; chaque bras de croix peut devenir octogone ou demi-cercle. Ex. : le **plan en croix** = quatre bras rectangulaires ajoutés à une salle carrée."
+    },
+    {
+     "p": "**La Joconde** reflète cette vision : tout est structuré sur le **corps central** ; la perspective de Brunelleschi n'est pas utilisée pour la profondeur ; **structure pyramidale** + **axe vertical** marqué ; Mona Lisa au centre = la place primordiale de l'**individu** dans l'humanisme."
+    },
+    {
+     "h": "Donato Bramante (1444-1514)"
+    },
+    {
+     "list": [
+      "Figure majeure de la **Renaissance classique** : **Milan (1480-1500)**, puis **Rome dès 1500**",
+      "Contrairement aux recherches « froides » de Léonard, il cherche à **valider les principes de Brunelleschi et d'Alberti**",
+      "Il part des **montages spatiaux** de Brunelleschi (modèle de la chapelle Pazzi)",
+      "**Ambition** : pousser les dimensions du modèle de Brunelleschi **jusqu'aux limites de l'immense**"
+     ]
+    },
+    {
+     "p": "Dans l'église étudiée (le cours la nomme « Sainte-Marie de la Paix »), la topographie empêche de développer le chœur : Bramante conçoit un **chœur virtuel peint en trompe-l'œil**, grâce à la perspective. Trois absides recentrent l'espace sur la **grande unité**. Il **triple** la longueur des bras : c'est la limite au-delà de laquelle le rapport n'est plus lisible."
+    },
+    {
+     "attention": "Le chœur en trompe-l'œil de Bramante est, en histoire de l'art, celui de **Santa Maria presso San Satiro** (Milan). Le **cloître** de Sainte-Marie de la Paix, lui, est à **Rome** (1504). Vérifie le nom attendu par ton professeur."
+    },
+    {
+     "tableau": [
+      [
+       "Œuvre",
+       "Ce qu'il faut retenir"
+      ],
+      [
+       "**Cloître de Sainte-Marie de la Paix**, Rome, **1504**",
+       "1re réalisation romaine ; ordres libérés des conventions : en bas **pilastres ioniques** + arc à impostes ; en haut **pilastres corinthiens** + **colonnettes composites**"
+      ],
+      [
+       "**Tempietto** de San Pietro in Montorio",
+       "**Martyrium** sur le lieu de la crucifixion de saint Pierre ; **axe vertical**, **schéma pyramidant**, **centralité**, **caractère statique** ; cella prolongée par un **tambour** + coupole ; balustrade ; tholos réinterprétée ; passerelle à colonnade **à l'extérieur** ; schéma **rayonnant**"
+      ],
+      [
+       "**Basilique Saint-Pierre**, **1506**",
+       "**Jules II** décide en **1505** d'abattre la basilique constantinienne ; **plan centré** : **croix grecque inscrite dans un carré**, gigantesque coupole, petites croix grecques à coupoles dans les 4 angles"
+      ]
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Niveau de Saint-Pierre",
+       "Symbole"
+      ],
+      [
+       "Inférieur (crypte)",
+       "Fondations de l'Église sur le saint martyr"
+      ],
+      [
+       "Principal",
+       "Rayonne sur l'Église terrestre, celle des hommes"
+      ],
+      [
+       "Supérieur (tambour + coupole)",
+       "S'élève vers les cieux"
+      ]
+     ]
+    },
+    {
+     "formule": "Tempietto = schéma spatial condensé, le plus petit dôme possible → Saint-Pierre = le même schéma aux dimensions de l'immense"
+    },
+    {
+     "h": "Le Belvédère"
+    },
+    {
+     "p": "De l'italien *bello vedere*, « belle vue » : construction sur un lieu surélevé pour admirer la vue (position dominante, horizon). Au Vatican, le **palais apostolique** est étendu vers **1500** : l'ensemble est relié par un **vallon de 300 m** franchi par **deux viaducs superposés**, encadrant un jardin, un théâtre à ciel ouvert avec gradins et une aire pour les tournois et cortèges."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Quels inventeurs de formes sont attirés à Milan ?",
+     "choix": [
+      "Brunelleschi, Ghiberti, Alberti",
+      "Bramante, Filarete, Léonard de Vinci",
+      "Michel-Ange, Jules Romain, Raphaël",
+      "Borromini, Bernin, Guarini"
+     ],
+     "rep": 1,
+     "expl": "Trois inventeurs dans une atmosphère d'incertitude."
+    },
+    {
+     "type": "vf",
+     "q": "Dans le Tempietto, la passerelle à colonnade est à l'intérieur.",
+     "rep": false,
+     "expl": "Dans le Tempietto, elle est à l'extérieur (réinterprétation de la tholos)."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque œuvre de Bramante à sa caractéristique.",
+     "paires": [
+      [
+       "Cloître de Sainte-Marie de la Paix",
+       "Ordres libérés des conventions (ionique, corinthien, composite)"
+      ],
+      [
+       "Tempietto",
+       "Le plus petit dôme possible, martyrium"
+      ],
+      [
+       "Saint-Pierre",
+       "Croix grecque inscrite dans un carré"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Que symbolise le niveau supérieur (tambour + coupole) de Saint-Pierre ?",
+     "choix": [
+      "Les fondations sur le martyr",
+      "L'Église terrestre",
+      "L'élévation vers les cieux",
+      "Le pouvoir des Sforza"
+     ],
+     "rep": 2,
+     "expl": "Crypte = fondations ; niveau principal = Église terrestre ; coupole = cieux."
+    },
+    {
+     "type": "ordre",
+     "q": "Range dans l'ordre chronologique la carrière de Bramante.",
+     "items": [
+      "Bramante à Milan (1480-1500)",
+      "Installation à Rome (1500)",
+      "Cloître de Sainte-Marie de la Paix (1504)",
+      "Jules II décide d'abattre l'ancienne basilique (1505)",
+      "Projet de Saint-Pierre (1506)"
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Dans la Joconde, Léonard utilise le schéma perspectif de Brunelleschi pour exprimer la profondeur.",
+     "rep": false,
+     "expl": "Il ne l'utilise pas : structure pyramidale + axe vertical, la figure au centre."
+    },
+    {
+     "type": "qcm",
+     "q": "Comment Léonard fabrique-t-il ses plans centrés ?",
+     "choix": [
+      "En copiant les cathédrales gothiques",
+      "Par addition d'espaces servants sur une salle élémentaire, et par substitution",
+      "En partant d'un plan basilical allongé",
+      "Uniquement par la perspective"
+     ],
+     "rep": 1,
+     "expl": "Carré, octogone, cercle… + demi-cercles, carrés, octogones sur les axes."
+    },
+    {
+     "type": "qcm",
+     "q": "« Belvédère » vient de l'italien et signifie :",
+     "choix": [
+      "Belle vue",
+      "Bel édifice",
+      "Grande cour",
+      "Haute tour"
+     ],
+     "rep": 0,
+     "expl": "Bello vedere : « beau voir »."
+    },
+    {
+     "type": "redaction",
+     "q": "Comparez le Tempietto et la basilique Saint-Pierre de Bramante.",
+     "corrige": "Mêmes caractéristiques : plan centré, volume rayonnant, schéma pyramidant, axe vertical, centralité. Le Tempietto est un martyrium sur le lieu de la crucifixion de saint Pierre : schéma spatial condensé, le plus petit dôme possible, cella prolongée par un tambour et une coupole, passerelle à colonnade extérieure. Saint-Pierre (1506, voulu par Jules II qui abat la basilique constantinienne en 1505) porte ce schéma aux dimensions de l'immense : croix grecque inscrite dans un carré, coupole géante, petites croix grecques dans les angles, trois niveaux symboliques (crypte, Église terrestre, cieux)."
+    }
+   ],
+   "video": {
+    "titre": "Léonard et Bramante",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Léonard et Bramante",
+      "sous": "La Renaissance classique",
+      "narration": "Deux génies. Léonard de Vinci, qui pense un bâtiment comme une machine. Et Bramante, qui pousse le modèle de Brunelleschi jusqu'à l'immense."
+     },
+     {
+      "type": "puces",
+      "titre": "Milan sous les Sforza",
+      "puces": [
+       "Le gothique y vit encore",
+       "Humanisme de propagande",
+       "Luxe décoratif",
+       "Bramante, Filarete, Léonard"
+      ],
+      "narration": "On est à Milan. Le gothique y est encore bien vivant, et les Sforza utilisent l'humanisme pour leur propagande. Trois inventeurs y arrivent : Bramante, Filarete et Léonard de Vinci."
+     },
+     {
+      "type": "image",
+      "titre": "Une composition pyramidale",
+      "img": "img/hta4/joconde.jpg",
+      "legende": "Structure **pyramidale** + **axe vertical** marqué",
+      "narration": "Regarde comment Léonard construit la Joconde : une pyramide, et un axe vertical très marqué. Tout est structuré autour du corps central. Tu vas retrouver ce schéma dans l'architecture de la Renaissance classique."
+     },
+     {
+      "type": "image",
+      "titre": "L'édifice comme une machine",
+      "img": "img/hta4/plans_leonard.jpg",
+      "legende": "Une **salle élémentaire** + des espaces ajoutés",
+      "narration": "Ses recherches sur le plan centré. Il part d'une salle simple : carrée, octogonale, ronde. Puis il ajoute des espaces autour, par addition et par substitution. Il dessine en plan et en volume en même temps, et il coupe pour montrer le dedans et le dehors."
+     },
+     {
+      "type": "frise",
+      "titre": "Bramante",
+      "items": [
+       [
+        "1480",
+        "Milan"
+       ],
+       [
+        "1500",
+        "Rome"
+       ],
+       [
+        "1504",
+        "Cloître de la Paix"
+       ],
+       [
+        "1506",
+        "Saint-Pierre"
+       ]
+      ],
+      "narration": "Bramante, lui, travaille à Milan à partir de 1480, puis à Rome dès 1500. Le cloître de Sainte-Marie de la Paix en 1504. Et Saint-Pierre, en 1506."
+     },
+     {
+      "type": "image",
+      "titre": "Le Tempietto",
+      "imgs": [
+       "img/hta4/tempietto.jpg",
+       "img/hta4/tempietto_coupe.jpg"
+      ],
+      "legende": "Le **plus petit dôme possible** : centralité, axe vertical",
+      "narration": "Le Tempietto. Un tout petit temple rond, construit sur le lieu de la crucifixion de saint Pierre. Axe vertical, schéma pyramidal, centralité : c'est un concentré de Renaissance. Le plus petit dôme possible."
+     },
+     {
+      "type": "image",
+      "titre": "Saint-Pierre : l'immense",
+      "img": "img/hta4/saint_pierre.jpg",
+      "legende": "**Croix grecque** inscrite dans un carré, coupole géante",
+      "narration": "Et à Saint-Pierre, Bramante reprend ce même schéma, mais en géant. Une croix grecque inscrite dans un carré, une coupole gigantesque au centre, et de petites croix grecques dans les angles."
+     },
+     {
+      "type": "tableau",
+      "titre": "3 niveaux symboliques",
+      "lignes": [
+       [
+        "Crypte",
+        "Les fondations, sur le martyr"
+       ],
+       [
+        "Niveau principal",
+        "L'Église des hommes"
+       ],
+       [
+        "Coupole",
+        "Vers les cieux"
+       ]
+      ],
+      "narration": "Et chaque niveau a un sens. La crypte : les fondations de l'Église, sur le martyr. Le niveau principal : l'Église des hommes. La coupole : l'élévation vers les cieux."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Léonard : l'édifice-machine",
+       "Plan centré par addition",
+       "Tempietto : le plus petit dôme",
+       "Saint-Pierre : croix grecque géante"
+      ],
+      "narration": "On résume. Léonard pense l'édifice comme une machine et fabrique des plans centrés. Bramante passe du Tempietto, le plus petit dôme, à Saint-Pierre, l'immense."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hta5",
+   "titre": "Le maniérisme : Jules Romain et Michel-Ange",
+   "duree": 25,
+   "sources": [
+    "Séance 6 partie 1 (maniérisme)",
+    "Séance 7 (01-12-2022)"
+   ],
+   "fiche": [
+    {
+     "h": "Définition"
+    },
+    {
+     "p": "Le **maniérisme**, ou **Renaissance tardive**, est une **réaction face aux conventions de la Haute Renaissance**. Dates selon les historiens : de **1520** (mort de **Raphaël**) à **1580**, ou de **1527** (**sac de Rome**) à la fin du XVIe siècle."
+    },
+    {
+     "p": "Le mot vient de l'italien **maniera** : le **style**, la touche personnelle d'un artiste, là où l'on se contentait d'imiter la nature. Vu d'abord comme une **décadence** et une rupture brutale, il se révèle une **continuation** des recherches de la Renaissance."
+    },
+    {
+     "p": "**La crise** : le sac de Rome (1527) symbolise l'effondrement de l'édifice culturel du pape ; dès 1527-1530, l'**humanisme est en crise**. L'Église reprend la main. L'architecture devient un **discours**, une **rhétorique**, avec des **artifices** ; le classicisme sert à revenir aux fondamentaux (le sens de la **paroi**, le déterminisme des **schèmes spatiaux**)."
+    },
+    {
+     "list": [
+      "Une **architecture de cour** pour gens lettrés : codes, symboles, citations des classiques",
+      "**Perte de clarté** et de cohérence de l'espace intérieur",
+      "**Déformation et torsion** du vocabulaire classique, **profusion** des détails",
+      "**Recherche du mouvement** : espace dynamique, souvent désuni",
+      "**Relation dynamique** avec l'environnement",
+      "Chaque artiste se **rebelle individuellement** contre les valeurs du Quattrocento (inspiration, créativité, imagination)"
+     ]
+    },
+    {
+     "formule": "Norberg-Schulz : le maniérisme est « l'antithèse de l'équilibre et de la sérénité » du Quattrocento · Santiago Sasson : « un subtil mélange de légèreté et de bien-être expressif »"
+    },
+    {
+     "h": "Jules Romain : le palais du Té (1525-1536)"
+    },
+    {
+     "list": [
+      "**Disciple de Raphaël** : une poussée vers la liberté, une « révolte » contre l'héritage du Quattrocento",
+      "**Déroger** aux règles d'Alberti tout en leur **obéissant**",
+      "Travail porté sur les **parois extérieures** : travées inégales, **ordre dérangé** mais logique sous-jacente",
+      "Cour : colonnade portant une **frise dorique** ; le **bossage** se mélange à la colonnade → deux étages confondus en un seul",
+      "Le **triglyphe central tombe**, la **clé de la fausse fenêtre remonte**",
+      "Pilastres lisses sur bossage tumultueux, comme des **ruines antiques**"
+     ]
+    },
+    {
+     "p": "Bramante rassemble des propositions en un **théorème** ; Jules Romain **décompose les phases d'une démonstration** : d'où part l'idée, quand et pourquoi elle se transforme. Le **bossage rustique** dramatise la **durée** du bâtiment."
+    },
+    {
+     "h": "Michel-Ange"
+    },
+    {
+     "formule": "Vasari : il « brisa les chaînes d'une façon de travailler dont l'emploi courant avait fait une habitude »"
+    },
+    {
+     "tableau": [
+      [
+       "Œuvre",
+       "Ce qu'il faut retenir"
+      ],
+      [
+       "**Bibliothèque Laurentienne** (San Lorenzo, Florence)",
+       "Vestibule : **doubles colonnes prisonnières du mur** ; elles semblent ne rien porter, mais portent (comme les piles d'une église gothique) les massifs et les poutres ; le mur finit en mince cloison"
+      ],
+      [
+       "**Porta Pia** (Rome)",
+       "Jeu libertin avec le vocabulaire classique : **arc tronqué** qui tend au linteau, plate-bande qui se déploie en arc, **deux frontons** (triangle et courbe interrompue)"
+      ],
+      [
+       "**Saint-Jean-des-Florentins** (esquisse)",
+       "Critique de l'octogone irrégulier ; petites pièces carrées ajoutées ; niches outrepassées à arêtes tranchantes avec colonnes ; contour **sans continuité** ; unités **incomplètes et rivales** (un centre + 4 centres périphériques)"
+      ],
+      [
+       "**Chapelle Sforza**",
+       "Éperon terminé par une colonne ; le schéma en croix est **démonté** : carré central, croix à bras égaux, sphère (pendentif), emphase diagonale"
+      ]
+     ]
+    },
+    {
+     "p": "Dans le schéma en croix, Michel-Ange rapproche l'unité centrale de l'entrée, élargit l'**axe transverse** : les éléments ajoutés sont **de plus en plus larges**, à l'encontre de la perspective."
+    },
+    {
+     "p": "**Conception de l'espace** : remise en question du vocabulaire antique ; la continuité spatiale est gardée mais l'**addition statique** d'unités indépendantes devient un **jeu dynamique** → **dislocation de l'espace**. La mutation s'accomplit dans la **villa Madama** (Raphaël, **1517**)."
+    },
+    {
+     "attention": "Les notes datent la Porta Pia de « 1561-1665 » : elle a été construite de **1561 à 1565**."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Quel événement de 1527 marque la crise de l'humanisme ?",
+     "choix": [
+      "La mort de Raphaël",
+      "Le sac de Rome",
+      "Le concile de Trente",
+      "La construction du Gesù"
+     ],
+     "rep": 1,
+     "expl": "Le sac de Rome ébranle l'idéal humaniste. Raphaël meurt en 1520."
+    },
+    {
+     "type": "vf",
+     "q": "« Maniera », pour les Italiens du XVIe siècle, désigne le style, la touche personnelle.",
+     "rep": true,
+     "expl": "Là où l'on se contentait d'imiter la nature."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque œuvre à son auteur.",
+     "paires": [
+      [
+       "Palais du Té",
+       "Jules Romain"
+      ],
+      [
+       "Bibliothèque Laurentienne",
+       "Michel-Ange"
+      ],
+      [
+       "Porta Pia",
+       "Michel-Ange"
+      ],
+      [
+       "Villa Madama",
+       "Raphaël"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Dans le vestibule de la Laurentienne, les doubles colonnes :",
+     "choix": [
+      "Sont libres en avant du mur",
+      "Sont prisonnières du mur mais portent réellement les massifs",
+      "Sont purement décoratives et ne portent rien",
+      "Sont des colonnes torses"
+     ],
+     "rep": 1,
+     "expl": "Elles semblent abandonner leur rôle porteur, mais c'est l'inverse."
+    },
+    {
+     "type": "vf",
+     "q": "Jules Romain rassemble des propositions successives en un théorème, comme Bramante.",
+     "rep": false,
+     "expl": "C'est Bramante. Jules Romain décompose les phases d'une démonstration."
+    },
+    {
+     "type": "qcm",
+     "q": "Pour Norberg-Schulz, l'architecture maniériste est :",
+     "choix": [
+      "La suite logique du Quattrocento",
+      "L'antithèse de l'équilibre et de la sérénité du Quattrocento",
+      "Un retour au gothique",
+      "Une architecture de propagande"
+     ],
+     "rep": 1,
+     "expl": "Citation à connaître."
+    },
+    {
+     "type": "qcm",
+     "q": "Au palais du Té, que se passe-t-il avec le triglyphe central et la clé de la fausse fenêtre ?",
+     "choix": [
+      "Les deux sont alignés",
+      "Le triglyphe tombe, la clé remonte",
+      "Ils sont supprimés",
+      "Ils sont remplacés par des statues"
+     ],
+     "rep": 1,
+     "expl": "Ordre dérangé, mais avec une logique sous-jacente."
+    },
+    {
+     "type": "redaction",
+     "q": "Donnez la définition du maniérisme, ses dates et quatre caractéristiques de son architecture.",
+     "corrige": "Le maniérisme (Renaissance tardive) est une réaction aux conventions de la Haute Renaissance, de 1520 (mort de Raphaël) à 1580, ou de 1527 (sac de Rome) à la fin du XVIe siècle. Maniera = le style, la touche personnelle. Caractéristiques : architecture de cour (codes, symboles, citations) ; perte de clarté et de cohérence ; déformation et torsion du vocabulaire classique avec profusion de détails ; recherche du mouvement (espace dynamique, désuni) ; relation dynamique avec l'environnement. Exemples : Jules Romain (palais du Té), Michel-Ange (Laurentienne, Porta Pia)."
+    }
+   ],
+   "video": {
+    "titre": "Le maniérisme",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Le maniérisme",
+      "sous": "Quand on tord les règles",
+      "narration": "Le maniérisme, c'est le moment où les architectes connaissent parfaitement les règles de la Renaissance. Et décident de jouer avec."
+     },
+     {
+      "type": "frise",
+      "titre": "Quelles dates ?",
+      "items": [
+       [
+        "1520",
+        "Mort de Raphaël"
+       ],
+       [
+        "1525",
+        "Palais du Té"
+       ],
+       [
+        "1527",
+        "Sac de Rome"
+       ],
+       [
+        "1580",
+        "Fin"
+       ]
+      ],
+      "narration": "Pour les dates, deux versions. De 1520, la mort de Raphaël, jusqu'à 1580. Ou de 1527, le sac de Rome, qui ébranle l'idéal humaniste, jusqu'à la fin du seizième siècle."
+     },
+     {
+      "type": "etymologie",
+      "titre": "D'où vient le mot ?",
+      "a": "MANIERA",
+      "a2": "le style",
+      "b": "ISME",
+      "b2": "un mouvement",
+      "narration": "Le mot vient de l'italien maniera : la manière, la touche personnelle de l'artiste."
+     },
+     {
+      "type": "image",
+      "titre": "Le palais du Té",
+      "imgs": [
+       "img/hta5/te_vue.jpg",
+       "img/hta5/te_facade.jpg"
+      ],
+      "legende": "Jules Romain, **1525-1536**",
+      "narration": "Jules Romain construit le palais du Té, entre 1525 et 1536. De loin, ça a l'air classique. Mais approche-toi."
+     },
+     {
+      "type": "image",
+      "titre": "Déranger l'ordre",
+      "img": "img/hta5/te_cour.jpg",
+      "legende": "Travées inégales · bossage · triglyphe qui **tombe**",
+      "narration": "Les travées sont inégales. Le bossage se mélange à la colonnade. Un triglyphe semble tomber, une clé remonte. Il dérange l'ordre classique exprès. Mais il y a toujours une logique cachée derrière."
+     },
+     {
+      "type": "image",
+      "titre": "Michel-Ange : la Laurentienne",
+      "img": "img/hta5/laurentienne.jpg",
+      "legende": "Des colonnes **prisonnières** du mur",
+      "narration": "Michel-Ange, à la bibliothèque Laurentienne. Regarde les colonnes : elles sont coincées dans le mur, comme prisonnières. On a l'impression qu'elles ne portent plus rien. Vasari disait qu'il avait brisé les chaînes de l'habitude."
+     },
+     {
+      "type": "image",
+      "titre": "La Porta Pia",
+      "img": "img/hta5/porta_pia.jpg",
+      "legende": "Rome : un **jeu libre** avec le vocabulaire classique",
+      "narration": "Et la Porta Pia, à Rome. Ici, Michel-Ange joue librement avec le vocabulaire classique. Les éléments sont là, mais il les combine à sa façon."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "1520 ou 1527 → 1580",
+       "Maniera = le style",
+       "Jules Romain : palais du Té",
+       "Michel-Ange : Laurentienne, Porta Pia"
+      ],
+      "narration": "On résume. Le maniérisme va de 1520 ou 1527 jusqu'à 1580. Maniera veut dire le style. Jules Romain dérange l'ordre au palais du Té. Et Michel-Ange disloque l'espace classique."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hta6",
+   "titre": "Palais, villas, églises et la Rome nouvelle",
+   "duree": 25,
+   "sources": [
+    "Séance 7 (01-12-2022)"
+   ],
+   "fiche": [
+    {
+     "h": "Le programme de la Haute Renaissance (Cinquecento)"
+    },
+    {
+     "p": "Trois programmes : **palais**, **villas**, **églises**."
+    },
+    {
+     "h": "Le palais urbain"
+    },
+    {
+     "list": [
+      "Une manière d'**entrer dans la parcelle** : on accède depuis la rue par un **passage**",
+      "**Distribution par une cour**",
+      "**Disposition constante de l'escalier**",
+      "Exemples : palais **Negroni**, palais **Ossoli**"
+     ]
+    },
+    {
+     "p": "**L'escalier romain (à l'italienne)** : à l'extrémité de la galerie ; modèle constant ; **2 rampes** séparées par un **mur de refend** ; paliers intermédiaires et d'étage marqués par des **voûtes d'arêtes** ; marches portées sur des **voûtes rampantes**."
+    },
+    {
+     "tableau": [
+      [
+       "Palais à 2 cours",
+       "Rôle"
+      ],
+      [
+       "1re cour",
+       "Bien au carré, **fonctions de représentation**"
+      ],
+      [
+       "2e cour",
+       "Plus étendue : fontaine, galerie, balcon, caractère **familier**"
+      ]
+     ]
+    },
+    {
+     "h": "La villa suburbaine : villa Madama (Raphaël, 1517)"
+    },
+    {
+     "p": "Type développé au XVIe siècle, **hors de la ville** : organisation **dynamique** des espaces intérieurs et **nouveau rapport à la nature**."
+    },
+    {
+     "list": [
+      "Sur les pentes du **Monte Mario**",
+      "**Enceinte rectangulaire** (référence : les **thermes romains**)",
+      "**2 axes orthogonaux**",
+      "**Cortile circulaire** (référence : le **théâtre maritime**)",
+      "3 angles en **tours rondes**, un perron",
+      "**Loge nord** : longue allée, fontaine, nymphée dans un vallon abrité"
+     ]
+    },
+    {
+     "astuce": "À retenir sur la villa suburbaine : dimension accrue du **paysage ordonné** ; l'architecture est une **charnière** avec la nature ; urbaine par son origine et sa syntaxe, elle installe un **ordre nouveau de la campagne** ; les allées bordées d'arbres deviendront des **avenues**."
+    },
+    {
+     "h": "La villa palladienne"
+    },
+    {
+     "list": [
+      "**Villa rurale**, résidence aristocratique, liée à la **structure foncière vénitienne**",
+      "Rapport étroit avec l'environnement, **système concentrique**",
+      "Bloc ouvert sur l'extérieur par une **loge**",
+      "Pour **Palladio**, le **temple antique** = image de la maison : **fronton + colonnade** en façade",
+      "**Fenêtre thermale** : demi-cercle divisé par **2 meneaux**",
+      "**Serlienne** : 3 baies, la centrale en **plein cintre**, les latérales sous **linteau**",
+      "Procédé du **montage** pour ses emblèmes"
+     ]
+    },
+    {
+     "p": "**Schéma spatial** : la résidence comme monument ; articulée à l'extérieur par les galeries (**barchesse**) ; lieu de conflit entre **centralité** et **procession axiale** ; **emboîtement** d'un corps principal entre deux ailes ; **schéma à 9 cases** en trois bandes séparées par deux bandes servantes, coordonné selon un procédé proportionnel tiré de la **théorie musicale vénitienne**."
+    },
+    {
+     "h": "Les églises"
+    },
+    {
+     "tableau": [
+      [
+       "Plan",
+       "Usage au XVIe siècle"
+      ],
+      [
+       "**Longitudinal**",
+       "Les **grandes églises**"
+      ],
+      [
+       "**Central** (centré)",
+       "Les églises plus **petites** et les **chapelles**"
+      ]
+     ]
+    },
+    {
+     "p": "**Concile de Trente (1545-1563)** : adoption du **plan allongé**, adapté à la liturgie et à la **prédication** ; suppression du **jubé** et de la clôture pour bien voir la messe. **Le Gesù** : esprit de la **Contre-Réforme**, renforcer les traditions, abolir les formes païennes ; plan **longitudinal cruciforme** (Charles Borromée) ; église de **congrégation** ; du parcours de rédemption à la **coupole céleste**."
+    },
+    {
+     "attention": "Les notes mélangent les deux plans (« longitudinal centralisé », « central allongé »). Retiens : **longitudinal** pour les grandes églises, **centré** pour les petites et les chapelles ; Trente impose le plan **allongé**."
+    },
+    {
+     "h": "L'espace de la ville : Rome"
+    },
+    {
+     "list": [
+      "**Martin V** : nouvelles formations urbaines, réforme des **magistri viarum** (tracer et rectifier les rues)",
+      "**Nicolas V** : une forteresse, un palais, une église consolidés et agrandis",
+      "Rues **rectilignes** contrastant avec le labyrinthe du vieux Rome ; mise en **perspective** des constructions",
+      "**Sixte Quint** : réseau de rues larges et droites reliant les **stations de pèlerinage** ; **obélisques** aux intersections (accent vertical) ; nouvelle cohésion de la ville"
+     ]
+    },
+    {
+     "formule": "3 moyens pour créer des rues rectilignes : le simple réalignement · la reprise d'un tracé antique · la percée"
+    },
+    {
+     "p": "Dans la campagne vénitienne (**Brenta**, **Piave**), les domaines sont découpés par des routes droites, allées et fossés bordés d'arbres."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "La serlienne est :",
+     "choix": [
+      "Un demi-cercle divisé par deux meneaux",
+      "Un groupe de 3 baies, la centrale en plein cintre, les latérales sous linteau",
+      "Un escalier à deux rampes",
+      "Une cour circulaire"
+     ],
+     "rep": 1,
+     "expl": "Le demi-cercle à 2 meneaux est la fenêtre thermale."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque élément de la villa Madama à sa référence antique.",
+     "paires": [
+      [
+       "Enceinte rectangulaire",
+       "Thermes romains"
+      ],
+      [
+       "Cour ronde",
+       "Théâtre maritime"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Dans l'escalier romain, les deux rampes sont séparées par :",
+     "choix": [
+      "Une colonnade",
+      "Un mur de refend",
+      "Un vide central",
+      "Une galerie"
+     ],
+     "rep": 1,
+     "expl": "Marches portées par des voûtes rampantes, paliers en voûtes d'arêtes."
+    },
+    {
+     "type": "vf",
+     "q": "Le concile de Trente impose le plan centré pour les églises.",
+     "rep": false,
+     "expl": "Il adopte le plan allongé, adapté à la liturgie et à la prédication."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque pape à son action sur Rome.",
+     "paires": [
+      [
+       "Martin V",
+       "Réforme des magistri viarum"
+      ],
+      [
+       "Nicolas V",
+       "Forteresse, palais, église agrandis"
+      ],
+      [
+       "Sixte Quint",
+       "Réseau de rues reliant les stations de pèlerinage"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui signale les intersections du réseau de Sixte Quint ?",
+     "choix": [
+      "Des fontaines",
+      "Des obélisques",
+      "Des arcs de triomphe",
+      "Des églises"
+     ],
+     "rep": 1,
+     "expl": "Ils introduisent un accent vertical."
+    },
+    {
+     "type": "ordre",
+     "q": "Range le schéma de la villa palladienne : les éléments du plus général au plus précis.",
+     "items": [
+      "Villa rurale liée au domaine foncier vénitien",
+      "Corps principal entre deux ailes (barchesse)",
+      "Schéma à 9 cases en trois bandes",
+      "Proportions tirées de la théorie musicale"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Lequel N'EST PAS un des 3 moyens de créer des rues rectilignes à Rome ?",
+     "choix": [
+      "Le simple réalignement",
+      "La reprise d'un tracé antique",
+      "La percée",
+      "La construction d'une enceinte"
+     ],
+     "rep": 3,
+     "expl": "Réalignement, tracé antique, percée."
+    },
+    {
+     "type": "redaction",
+     "q": "Décrivez la villa palladienne : caractéristiques, emblèmes et schéma spatial.",
+     "corrige": "Villa rurale, résidence aristocratique liée à la structure foncière vénitienne, en rapport étroit avec son environnement, système concentrique, bloc ouvert sur l'extérieur par une loge. Pour Palladio, le temple antique est l'image de la maison : fronton et colonnade en façade ; fenêtre thermale (demi-cercle à 2 meneaux) ; serlienne (3 baies, centrale en plein cintre). Procédé du montage. Schéma spatial : la résidence comme monument, articulée par les galeries (barchesse), conflit centralité / procession axiale, corps principal emboîté entre deux ailes, schéma à 9 cases en 3 bandes avec bandes servantes, proportions issues de la théorie musicale vénitienne."
+    }
+   ],
+   "video": {
+    "titre": "Palais, villas, églises",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Palais, villas, églises",
+      "sous": "Le Cinquecento",
+      "narration": "Au seizième siècle, trois grands programmes : le palais en ville, la villa à la campagne, et l'église. Et pendant ce temps, Rome se transforme."
+     },
+     {
+      "type": "image",
+      "titre": "Le palais urbain",
+      "img": "img/hta6/escalier.jpg",
+      "legende": "Une **cour** qui distribue + l'**escalier romain** à 2 rampes",
+      "narration": "Le palais urbain. On entre depuis la rue par un passage. La cour distribue tout. Et l'escalier romain a deux rampes, séparées par un mur de refend, avec des marches portées sur des voûtes rampantes. Certains palais ont même deux cours."
+     },
+     {
+      "type": "image",
+      "titre": "La villa Madama",
+      "img": "img/hta6/madama.jpg",
+      "legende": "Raphaël, **1517** : la nature ordonnée",
+      "narration": "La villa Madama, de Raphaël, en 1517. Elle sort de la ville. Une enceinte qui rappelle les thermes antiques, une cour ronde comme un théâtre maritime. La nature devient un paysage ordonné."
+     },
+     {
+      "type": "image",
+      "titre": "La villa palladienne",
+      "img": "img/hta6/palladio.jpg",
+      "legende": "Façade de **temple** · serlienne · schéma à **9 cases**",
+      "narration": "La villa palladienne, elle, est rurale. Reconnais-la à trois choses : une façade de temple, la serlienne, et un plan en neuf cases."
+     },
+     {
+      "type": "image",
+      "titre": "Le concile de Trente",
+      "img": "img/hta6/trente.jpg",
+      "legende": "**1545-1563** : on impose le plan allongé",
+      "narration": "Pour les églises, un événement change tout : le concile de Trente. Le plan centré reste pour les petites églises et les chapelles. Mais pour les grandes églises, on impose le plan allongé, pour mieux prêcher."
+     },
+     {
+      "type": "image",
+      "titre": "Le Gesù",
+      "imgs": [
+       "img/hta6/gesu.jpg",
+       "img/hta6/gesu_plan.jpg"
+      ],
+      "legende": "Le modèle de l'église de **Trente**",
+      "narration": "Le Gesù, à Rome, en est le modèle. Une grande nef pour réunir les fidèles, et le parcours mène jusqu'à la coupole, comme un chemin vers le ciel."
+     },
+     {
+      "type": "trois",
+      "titre": "Rome : des rues droites",
+      "items": [
+       "📏 Réalignement",
+       "🏛️ Tracé antique",
+       "✂️ Percée"
+      ],
+      "narration": "Et Rome se redessine. Les papes tracent des rues droites de trois façons : en réalignant, en reprenant un tracé antique, ou en perçant. Sixte Quint relie les lieux de pèlerinage, avec des obélisques aux carrefours."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Palais : cour + escalier romain",
+       "Villa Madama : la nature ordonnée",
+       "Palladio : temple, serlienne, 9 cases",
+       "Trente : plan allongé, le Gesù"
+      ],
+      "narration": "On résume. Le palais et sa cour. La villa Madama et la nature. Palladio et ses trois emblèmes. Et le plan allongé imposé par Trente, avec le Gesù."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hta7",
+   "titre": "L'architecture baroque",
+   "duree": 20,
+   "sources": [
+    "Séance 9 (15-12-2022) p.1-2"
+   ],
+   "fiche": [
+    {
+     "h": "Le principe : le mouvement"
+    },
+    {
+     "p": "Le baroque **recherche le mouvement**, y compris dans l'architecture. Tout ce qui **rompt la régularité** est mis en œuvre. La décoration doit **impressionner, éblouir, étonner** le spectateur : le séduire."
+    },
+    {
+     "tableau": [
+      [
+       "Renaissance",
+       "Baroque"
+      ],
+      [
+       "Plan carré ou en croix grecque, rigoureux",
+       "Plan **ovale** ou **elliptique**, plus souple"
+      ],
+      [
+       "Façade rectiligne",
+       "Façade **ondulée**, avancées et retraits, balcons"
+      ],
+      [
+       "Éclairage **uniforme**",
+       "**Contrastes** de lumière et de pénombre → **théâtralité**"
+      ],
+      [
+       "Ordres classiques réguliers",
+       "**Colonne torse**, ordre ondulé, frontons brisés"
+      ]
+     ]
+    },
+    {
+     "h": "Les éléments du vocabulaire baroque"
+    },
+    {
+     "list": [
+      "**Volutes** : contreforts en grosses volutes enroulées pour relier deux étages de largeurs différentes (église de la **Salute**, Venise)",
+      "Volumes et hauteurs **juxtaposés** : mouvement d'ensemble",
+      "Ouvertures encadrées de **draperies de pierre** ; carrés ou rectangles associés au cercle ou à l'ovale (**œil-de-bœuf**)",
+      "**Frontons brisés** (partie haute décalée ou manquante), triangle associé à l'arc de cercle",
+      "**Colonne torse** en spirale ascendante (**baldaquin** de Saint-Pierre de Rome)",
+      "**Trompe-l'œil** systématique : profondeur infinie (plafond de l'église du **Gesù**, Rome)",
+      "Murs et plafonds **surchargés** de décor qui finit par **masquer l'architecture**",
+      "**Confusion des genres** : la sculpture devient architecture (statues colossales servant de colonnes au palais du **Belvédère** à Vienne)"
+     ]
+    },
+    {
+     "p": "**Borromini** imagine même une église au **plan en abeille** pour plaire à son commanditaire, dont les armoiries portaient des abeilles. **Guarini** propose un « **ordre ondulé** » qui compléterait les ordres classiques (toscan, dorique, ionique, corinthien, composite) : bases, colonnes et entablements ondulés."
+    },
+    {
+     "astuce": "Pour reconnaître le baroque : courbe + contraste + décor + illusion. Pour la Renaissance : géométrie simple + lumière uniforme + ordres réguliers."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Quel plan d'église le baroque préfère-t-il ?",
+     "choix": [
+      "Le plan carré",
+      "La croix grecque",
+      "Le plan ovale ou elliptique",
+      "Le plan basilical gothique"
+     ],
+     "rep": 2,
+     "expl": "Plus souple que la rigueur du carré ou de la croix grecque de la Renaissance."
+    },
+    {
+     "type": "vf",
+     "q": "Comme la Renaissance, le baroque recherche un éclairage uniforme.",
+     "rep": false,
+     "expl": "Il joue sur les contrastes lumière / pénombre, ce qui accentue la théâtralité."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque exemple au procédé baroque.",
+     "paires": [
+      [
+       "Église de la Salute (Venise)",
+       "Volutes reliant deux étages"
+      ],
+      [
+       "Baldaquin de Saint-Pierre",
+       "Colonne torse"
+      ],
+      [
+       "Plafond du Gesù (Rome)",
+       "Trompe-l'œil, profondeur infinie"
+      ],
+      [
+       "Belvédère de Vienne",
+       "Statues colossales servant de colonnes"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Qui propose un « ordre ondulé » ?",
+     "choix": [
+      "Borromini",
+      "Guarini",
+      "Bernin",
+      "Palladio"
+     ],
+     "rep": 1,
+     "expl": "Bases, colonnes et entablements ondulés."
+    },
+    {
+     "type": "qcm",
+     "q": "Pourquoi Borromini conçoit-il un plan en abeille ?",
+     "choix": [
+      "Pour des raisons structurelles",
+      "Pour plaire à son commanditaire dont les armoiries portaient des abeilles",
+      "Pour imiter un temple antique",
+      "Pour respecter le concile de Trente"
+     ],
+     "rep": 1,
+     "expl": "Exemple de la liberté formelle baroque."
+    },
+    {
+     "type": "ordre",
+     "q": "Cite les ordres classiques dans l'ordre donné par le cours.",
+     "items": [
+      "Toscan",
+      "Dorique",
+      "Ionique",
+      "Corinthien",
+      "Composite"
+     ]
+    },
+    {
+     "type": "redaction",
+     "q": "Comparez l'architecture baroque à celle de la Renaissance (plan, façade, lumière, décor).",
+     "corrige": "Plan : la Renaissance préfère le carré ou la croix grecque ; le baroque le plan ovale ou elliptique. Façade : rectiligne à la Renaissance ; ondulée, avec avancées, retraits, volutes et frontons brisés au baroque. Lumière : uniforme à la Renaissance ; contrastes lumière / pénombre (théâtralité) au baroque. Décor : ordres réguliers à la Renaissance ; profusion décorative, colonne torse, trompe-l'œil, décor qui masque l'architecture et confusion des genres au baroque. Le baroque recherche le mouvement et veut éblouir et séduire."
+    }
+   ],
+   "video": {
+    "titre": "Le baroque",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Le baroque",
+      "sous": "Éblouir et séduire",
+      "narration": "Le baroque. Une architecture qui veut te faire bouger, t'éblouir, te séduire."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Renaissance contre baroque",
+      "gauche": {
+       "t": "Renaissance",
+       "l": [
+        "Carré, croix grecque",
+        "Façade droite",
+        "Lumière uniforme"
+       ]
+      },
+      "droite": {
+       "t": "Baroque",
+       "l": [
+        "Ovale, ellipse",
+        "Façade ondulée",
+        "Lumière et pénombre"
+       ]
+      },
+      "narration": "Compare. La Renaissance aime le carré, la façade droite, la lumière égale partout. Le baroque préfère l'ovale, la façade qui ondule, et les contrastes entre lumière et pénombre. Comme au théâtre."
+     },
+     {
+      "type": "image",
+      "titre": "Le trompe-l'œil",
+      "imgs": [
+       "img/hta7/plafond.jpg",
+       "img/hta7/coupole.jpg"
+      ],
+      "legende": "Le plafond s'ouvre sur le **ciel**",
+      "narration": "Regarde ces plafonds. La peinture fait croire que la voûte s'ouvre sur le ciel. C'est le trompe-l'œil : on ne sait plus où s'arrête l'architecture et où commence la peinture."
+     },
+     {
+      "type": "tableau",
+      "titre": "4 exemples à connaître",
+      "lignes": [
+       [
+        "Salute, Venise",
+        "Volutes"
+       ],
+       [
+        "Baldaquin de Saint-Pierre",
+        "Colonne torse"
+       ],
+       [
+        "Plafond du Gesù",
+        "Trompe-l'œil"
+       ],
+       [
+        "Belvédère, Vienne",
+        "Statues-colonnes"
+       ]
+      ],
+      "narration": "Quatre exemples pour l'examen. Les volutes de la Salute à Venise. La colonne torse du baldaquin de Saint-Pierre. Le plafond en trompe-l'œil du Gesù. Et les statues qui servent de colonnes au Belvédère de Vienne."
+     },
+     {
+      "type": "puces",
+      "titre": "Deux inventions",
+      "puces": [
+       "🐝 Borromini : le plan en abeille",
+       "〰️ Guarini : l'ordre ondulé"
+      ],
+      "narration": "Deux inventions à retenir. Borromini dessine une église au plan en abeille, pour son commanditaire. Et Guarini imagine un ordre ondulé, en plus des cinq ordres classiques."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Le mouvement",
+       "Le plan ovale",
+       "Lumière et pénombre",
+       "Colonne torse, trompe-l'œil"
+      ],
+      "narration": "On résume. Le baroque, c'est le mouvement, le plan ovale, les contrastes de lumière, la colonne torse et le trompe-l'œil."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hta8",
+   "titre": "Classicisme français, places royales et ville classique",
+   "duree": 30,
+   "sources": [
+    "Séance 9 p.3-5",
+    "Séance 10 partie 1 (17-12-2022)",
+    "Résumé séance 10 partie 2"
+   ],
+   "fiche": [
+    {
+     "h": "La Renaissance en France (XVIe siècle)"
+    },
+    {
+     "list": [
+      "Du XVIe au XVIIe siècle : évolution d'un même courant d'idées, l'**humanisme**",
+      "La **Loire** (et non Paris) est alors le centre de la France",
+      "Bénéficiaires : l'architecture **privée** (rois, bourgeois), grande importance de l'**ornement**",
+      "Source : la **Lombardie** ; la **silhouette** du bâti reste **médiévale**",
+      "Un **art d'importation** : tâtonnement, résistance, idées venues de l'extérieur",
+      "Les **artistes** sont **italiens**, les **maçons français**, attachés à leurs traditions",
+      "Tradition des châteaux : base carrée et **escalier central**"
+     ]
+    },
+    {
+     "p": "Le rejet se fait sur **trois niveaux** : **le projet**, **la division du travail**, **la personnification par un étranger**. Vers **1540**, les maîtres maçons se disent **architectes**. **Serlio** adapte la théorie en français : l'architecture devient un **métier savant**."
+    },
+    {
+     "p": "Le classicisme français est **démystifié, simplifié, ouvert, flexible** ; première tentative au **Louvre** sous forme de **classicisme réglé**."
+    },
+    {
+     "h": "Le mot « classique »"
+    },
+    {
+     "list": [
+      "Le **6e roi de Rome** répartit la société en six **classes** ; **classicus** = la classe au sommet, les citoyens de **première classe**",
+      "Pour les Romains, *classicus* désigne aussi les **trompettes** qui appellent aux assemblées",
+      "Au **Moyen Âge** : classique = **canonique**, une règle à suivre",
+      "Le terme « classicisme » apparaît au **XIXe siècle** et s'oppose au **romantisme** et au **baroque**"
+     ]
+    },
+    {
+     "formule": "Classique = excellent et choisi · de première classe · authentique"
+    },
+    {
+     "h": "Le XVIIe siècle"
+    },
+    {
+     "p": "Crise : montée de la **noblesse de robe** et de la bourgeoisie, pénurie alimentaire, production en déclin. Domination de la pensée de **Descartes** (dualité matière / esprit) ; premières machines (**Pascal**). **Henri IV** veut renforcer l'unité du pays par **l'art de bâtir** : transposer l'héritage antique et Renaissance à ses fins. Doctrine : **l'ordre**, **la clarté d'expression**, **l'élégante sobriété**, **la noblesse et la convenance**. Le classique = conformisme, conservatisme, académisme."
+    },
+    {
+     "h": "Les places royales"
+    },
+    {
+     "list": [
+      "Une place centrée sur la **statue équestre de Louis XIV** ; façades courbes et **ordre colossal ionique**",
+      "**Place Vendôme** (Mansart) : centre d'un nouveau quartier à l'ouest de Paris ; rythme rigoureux et régulier comme la **place des Vosges** ; forme étirée sur un axe reliant deux églises",
+      "Contrairement aux places de Rome, elles ne dépendent pas d'un édifice : ce sont des « **intérieurs urbains** »",
+      "Quatre formes simples : **carré, rectangle, cercle, triangle**"
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Acteur de l'œuvre collective",
+       "Rôle"
+      ],
+      [
+       "**L'État** (monarchie)",
+       "Édicte les règlements de voirie, fixe les cahiers des charges, lance et surveille les opérations"
+      ],
+      [
+       "**Les spécialistes** (architectes, ingénieurs, ville, Trésor)",
+       "Regroupés en une commission"
+      ],
+      [
+       "**Les promoteurs** (bourgeois, entrepreneurs)",
+       "Construisent, amènent les ouvriers"
+      ]
+     ]
+    },
+    {
+     "attention": "Les notes écrivent « Henri V » : il s'agit d'**Henri IV** (roi de 1589 à 1610)."
+    },
+    {
+     "h": "La ville monumentale"
+    },
+    {
+     "list": [
+      "**Île Saint-Louis (1612-1618)** : le **premier lotissement**, le premier à posséder une **structure urbaine complète** (marché, rue commerçante, ponts)",
+      "Les lotissements **fragmentent** la ville : noyau médiéval + extensions faubouriennes",
+      "Par l'addition de ces fragments, la ville devient **monumentale**",
+      "Pression démographique → pénurie d'espace → jardins et promenades au-dehors → l'**enceinte** disparaît et devient **boulevard**"
+     ]
+    },
+    {
+     "p": "**L'expropriation de la campagne** : crise agricole, climat, guerres, impôts, dettes ; bourgeois et financiers achètent les terres. Les ruraux propriétaires passent de **47 % en 1550** à **17 % en 1688**. **Le parc**, enfermé dans son mur, devient un **outil de démonstration du pouvoir** : on creuse des canaux, déplace des collines, plante des forêts."
+    },
+    {
+     "h": "Le jardin à la française"
+    },
+    {
+     "list": [
+      "Succession de **carrés et rectangles** statiques, lignes commandées par la **géométrie de la demeure**",
+      "Maîtrise de la **perspective** et de l'**axialité**",
+      "Parterres et terrasses en **damier** autour du château, à ses mesures",
+      "Le château est le **centre** d'un territoire qu'il domine",
+      "Un **horizon** et un **point de fuite** là où l'œil cesse de distinguer les formes ; des **dénivelés**"
+     ]
+    },
+    {
+     "h": "L'idéal de la ville classique"
+    },
+    {
+     "p": "Double transformation : la **forme urbaine** et les **types architecturaux**. La ville n'est plus fermée par une muraille → **croissance sans limite**."
+    },
+    {
+     "list": [
+      "Ville **ordonnée**, tracé **régulier**, rues **rectilignes**",
+      "**Hiérarchie**, ville **ségrégative**",
+      "Ville en **brique**, montage de **fragments**",
+      "Nouvelle **typologie des îlots**"
+     ]
+    },
+    {
+     "p": "**Quatre villes** : **Charleville**, **Richelieu**, **Aix-en-Provence**, **Versailles**. **Charleville (1608)** : plan à **quatre quartiers**, place sur le modèle de la **place parisienne**, à la croisée des deux axes qui définissent la ville. 1re dérogation : un **centre fort**, chaque quartier calqué sur l'ensemble avec sa propre place. 2e dérogation (la plus importante) : **rivalité pour le centre** entre le **château** et la **place civique**."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Au XVIe siècle, quel est le centre de la France ?",
+     "choix": [
+      "Paris",
+      "La Loire",
+      "Lyon",
+      "Versailles"
+     ],
+     "rep": 1,
+     "expl": "La Loire, et non Paris."
+    },
+    {
+     "type": "vf",
+     "q": "En France, les artistes de la Renaissance étaient français et les maçons italiens.",
+     "rep": false,
+     "expl": "C'est l'inverse : artistes italiens, maçons français attachés à leurs traditions."
+    },
+    {
+     "type": "qcm",
+     "q": "Sur quels trois niveaux se fait le rejet de l'art italien en France ?",
+     "choix": [
+      "Le projet, la division du travail, la personnification par un étranger",
+      "Le prix, le climat, la religion",
+      "Les matériaux, les outils, les ordres",
+      "La Loire, Paris, Lyon"
+     ],
+     "rep": 0,
+     "expl": "Les maîtres maçons s'écartent du plan qu'ils ne connaissent pas."
+    },
+    {
+     "type": "num",
+     "q": "Les ruraux propriétaires de leurs terres passent de 47 % (1550) à 17 % (1688). De combien de points ont-ils baissé ?",
+     "rep": 30,
+     "tol": 0,
+     "unite": "points",
+     "etapes": [
+      "Baisse = 47 − 17",
+      "= 30 points de pourcentage"
+     ]
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque acteur de l'urbanisme d'Henri IV à son rôle.",
+     "paires": [
+      [
+       "L'État",
+       "Règlements de voirie et cahiers des charges"
+      ],
+      [
+       "Les spécialistes",
+       "Commission d'architectes et d'ingénieurs"
+      ],
+      [
+       "Les promoteurs",
+       "Construisent et amènent les ouvriers"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Quel est le premier lotissement à posséder une structure urbaine complète ?",
+     "choix": [
+      "La place Vendôme",
+      "L'île Saint-Louis",
+      "Charleville",
+      "Versailles"
+     ],
+     "rep": 1,
+     "expl": "1612-1618 : marché, rue commerçante, ponts."
+    },
+    {
+     "type": "qcm",
+     "q": "Quelle est la 2e dérogation (la plus importante) au schéma de Charleville ?",
+     "choix": [
+      "La suppression des quartiers",
+      "La rivalité pour le centre entre château et place civique",
+      "L'absence de place",
+      "Le plan circulaire"
+     ],
+     "rep": 1,
+     "expl": "1re dérogation : un centre fort, chaque quartier calqué sur l'ensemble."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque sens au mot « classique ».",
+     "paires": [
+      [
+       "Rome antique, classe sociale",
+       "Citoyens de première classe"
+      ],
+      [
+       "Moyen Âge",
+       "Canonique, une règle à suivre"
+      ],
+      [
+       "XIXe siècle",
+       "S'oppose au romantisme et au baroque"
+      ]
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Les places royales françaises sont conçues comme des « intérieurs urbains » qui ne dépendent pas d'un édifice particulier.",
+     "rep": true,
+     "expl": "Contrairement aux places de Rome."
+    },
+    {
+     "type": "redaction",
+     "q": "Décrivez le jardin à la française et expliquez en quoi le parc est un outil de pouvoir.",
+     "corrige": "Les bourgeois et financiers acquièrent les terres agricoles (ruraux propriétaires de 47 % en 1550 à 17 % en 1688) ; le domaine concentre les terres, le parc est enfermé dans son mur et l'élite remodèle le paysage (canaux, collines déplacées, forêts) : démonstration du pouvoir. Le jardin à la française : succession de carrés et rectangles commandés par la géométrie de la demeure, maîtrise de la perspective et de l'axialité, parterres et terrasses en damier autour du château, château au centre d'un territoire qu'il domine, horizon et point de fuite, dénivelés."
+    }
+   ],
+   "video": {
+    "titre": "Classicisme et ville classique",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Le classicisme français",
+      "sous": "La ville et le jardin",
+      "narration": "Dernier chapitre. La Renaissance arrive en France, devient le classicisme, et transforme la ville et le paysage."
+     },
+     {
+      "type": "puces",
+      "titre": "Un art d'importation",
+      "puces": [
+       "Le centre : la Loire",
+       "Artistes italiens, maçons français",
+       "Vers 1540 : les maçons se disent architectes"
+      ],
+      "narration": "Au seizième siècle, tout se passe sur la Loire. La Renaissance est importée : les artistes sont italiens, les maçons français, et ils résistent. Vers 1540, les maîtres maçons commencent à se dire architectes."
+     },
+     {
+      "type": "etymologie",
+      "titre": "Classique ?",
+      "a": "CLASSICUS",
+      "a2": "première classe",
+      "b": "CANON",
+      "b2": "la règle",
+      "narration": "Classique vient de classicus : les citoyens de première classe à Rome. Au Moyen Âge, ça veut dire canonique : une règle à suivre."
+     },
+     {
+      "type": "puces",
+      "titre": "La doctrine d'Henri IV",
+      "puces": [
+       "L'ordre",
+       "La clarté",
+       "L'élégante sobriété",
+       "La noblesse et la convenance"
+      ],
+      "narration": "Henri IV veut unir le pays par l'art de bâtir. Sa doctrine tient en quatre mots : l'ordre, la clarté, l'élégante sobriété, la noblesse."
+     },
+     {
+      "type": "image",
+      "titre": "Les places royales",
+      "imgs": [
+       "img/hta8/place_louis14.jpg",
+       "img/hta8/vendome.jpg"
+      ],
+      "legende": "Des **intérieurs urbains** : statue du roi, façades régulières",
+      "narration": "Les places royales, ce sont des intérieurs urbains. À gauche, une place centrée sur la statue équestre de Louis XIV, avec des façades courbes et un ordre colossal ionique. À droite, la place Vendôme, de Mansart : le centre d'un nouveau quartier, au rythme rigoureux."
+     },
+     {
+      "type": "image",
+      "titre": "L'île Saint-Louis",
+      "img": "img/hta8/ile_saint_louis.jpg",
+      "legende": "À partir de **1612** : le premier lotissement complet",
+      "narration": "L'île Saint-Louis, à partir de 1612. C'est le premier lotissement complet : une structure urbaine entière, avec ses rues, son marché. Et Charleville est fondée en 1608."
+     },
+     {
+      "type": "image",
+      "titre": "Le jardin à la française",
+      "imgs": [
+       "img/hta8/jardin.jpg",
+       "img/hta8/jardin_perspective.jpg"
+      ],
+      "legende": "Carrés, rectangles, **axe** et **point de fuite**",
+      "narration": "Le jardin à la française. Des carrés et des rectangles calés sur la géométrie du château. Une maîtrise parfaite de la perspective et de l'axe. Et au bout, un horizon, un point de fuite."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "France : un art importé",
+       "Classique = première classe",
+       "Places royales = intérieurs urbains",
+       "Île Saint-Louis : 1er lotissement"
+      ],
+      "narration": "On résume. Un art importé d'Italie. Classique veut dire première classe. Les places royales sont des intérieurs urbains. Et l'île Saint-Louis est le premier lotissement complet."
+     }
+    ]
+   }
+  }
+ ]
+}

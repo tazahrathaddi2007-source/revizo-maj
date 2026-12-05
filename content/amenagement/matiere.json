@@ -1,0 +1,1976 @@
+{
+ "id": "amenagement",
+ "nom": "Aménagement du territoire et urbanisme",
+ "couleur": "#10b981",
+ "icone": "🗺️",
+ "description": "Cours du Dr M. Mansour (ENA Rabat) : territoire, projet de territoire, diagnostic SWOT, prospective, concertation, évaluation, SNAT / SRAT et système de planification urbaine au Maroc.",
+ "sources": [
+  "cours Aménagement Territoires et stratégies (Dr M. Mansour)",
+  "cours AT et SPU (Mansour 2022)",
+  "Schéma général du système de planification"
+ ],
+ "chapitres": [
+  {
+   "id": "at1",
+   "titre": "Territoire et aménagement du territoire",
+   "duree": 20,
+   "sources": [
+    "AT et stratégies p.2-23",
+    "AT et SPU p.10, 32-43"
+   ],
+   "fiche": [
+    {
+     "h": "Qu'est-ce qu'un territoire ?"
+    },
+    {
+     "list": [
+      "Le territoire **n'est pas** l'espace géographique (défini par ses caractéristiques physiques et humaines)",
+      "Le territoire **n'est pas** la circonscription administrative",
+      "C'est un **espace vécu et approprié** par ses habitants, qui se sentent **partager le même destin**",
+      "C'est l'**espace de vie** d'une population, le support de son **enracinement historique** et le **point d'ancrage** de ses activités"
+     ]
+    },
+    {
+     "h": "Qu'est-ce que l'aménagement du territoire (AT) ?"
+    },
+    {
+     "formule": "Définition 1 : la recherche, dans un cadre géographique, d'une meilleure répartition des hommes en fonction des ressources naturelles et des activités économiques"
+    },
+    {
+     "p": "L'AT concerne les **hommes**, les **activités**, les **équipements** et les **moyens de communication** : il est donc par essence **global** (action **territoriale** et non **sectorielle**)."
+    },
+    {
+     "list": [
+      "Définition 2 : l'AT est une approche **globale et transversale**",
+      "**Prospective** (de long terme)",
+      "**Volontariste** (engagement et implication de tous les acteurs)"
+     ]
+    },
+    {
+     "p": "Questions posées par le cours : **centralisme excessif ou décentralisation ?** Les outils de l'AT : **DST** (diagnostic stratégique du territoire), **prospective**, **évaluation**, **contractualisation**."
+    },
+    {
+     "h": "Territorialisation"
+    },
+    {
+     "tableau": [
+      [
+       "Approche verticale",
+       "Territorialisation"
+      ],
+      [
+       "**Descendante** (*top-down*)",
+       "**Ascendante** (*bottom-up*)"
+      ],
+      [
+       "Action publique par **secteurs** cloisonnés",
+       "Accent sur les **spécificités de chaque territoire**"
+      ]
+     ]
+    },
+    {
+     "h": "Les échelles"
+    },
+    {
+     "list": [
+      "Échelle **géopolitique** stratégique (ex. dimension européenne : financements, règlements)",
+      "Le **territoire national**",
+      "La **région** : cadre d'action territoriale",
+      "Le **local**",
+      "La **ville et les quartiers** : on parle davantage d'**urbanisme** (équipements, usages des sols)"
+     ]
+    },
+    {
+     "h": "L'organisation territoriale du Maroc"
+    },
+    {
+     "tableau": [
+      [
+       "Échelon",
+       "Caractère"
+      ],
+      [
+       "**Régions** (wilayas)",
+       "16 régions dans l'ancien découpage ; **12 nouvelles régions** aujourd'hui"
+      ],
+      [
+       "**Province**",
+       "À dominante **rurale**"
+      ],
+      [
+       "**Préfecture**",
+       "À dominante ou exclusivement **urbaine**"
+      ],
+      [
+       "**Communes**",
+       "**Urbaines** (municipalités) ou **rurales**"
+      ]
+     ]
+    },
+    {
+     "p": "Les **collectivités territoriales** (régions, préfectures, provinces, communes) ont la **personnalité morale** : mission d'intérêt général et prérogatives. Le système concerne à la fois la **décentralisation** et la **déconcentration**."
+    },
+    {
+     "h": "Les débuts de l'AT en France"
+    },
+    {
+     "p": "**J.-F. Gravier (1947), « Paris et le désert français »** : empêcher le « **monstre parisien** » de s'étendre, préserver les zones vertes, pousser activités et hommes vers la **province** ; y arrêter toute construction. Cette idéologie justifie un demi-siècle de **planification malthusienne** : décongestionner Paris, stabiliser sa population, la désindustrialiser au profit de la province."
+    },
+    {
+     "tableau": [
+      [
+       "Date",
+       "Étape"
+      ],
+      [
+       "**1955**",
+       "Décentralisation des activités : transferts d'emplois hors de la région parisienne"
+      ],
+      [
+       "**1958**",
+       "Modernisation des institutions (Ve République)"
+      ],
+      [
+       "**1963**",
+       "Création de la **DATAR** ; remise en cause de la centralisation (Louis XIV : administrative ; Napoléon : industrielle)"
+      ],
+      [
+       "**1982**",
+       "Transferts de compétences et de moyens de l'État vers les collectivités (**décentralisation**) : « l'urbanisme est une affaire locale »"
+      ]
+     ]
+    },
+    {
+     "astuce": "Dans une définition, cite toujours les deux : « meilleure répartition des hommes… » + « approche globale, prospective, volontariste »."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "vf",
+     "q": "Le territoire se confond avec la circonscription administrative.",
+     "rep": false,
+     "expl": "C'est un espace vécu et approprié par ses habitants qui partagent le même destin."
+    },
+    {
+     "type": "qcm",
+     "q": "L'aménagement du territoire est une action :",
+     "choix": [
+      "Sectorielle",
+      "Territoriale et globale",
+      "Uniquement urbaine",
+      "Uniquement économique"
+     ],
+     "rep": 1,
+     "expl": "Il concerne hommes, activités, équipements et communications : action territoriale, non sectorielle."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque échelon marocain à son caractère.",
+     "paires": [
+      [
+       "Province",
+       "À dominante rurale"
+      ],
+      [
+       "Préfecture",
+       "À dominante urbaine"
+      ],
+      [
+       "Commune",
+       "Urbaine ou rurale"
+      ]
+     ]
+    },
+    {
+     "type": "ordre",
+     "q": "Range les étapes de l'AT en France dans l'ordre.",
+     "items": [
+      "Gravier : « Paris et le désert français »",
+      "Transferts d'emplois hors région parisienne",
+      "Création de la DATAR",
+      "Décentralisation : l'urbanisme, affaire locale"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "En quelle année est créée la DATAR ?",
+     "choix": [
+      "1947",
+      "1955",
+      "1963",
+      "1982"
+     ],
+     "rep": 2,
+     "expl": "1963 : remise en cause de la centralisation héritée de Louis XIV et Napoléon."
+    },
+    {
+     "type": "qcm",
+     "q": "Selon la 2e définition, l'AT est une approche :",
+     "choix": [
+      "Sectorielle, de court terme, technique",
+      "Globale et transversale, prospective, volontariste",
+      "Centralisée et descendante",
+      "Uniquement réglementaire"
+     ],
+     "rep": 1,
+     "expl": "Volontariste = engagement de tous les acteurs."
+    },
+    {
+     "type": "vf",
+     "q": "La territorialisation est une approche ascendante (bottom-up) qui met l'accent sur les spécificités de chaque territoire.",
+     "rep": true,
+     "expl": "Par opposition à l'approche verticale descendante, par secteurs cloisonnés."
+    },
+    {
+     "type": "redaction",
+     "q": "Définissez le territoire et l'aménagement du territoire.",
+     "corrige": "Le territoire n'est ni l'espace géographique ni la circonscription administrative : c'est un espace vécu et approprié par ses habitants qui se sentent partager le même destin, l'espace de vie d'une population, support de son enracinement historique et point d'ancrage de ses activités. L'aménagement du territoire est la recherche, dans un cadre géographique, d'une meilleure répartition des hommes en fonction des ressources naturelles et des activités économiques. Il concerne les hommes, les activités, les équipements et les moyens de communication : il est global (territorial et non sectoriel). C'est une approche globale et transversale, prospective (long terme) et volontariste (implication de tous les acteurs)."
+    }
+   ],
+   "video": {
+    "titre": "Territoire et aménagement",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Aménager le territoire",
+      "sous": "Chapitre 1 · Aménagement du territoire",
+      "narration": "Premier chapitre d'aménagement du territoire : qu'est-ce qu'un territoire, et que veut dire l'aménager ?"
+     },
+     {
+      "type": "comparaison",
+      "titre": "Le territoire, c'est…",
+      "gauche": {
+       "t": "Ce n'est pas",
+       "l": [
+        "L'espace géographique",
+        "La circonscription administrative"
+       ]
+      },
+      "droite": {
+       "t": "C'est",
+       "l": [
+        "Un espace vécu",
+        "Approprié par ses habitants",
+        "Un même destin"
+       ]
+      },
+      "narration": "Le territoire n'est pas seulement un espace géographique, ni une circonscription administrative. C'est un espace vécu et approprié par ses habitants, qui se sentent partager le même destin."
+     },
+     {
+      "type": "citation",
+      "titre": "Définition de l'AT",
+      "texte": "Une meilleure répartition des hommes en fonction des ressources et des activités.",
+      "narration": "L'aménagement du territoire, c'est la recherche, dans un cadre géographique, d'une meilleure répartition des hommes en fonction des ressources naturelles et des activités économiques."
+     },
+     {
+      "type": "trois",
+      "titre": "Une approche…",
+      "items": [
+       "Globale et transversale",
+       "Prospective",
+       "Volontariste"
+      ],
+      "narration": "C'est une approche globale et transversale, prospective car de long terme, et volontariste car elle engage tous les acteurs. Elle est territoriale, et non sectorielle."
+     },
+     {
+      "type": "frise",
+      "titre": "En France",
+      "items": [
+       [
+        "1947",
+        "Gravier"
+       ],
+       [
+        "1955",
+        "Emplois en province"
+       ],
+       [
+        "1963",
+        "DATAR"
+       ],
+       [
+        "1982",
+        "Décentralisation"
+       ]
+      ],
+      "narration": "En France, Gravier dénonce en 1947 Paris et le désert français. En 1955, on transfère des emplois en province. En 1963, la DATAR est créée. Et en 1982, la décentralisation fait de l'urbanisme une affaire locale."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Territoire = espace vécu",
+       "AT = meilleure répartition",
+       "Global, prospectif, volontariste",
+       "Province rurale, préfecture urbaine",
+       "DATAR 1963"
+      ],
+      "narration": "Récap : le territoire est un espace vécu, l'AT cherche une meilleure répartition, c'est une approche globale, prospective et volontariste."
+     }
+    ]
+   }
+  },
+  {
+   "id": "at2",
+   "titre": "Projet de territoire et diagnostic SWOT",
+   "duree": 25,
+   "sources": [
+    "AT et stratégies p.24-41",
+    "AT et SPU p.43-53"
+   ],
+   "fiche": [
+    {
+     "h": "Projet et projet de territoire"
+    },
+    {
+     "list": [
+      "Un **projet** est une idée à concrétiser dans le futur proche ou lointain",
+      "Projet = ensemble d'actions qui concourent à un **résultat unique et mesurable** : le produit du projet (ex. : une ville nouvelle)"
+     ]
+    },
+    {
+     "p": "Un **projet de territoire** se distingue par une **méthodologie nouvelle**, en **rupture avec les approches sectorielles et centralisées** : remise en cause du fonctionnement **descendant** de l'État. Il s'appuie sur la **participation des acteurs locaux** à toutes les étapes. Il s'agit d'identifier les projets voulus par les acteurs locaux (**bottom-up**) et de leur donner une **cohérence d'ensemble** dans un **Programme de Développement Territorial**."
+    },
+    {
+     "list": [
+      "La notion apparaît avec : l'évolution des concepts de **développement** et de **démocratie**",
+      "Les courants **régionalistes** en Europe dans les années **70** (régions déshéritées)",
+      "Les concepts de **développement local** et d'**auto-développement**",
+      "La remise en cause du fonctionnement **descendant** de l'État"
+     ]
+    },
+    {
+     "h": "La roue du projet de territoire"
+    },
+    {
+     "tableau": [
+      [
+       "Étape",
+       "Contenu"
+      ],
+      [
+       "1",
+       "**Idée / problème**"
+      ],
+      [
+       "2",
+       "**Diagnostic**"
+      ],
+      [
+       "3",
+       "**Prospective**"
+      ],
+      [
+       "4",
+       "**Programmation**"
+      ],
+      [
+       "5",
+       "**Contractualisation**"
+      ],
+      [
+       "6",
+       "**Évaluation**"
+      ]
+     ]
+    },
+    {
+     "p": "Au centre de la roue : le **développement** et la **capitalisation**. Étapes détaillées : le diagnostic stratégique (axes stratégiques, programmation participative), la prospective, l'évaluation (suivi, mise en œuvre), la contractualisation."
+    },
+    {
+     "h": "Le diagnostic stratégique du territoire (DST)"
+    },
+    {
+     "tableau": [
+      [
+       "Un diagnostic territorial N'EST PAS",
+       "Le DST, C'EST"
+      ],
+      [
+       "Une simple **monographie**",
+       "L'**observation** du territoire (comprendre ses dynamiques)"
+      ],
+      [
+       "Un **état des lieux** ou un inventaire",
+       "L'**identification et la rencontre des acteurs**"
+      ],
+      [
+       "Une **image instantanée**",
+       "Mettre le doigt sur les principaux **dysfonctionnements**"
+      ]
+     ]
+    },
+    {
+     "h": "La méthode SWOT"
+    },
+    {
+     "tableau": [
+      [
+       "",
+       "Définition",
+       "Exemples du cours"
+      ],
+      [
+       "**Atouts / forces** (Strengths)",
+       "Ressource du territoire qui permet de le mettre en valeur : **moteur** de développement",
+       "Population jeune, élite locale, richesse culturelle et naturelle, proximité géographique"
+      ],
+      [
+       "**Faiblesses** (Weaknesses)",
+       "Limite, « défaut », « non-compétence » : **frein** au développement",
+       "Dégradation des ressources naturelles, risques naturels, pauvreté, enclavement, sous-équipement"
+      ],
+      [
+       "**Opportunités** (Opportunities)",
+       "Situation **favorable**, pas forcément sous son contrôle, qui donne un avantage",
+       "Équipement structurant, transferts des MRE"
+      ],
+      [
+       "**Menaces** (Threats)",
+       "Situation **défavorable** de l'environnement **extérieur**",
+       "Urbanisation sauvage, effets de la crise"
+      ]
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Croisement",
+       "Question stratégique"
+      ],
+      [
+       "**A-O**",
+       "Comment utiliser les **forces** pour exploiter les **opportunités** ?"
+      ],
+      [
+       "**F-O**",
+       "Comment dépasser les **faiblesses** pour exploiter les **opportunités** ?"
+      ],
+      [
+       "**A-M**",
+       "Comment utiliser les **forces** pour contrecarrer les **menaces** ?"
+      ],
+      [
+       "**F-M**",
+       "Comment dépasser les **faiblesses** pour contrecarrer les **menaces** ?"
+      ]
+     ]
+    },
+    {
+     "astuce": "Forces et faiblesses = **internes** au territoire ; opportunités et menaces = **externes**."
+    },
+    {
+     "h": "Exemple : la région Tanger-Tétouan"
+    },
+    {
+     "list": [
+      "**Forces** : métropole « bicéphale » locomotive du développement ; espace plurifonctionnel (industrie, tourisme, services) ; villes parmi les plus anciennes d'Afrique du Nord ; **19 aires protégées (SIBE)** dont **2 sites RAMSAR**",
+      "**Faiblesses** : déséquilibres de l'armature urbaine régionale ; tourisme international peu développé",
+      "**Opportunités** : proximité de l'**Europe** ; une **ville nouvelle de 2e génération** pour soulager Tanger, Tétouan et le littoral ; port **Tanger Med** ; bipôle Tanger / Tétouan",
+      "**Menaces** : croissance urbaine (**2,4 %**) alimentée par l'exode rural, inégale (très forte sur le littoral tétouanais : Martil, Mdiq, Fnideq) ; **littoralisation** (recul du trait de côte)"
+     ]
+    }
+   ],
+   "exercices": [
+    {
+     "type": "ordre",
+     "q": "Remets dans l'ordre les étapes de la roue du projet de territoire.",
+     "items": [
+      "Idée / problème",
+      "Diagnostic",
+      "Prospective",
+      "Programmation",
+      "Contractualisation",
+      "Évaluation"
+     ]
+    },
+    {
+     "type": "associer",
+     "q": "Classe chaque élément dans la grille SWOT.",
+     "paires": [
+      [
+       "Population jeune",
+       "Force"
+      ],
+      [
+       "Enclavement et sous-équipement",
+       "Faiblesse"
+      ],
+      [
+       "Transferts des MRE",
+       "Opportunité"
+      ],
+      [
+       "Urbanisation sauvage",
+       "Menace"
+      ]
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Un diagnostic territorial est un simple état des lieux, une image instantanée du territoire.",
+     "rep": false,
+     "expl": "Le DST observe les dynamiques, identifie les acteurs et pointe les dysfonctionnements."
+    },
+    {
+     "type": "qcm",
+     "q": "Le croisement F-O pose la question :",
+     "choix": [
+      "Comment utiliser les forces pour exploiter les opportunités ?",
+      "Comment dépasser les faiblesses pour exploiter les opportunités ?",
+      "Comment utiliser les forces contre les menaces ?",
+      "Comment dépasser les faiblesses contre les menaces ?"
+     ],
+     "rep": 1,
+     "expl": "F = faiblesses, O = opportunités."
+    },
+    {
+     "type": "qcm",
+     "q": "Un projet de territoire se distingue des autres projets par :",
+     "choix": [
+      "Une approche sectorielle et centralisée",
+      "Une méthodologie en rupture avec les approches sectorielles et centralisées, fondée sur la participation",
+      "L'absence d'acteurs locaux",
+      "Un financement uniquement privé"
+     ],
+     "rep": 1,
+     "expl": "Approche bottom-up, cohérence dans un Programme de Développement Territorial."
+    },
+    {
+     "type": "vf",
+     "q": "Les menaces sont des situations défavorables de l'environnement extérieur du territoire.",
+     "rep": true,
+     "expl": "Opportunités et menaces sont externes ; forces et faiblesses internes."
+    },
+    {
+     "type": "qcm",
+     "q": "Dans l'exemple Tanger-Tétouan, combien d'aires protégées (SIBE) sont citées ?",
+     "choix": [
+      "2",
+      "12",
+      "19",
+      "51"
+     ],
+     "rep": 2,
+     "expl": "19 SIBE dont 2 sites classés RAMSAR."
+    },
+    {
+     "type": "redaction",
+     "q": "Présentez la méthode SWOT et la matrice des croisements stratégiques.",
+     "corrige": "Le DST repose sur la méthode SWOT. Forces (Strengths) : ressources internes qui mettent le territoire en valeur, moteurs du développement (ex. population jeune). Faiblesses (Weaknesses) : limites internes, freins (ex. enclavement). Opportunités (Opportunities) : situations externes favorables, pas forcément sous contrôle (ex. transferts des MRE). Menaces (Threats) : situations externes défavorables (ex. urbanisation sauvage). Croisements : A-O utiliser les forces pour exploiter les opportunités ; F-O dépasser les faiblesses pour exploiter les opportunités ; A-M utiliser les forces pour contrer les menaces ; F-M dépasser les faiblesses pour contrer les menaces."
+    }
+   ],
+   "video": {
+    "titre": "Projet de territoire et SWOT",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Le projet de territoire",
+      "sous": "Chapitre 2 · Aménagement du territoire",
+      "narration": "Comment construit-on un projet de territoire ? Avec les acteurs locaux, et un bon diagnostic."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Une rupture",
+      "gauche": {
+       "t": "Avant",
+       "l": [
+        "Sectoriel",
+        "Centralisé",
+        "Descendant"
+       ]
+      },
+      "droite": {
+       "t": "Projet de territoire",
+       "l": [
+        "Global",
+        "Participatif",
+        "Ascendant"
+       ]
+      },
+      "narration": "Le projet de territoire rompt avec les approches sectorielles et centralisées. Il part des projets voulus par les acteurs locaux, et leur donne une cohérence d'ensemble."
+     },
+     {
+      "type": "cycle",
+      "titre": "La roue du projet",
+      "items": [
+       "Idée",
+       "Diagnostic",
+       "Prospective",
+       "Programmation",
+       "Contractualisation",
+       "Évaluation"
+      ],
+      "narration": "La roue du projet de territoire a six étapes : l'idée ou le problème, le diagnostic, la prospective, la programmation, la contractualisation, et l'évaluation. Puis on recommence."
+     },
+     {
+      "type": "tableau",
+      "titre": "La grille SWOT",
+      "lignes": [
+       [
+        "Forces",
+        "Moteurs internes"
+       ],
+       [
+        "Faiblesses",
+        "Freins internes"
+       ],
+       [
+        "Opportunités",
+        "Chances externes"
+       ],
+       [
+        "Menaces",
+        "Risques externes"
+       ]
+      ],
+      "narration": "Le diagnostic utilise la méthode SWOT. Forces et faiblesses sont internes au territoire. Opportunités et menaces viennent de l'extérieur."
+     },
+     {
+      "type": "puces",
+      "titre": "Croiser pour décider",
+      "puces": [
+       "A-O : forces → opportunités",
+       "F-O : corriger pour saisir",
+       "A-M : forces contre menaces",
+       "F-M : corriger contre menaces"
+      ],
+      "narration": "Ensuite, on croise : comment utiliser nos forces pour saisir les opportunités ? Comment dépasser nos faiblesses ? Et comment contrer les menaces ?"
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Participation, bottom-up",
+       "Roue en 6 étapes",
+       "DST ≠ état des lieux",
+       "SWOT interne / externe",
+       "4 croisements"
+      ],
+      "narration": "Récap : un projet participatif, une roue en six étapes, un diagnostic qui n'est pas un simple état des lieux, et la grille SWOT avec ses quatre croisements."
+     }
+    ]
+   }
+  },
+  {
+   "id": "at3",
+   "titre": "La prospective territoriale",
+   "duree": 20,
+   "sources": [
+    "AT et stratégies p.41-55",
+    "AT et SPU p.53-70"
+   ],
+   "fiche": [
+    {
+     "h": "Ne pas confondre"
+    },
+    {
+     "tableau": [
+      [
+       "Mot",
+       "Sens"
+      ],
+      [
+       "**Prévoyance**",
+       "Qualité de quelqu'un qui sait prévoir"
+      ],
+      [
+       "**Précaution**",
+       "Disposition prise par prévoyance pour éviter un mal ou en limiter les conséquences"
+      ],
+      [
+       "**Prévention**",
+       "Mesures pour empêcher un risque de survenir"
+      ],
+      [
+       "**Prévision**",
+       "Dessine un avenir **en continuité** : se réfère au passé (analogie, extrapolation)"
+      ],
+      [
+       "**Prescription**",
+       "Ordre formel détaillé"
+      ],
+      [
+       "**Prophétie / prédiction**",
+       "Annoncer un événement futur (intuition, divination, conjecture)"
+      ],
+      [
+       "**Prémonition**",
+       "Intuition, pressentiment"
+      ]
+     ]
+    },
+    {
+     "formule": "La prospective n'est ni la prévision, ni la programmation, ni la planification, et encore moins l'extrapolation, la futurologie, la divination ou l'utopie"
+    },
+    {
+     "p": "C'est une **démarche de construction de représentations d'avenir pour orienter l'action dans le présent**. Le passé est fait de faits accomplis ; l'avenir **n'est pas prédéterminé** : domaine de **liberté** et de **création**, ouvert à **plusieurs futurs possibles** (territoire à explorer, à construire)."
+    },
+    {
+     "h": "Ce qu'en disent les auteurs"
+    },
+    {
+     "tableau": [
+      [
+       "Auteur",
+       "Idée"
+      ],
+      [
+       "**Edgar Pisani (1991)**",
+       "L'art de fonder la décision non sur le prolongement du passé, mais sur des **hypothèses** légitimes sur l'avenir"
+      ],
+      [
+       "**Eleonora Barbieri-Masini (2000)**",
+       "Un moyen de penser le monde, la société et ses relations avec la nature ; s'éduquer à travers le futur"
+      ],
+      [
+       "**Edith Heurgon et Josée Landrieu (1999)**",
+       "La **prospective du présent** doit inventer ses méthodes : démarche expérimentale + participation citoyenne"
+      ],
+      [
+       "**François Plassard (2004)**",
+       "Penser l'avenir n'est pas désintéressé : enjeux de **pouvoir**, parfois un « **hold-up sur l'avenir** » ; « choisir dans le champ des possibles, c'est prendre le pouvoir »"
+      ]
+     ]
+    },
+    {
+     "h": "La prospective territoriale"
+    },
+    {
+     "tableau": [
+      [
+       "Ce que l'on…",
+       "Futur"
+      ],
+      [
+       "**sait**",
+       "Le **probable**"
+      ],
+      [
+       "**veut**",
+       "Le **souhaitable**"
+      ],
+      [
+       "**peut**",
+       "Le **possible**"
+      ]
+     ]
+    },
+    {
+     "list": [
+      "Une **démarche collective** pour élaborer un projet commun",
+      "Relie **action, réflexion et appropriation**",
+      "Par nature **interdisciplinaire**",
+      "Combine approche **rationnelle** (expertise) et **créatrice** (imagination)",
+      "S'appuie sur la **veille**, l'évaluation, l'expertise, l'analyse des **tendances et des ruptures**",
+      "Relie **court terme et long terme** ; outil clé du management ; crée une « **intelligence collective** »"
+     ]
+    },
+    {
+     "p": "Dans le projet de territoire : le **diagnostic** fait comprendre le territoire et ses enjeux ; la **prospective** projette le développement **souhaitable** par les acteurs locaux (dire les probables et les souhaitables pour choisir les possibles) ; puis vient la **déclinaison opérationnelle** (qui fait quoi ?) et l'**évaluation** aux moments stratégiques."
+    },
+    {
+     "h": "La prospective au Maroc"
+    },
+    {
+     "list": [
+      "Une pratique **encore naissante** ; prédominance de la planification classique (**prévision**)",
+      "**SNAT** (phase prospective)",
+      "**RDH 50** (Maroc 2025 : le Maroc possible)",
+      "**HCP** (Prospective Maroc 2030)",
+      "**MADRPM** (Stratégie 2020 de développement rural)",
+      "**MTA** (Plan Azur 2010 puis 2020)"
+     ]
+    }
+   ],
+   "exercices": [
+    {
+     "type": "vf",
+     "q": "La prospective est une forme de prévision qui prolonge les tendances du passé.",
+     "rep": false,
+     "expl": "C'est la prévision qui prolonge le passé. La prospective construit des représentations d'avenir pour agir aujourd'hui."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque verbe au type de futur.",
+     "paires": [
+      [
+       "Ce que l'on sait",
+       "Le probable"
+      ],
+      [
+       "Ce que l'on veut",
+       "Le souhaitable"
+      ],
+      [
+       "Ce que l'on peut",
+       "Le possible"
+      ]
+     ]
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque idée à son auteur.",
+     "paires": [
+      [
+       "L'art de fonder la décision sur des hypothèses",
+       "Edgar Pisani"
+      ],
+      [
+       "Un « hold-up sur l'avenir »",
+       "François Plassard"
+      ],
+      [
+       "La prospective du présent doit inventer ses méthodes",
+       "Heurgon et Landrieu"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Quel exercice marocain s'intitule « le Maroc possible » ?",
+     "choix": [
+      "HCP Maroc 2030",
+      "RDH 50 (Maroc 2025)",
+      "Plan Azur",
+      "SNAT"
+     ],
+     "rep": 1,
+     "expl": "Rapport du cinquantenaire, horizon 2025."
+    },
+    {
+     "type": "qcm",
+     "q": "La prévision :",
+     "choix": [
+      "Dessine un avenir en continuité avec le passé",
+      "Est un ordre formel détaillé",
+      "Est une intuition",
+      "Est une mesure contre un risque"
+     ],
+     "rep": 0,
+     "expl": "Par analogie ou extrapolation."
+    },
+    {
+     "type": "vf",
+     "q": "La prospective territoriale combine une approche rationnelle (expertise) et créatrice (imagination).",
+     "rep": true,
+     "expl": "Elle est aussi collective et interdisciplinaire."
+    },
+    {
+     "type": "redaction",
+     "q": "Qu'est-ce que la prospective territoriale ? Distinguez-la de la prévision et donnez ses caractéristiques.",
+     "corrige": "La prospective est une démarche de construction de représentations d'avenir pour orienter l'action présente ; elle n'est ni prévision, ni planification, ni futurologie. La prévision dessine un avenir en continuité avec le passé (analogie, extrapolation) ; la prospective part de l'idée que l'avenir n'est pas prédéterminé et ouvert à plusieurs futurs. Elle oscille entre le probable (ce que l'on sait), le souhaitable (ce que l'on veut) et le possible (ce que l'on peut). La prospective territoriale est collective, interdisciplinaire, relie action, réflexion et appropriation, combine expertise et imagination, s'appuie sur la veille et l'analyse des tendances et ruptures, et relie court et long terme. Au Maroc, elle est encore naissante (SNAT, RDH 50, HCP 2030)."
+    }
+   ],
+   "video": {
+    "titre": "La prospective territoriale",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "La prospective",
+      "sous": "Chapitre 3 · Aménagement du territoire",
+      "narration": "La prospective : penser plusieurs futurs pour mieux décider aujourd'hui."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Prévision ou prospective ?",
+      "gauche": {
+       "t": "Prévision",
+       "l": [
+        "Continuité du passé",
+        "Analogie, extrapolation",
+        "Un seul avenir"
+       ]
+      },
+      "droite": {
+       "t": "Prospective",
+       "l": [
+        "Avenir non écrit",
+        "Plusieurs futurs",
+        "Orienter l'action"
+       ]
+      },
+      "narration": "La prévision prolonge le passé : l'avenir lui ressemblera. La prospective pense que l'avenir n'est pas écrit : plusieurs futurs sont possibles, et on construit des représentations pour orienter l'action d'aujourd'hui."
+     },
+     {
+      "type": "trois",
+      "titre": "Trois futurs",
+      "items": [
+       "Probable : ce qu'on sait",
+       "Souhaitable : ce qu'on veut",
+       "Possible : ce qu'on peut"
+      ],
+      "narration": "La prospective oscille entre trois futurs : le probable, ce que l'on sait ; le souhaitable, ce que l'on veut ; et le possible, ce que l'on peut."
+     },
+     {
+      "type": "citation",
+      "titre": "François Plassard (2004)",
+      "texte": "Choisir dans le champ des possibles, c'est prendre le pouvoir.",
+      "narration": "Attention, prévient Plassard : penser l'avenir n'est jamais désintéressé. Choisir dans le champ des possibles, c'est prendre le pouvoir."
+     },
+     {
+      "type": "puces",
+      "titre": "Au Maroc",
+      "puces": [
+       "Pratique naissante",
+       "SNAT, phase prospective",
+       "RDH 50 : le Maroc possible",
+       "HCP : Maroc 2030"
+      ],
+      "narration": "Au Maroc, la prospective est encore naissante, la prévision domine. On cite le SNAT, le rapport RDH 50 sur le Maroc possible, et la prospective Maroc 2030 du HCP."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Prospective ≠ prévision",
+       "Probable, souhaitable, possible",
+       "Collective, interdisciplinaire",
+       "Pisani, Plassard",
+       "Maroc : naissante"
+      ],
+      "narration": "Récap : la prospective n'est pas la prévision, elle oscille entre probable, souhaitable et possible, et elle est collective et interdisciplinaire."
+     }
+    ]
+   }
+  },
+  {
+   "id": "at4",
+   "titre": "Concertation, contractualisation et évaluation",
+   "duree": 25,
+   "sources": [
+    "AT et stratégies p.56-79",
+    "AT et SPU p.70-85"
+   ],
+   "fiche": [
+    {
+     "h": "Contractualisation et concertation"
+    },
+    {
+     "p": "Deux concepts **voisins**, **complémentaires** et **différents**."
+    },
+    {
+     "tableau": [
+      [
+       "Concept",
+       "Définition"
+      ],
+      [
+       "**Le contrat**",
+       "Un instrument de **coopération** donnant lieu à des **obligations réciproques**"
+      ],
+      [
+       "**La concertation**",
+       "Une **association** à l'élaboration et à la mise en œuvre d'une **décision publique**"
+      ]
+     ]
+    },
+    {
+     "p": "Gradation : publicité → information → concertation → débat public → démocratie participative."
+    },
+    {
+     "list": [
+      "Finalités du débat public : **évaluer l'acceptabilité sociale** du projet",
+      "Réduire voire supprimer la **contestation** des décisions publiques",
+      "Constituer un exercice d'**intelligence collective**",
+      "Permettre l'**appropriation** des projets par les acteurs",
+      "Assurer la **durabilité** (sociale, environnementale, culturelle)"
+     ]
+    },
+    {
+     "p": "**Fondements** : en France, le meilleur projet n'est pas le meilleur techniquement, mais celui qui, techniquement satisfaisant, est **le mieux accepté**. Un projet refusé l'est souvent parce que les gens sentent que **leur point de vue n'a pas été reconnu**. La concertation invite à ne pas séparer les êtres humains et leurs émotions des dispositifs techniques."
+    },
+    {
+     "list": [
+      "Les **contrats territoriaux** (contrats État-Région) posent des préalables : **institutionnel** (décentralisation)",
+      "La **territorialisation** : rencontre d'une **offre descendante** de soutiens publics et de l'**expression montante** de besoins",
+      "Le passage d'une logique de **subvention** à une logique de **projet négocié et partagé**"
+     ]
+    },
+    {
+     "p": "**Nouveaux paradigmes** : les **CRI** (Centres Régionaux d'Investissement, réformés par la loi **47-18** qui crée les Commissions Régionales Unifiées d'Investissement) promeuvent une « **offre territoriale** » plus compétitive et accompagnent les entreprises, notamment les **PME** ; la **charte de la déconcentration** transfère des pouvoirs de décision aux services déconcentrés, coordonnés par les **walis et gouverneurs**."
+    },
+    {
+     "h": "L'évaluation des politiques publiques"
+    },
+    {
+     "formule": "Évaluer : rechercher si les moyens juridiques, administratifs ou financiers mis en œuvre produisent les effets attendus et atteignent les objectifs assignés"
+    },
+    {
+     "p": "C'est aussi l'**appréciation systématique et objective** d'un projet, programme ou politique (en cours ou terminé) : conception, mise en œuvre, résultats. But : déterminer la **pertinence**, l'accomplissement des objectifs, l'**efficience**, l'**efficacité**, l'**impact** et la **durabilité**."
+    },
+    {
+     "tableau": [
+      [
+       "Évaluation",
+       "Contrôle / audit / inspection"
+      ],
+      [
+       "Point de vue principalement **externe** : les **effets** et la **valeur** de l'action",
+       "Se réfère à des **normes internes** (règles comptables, juridiques, fonctionnelles)"
+      ],
+      [
+       "S'interroge sur l'adaptation aux **besoins** et la **cohérence** des politiques",
+       "Vérifie le **respect des procédures**, audite les organismes"
+      ]
+     ]
+    },
+    {
+     "list": [
+      "Rôle : **apprécier objectivement** les effets d'une politique sur la société",
+      "**Comprendre** le processus de mise en œuvre (acteurs, ressources, impact)",
+      "**Valoriser** l'action conduite",
+      "Un **droit** : la société peut demander des comptes (nouvelle Constitution)"
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Critère",
+       "Question"
+      ],
+      [
+       "**Cohérence**",
+       "Objectifs cohérents ? Moyens adaptés aux objectifs ?"
+      ],
+      [
+       "**Atteinte des objectifs**",
+       "Les évolutions sont-elles conformes aux objectifs ?"
+      ],
+      [
+       "**Efficacité**",
+       "Quels **effets propres** ? Que se serait-il passé sans la politique ?"
+      ],
+      [
+       "**Efficience**",
+       "Les **ressources** ont-elles été bien utilisées ? Même résultat avec moins ?"
+      ],
+      [
+       "**Impact**",
+       "Conséquences **globales** pour la société, même non prévues ?"
+      ],
+      [
+       "**Pertinence**",
+       "Objectifs adaptés aux **problèmes** posés ?"
+      ],
+      [
+       "**Performance**",
+       "**Efficacité + efficience** des réalisations, résultats, impacts"
+      ],
+      [
+       "**Utilité**",
+       "Objectifs atteints mais **autres effets** produits (ex. parc industriel : emplois, mais déchets et nuisances)"
+      ]
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "",
+       "Avantages",
+       "Inconvénients"
+      ],
+      [
+       "**Évaluation interne**",
+       "Accès à l'information, mobilisation des acteurs",
+       "**Manque de recul**, tentation d'**auto-justification**, manque de pratique"
+      ],
+      [
+       "**Évaluation externe**",
+       "**Objectivité**, expérience, meilleure acceptabilité, respect des délais et du budget",
+       "**Difficulté d'accès à l'information**, risque de non-prise en compte des résultats"
+      ]
+     ]
+    },
+    {
+     "list": [
+      "**Ex-ante** : analyse préalable, diagnostic initial, forte dimension prospective",
+      "**Intermédiaire** (« chemin faisant »)",
+      "**Ex-post** : évaluation finale, récapitulative"
+     ]
+    },
+    {
+     "p": "**Quand ?** Souvent imposée en **fin de programme** (pression des partenaires), mais possible **à tout moment**. **Étapes** : 1) reformuler les objectifs initiaux ; 2) analyser les réalisations et évaluer les impacts ; 3) porter un **jugement** (efficacité, performance). **Au Maroc**, contrairement au **suivi**, l'évaluation reste **embryonnaire** : contraintes juridiques et organisationnelles, pas de cadre clair, souvent à la demande des **institutions internationales**."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "associer",
+     "q": "Associe chaque concept à sa définition.",
+     "paires": [
+      [
+       "Le contrat",
+       "Instrument de coopération à obligations réciproques"
+      ],
+      [
+       "La concertation",
+       "Association à l'élaboration d'une décision publique"
+      ],
+      [
+       "L'évaluation",
+       "Vérifier si les moyens produisent les effets attendus"
+      ]
+     ]
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque critère d'évaluation à sa question.",
+     "paires": [
+      [
+       "Efficience",
+       "Les ressources ont-elles été bien utilisées ?"
+      ],
+      [
+       "Pertinence",
+       "Les objectifs sont-ils adaptés aux problèmes ?"
+      ],
+      [
+       "Efficacité",
+       "Quels sont les effets propres de la politique ?"
+      ],
+      [
+       "Impact",
+       "Quelles conséquences globales pour la société ?"
+      ]
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Le contrôle et l'audit se réfèrent à des normes internes, alors que l'évaluation adopte un point de vue principalement externe.",
+     "rep": true,
+     "expl": "L'évaluation juge les effets et la valeur de l'action."
+    },
+    {
+     "type": "qcm",
+     "q": "Inconvénient typique d'une évaluation interne :",
+     "choix": [
+      "Difficulté d'accès à l'information",
+      "Tentation d'auto-justification",
+      "Coût trop faible",
+      "Trop d'objectivité"
+     ],
+     "rep": 1,
+     "expl": "Et manque de recul. L'accès difficile à l'information concerne l'évaluation externe."
+    },
+    {
+     "type": "ordre",
+     "q": "Range les postures d'évaluation dans le temps du programme.",
+     "items": [
+      "Ex-ante",
+      "Intermédiaire (chemin faisant)",
+      "Ex-post"
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Performance =",
+     "choix": [
+      "Cohérence + pertinence",
+      "Efficacité + efficience",
+      "Impact + utilité",
+      "Contrôle + audit"
+     ],
+     "rep": 1,
+     "expl": "Des réalisations, des résultats et des impacts."
+    },
+    {
+     "type": "vf",
+     "q": "Au Maroc, l'évaluation des politiques publiques est très développée et systématique.",
+     "rep": false,
+     "expl": "Elle reste embryonnaire, souvent demandée par les institutions internationales."
+    },
+    {
+     "type": "qcm",
+     "q": "Un parc industriel crée des emplois mais produit déchets et nuisances. Quel critère illustre-t-il ?",
+     "choix": [
+      "L'utilité",
+      "La cohérence",
+      "L'efficience",
+      "La pertinence"
+     ],
+     "rep": 0,
+     "expl": "Objectifs atteints, mais d'autres effets produits."
+    },
+    {
+     "type": "redaction",
+     "q": "Pourquoi la concertation est-elle nécessaire dans un projet d'aménagement ? Donnez ses finalités et ses fondements.",
+     "corrige": "La concertation associe les acteurs à l'élaboration et à la mise en œuvre d'une décision publique. Finalités du débat public : évaluer l'acceptabilité sociale, réduire la contestation, faire œuvre d'intelligence collective, permettre l'appropriation du projet, assurer un développement durable (social, environnemental, culturel). Fondements : le meilleur projet n'est pas le meilleur techniquement mais le mieux accepté ; un projet est souvent refusé parce que les gens sentent que leur point de vue n'a pas été reconnu ; on ne sépare pas les humains et leurs émotions des dispositifs techniques. Elle est voisine, complémentaire et différente de la contractualisation (contrat = obligations réciproques)."
+    }
+   ],
+   "video": {
+    "titre": "Concertation et évaluation",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "Concerter, contracter, évaluer",
+      "sous": "Chapitre 4 · Aménagement du territoire",
+      "narration": "Trois outils pour réussir un projet de territoire : la concertation, le contrat, et l'évaluation."
+     },
+     {
+      "type": "comparaison",
+      "titre": "Deux concepts voisins",
+      "gauche": {
+       "t": "Contrat",
+       "l": [
+        "Coopération",
+        "Obligations réciproques"
+       ]
+      },
+      "droite": {
+       "t": "Concertation",
+       "l": [
+        "Associer les acteurs",
+        "À la décision publique"
+       ]
+      },
+      "narration": "Le contrat est un instrument de coopération avec des obligations réciproques. La concertation associe les acteurs à l'élaboration d'une décision publique. Ils sont voisins, complémentaires, mais différents."
+     },
+     {
+      "type": "citation",
+      "titre": "Le meilleur projet",
+      "texte": "Le meilleur projet n'est pas le plus technique, mais le mieux accepté.",
+      "narration": "Un fondement de la concertation : le meilleur projet n'est pas le meilleur techniquement, mais celui qui, tout en étant satisfaisant, est le mieux accepté."
+     },
+     {
+      "type": "tableau",
+      "titre": "Critères d'évaluation",
+      "lignes": [
+       [
+        "Efficacité",
+        "Effets propres"
+       ],
+       [
+        "Efficience",
+        "Ressources bien utilisées"
+       ],
+       [
+        "Pertinence",
+        "Objectifs adaptés"
+       ],
+       [
+        "Impact",
+        "Conséquences globales"
+       ],
+       [
+        "Performance",
+        "Efficacité + efficience"
+       ]
+      ],
+      "narration": "Pour évaluer, on mesure l'efficacité, les effets propres ; l'efficience, le bon usage des ressources ; la pertinence des objectifs ; l'impact global ; et la performance, qui réunit efficacité et efficience."
+     },
+     {
+      "type": "frise",
+      "titre": "Quand évaluer ?",
+      "items": [
+       [
+        "Ex-ante",
+        "Avant"
+       ],
+       [
+        "Intermédiaire",
+        "Pendant"
+       ],
+       [
+        "Ex-post",
+        "Après"
+       ]
+      ],
+      "narration": "On peut évaluer avant le programme, c'est l'ex-ante ; pendant, c'est l'évaluation chemin faisant ; et après, c'est l'ex-post."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "Contrat ≠ concertation",
+       "Le mieux accepté",
+       "Évaluation ≠ contrôle",
+       "Efficacité, efficience, pertinence",
+       "Ex-ante, intermédiaire, ex-post"
+      ],
+      "narration": "Récap : contrat et concertation, le projet le mieux accepté, l'évaluation qui n'est pas un contrôle, ses critères et ses trois moments."
+     }
+    ]
+   }
+  },
+  {
+   "id": "at5",
+   "titre": "SNAT, SRAT : la planification territoriale au Maroc",
+   "duree": 20,
+   "sources": [
+    "AT et SPU p.26-32",
+    "AT et stratégies p.4-15"
+   ],
+   "fiche": [
+    {
+     "h": "Le Schéma National d'Aménagement du Territoire (SNAT)"
+    },
+    {
+     "list": [
+      "Élaboré dans la suite immédiate de la **Charte Nationale** de l'AT, pour atténuer les **disparités** entre territoires",
+      "Étudié de **2000 à 2003**, présenté au **Conseil Supérieur de l'AT** en **mai 2004**",
+      "Contenu : un **diagnostic**, des **perspectives économiques**, des éléments de **cadrage**, des **orientations**, l'identification d'**espaces de croissance**",
+      "**51 propositions** d'actions (générales ou précises)",
+      "Il **ne prescrit pas** : il met en évidence des problèmes graves et les points forts du développement",
+      "Il sert de **référence** aux schémas régionaux (SRAT), qui l'alimentent à leur tour"
+     ]
+    },
+    {
+     "list": [
+      "Vision du SNAT : une **vision d'ensemble** du territoire national",
+      "**Rééquilibrer l'armature urbaine** : villes nouvelles, grands ensembles (décongestionner)",
+      "Dimension **politique** : décentralisation",
+      "Dimension **économique** : compétitivité des territoires, déclinaison opérationnelle des projets"
+     ]
+    },
+    {
+     "h": "Les institutions prévues… et leurs limites"
+    },
+    {
+     "tableau": [
+      [
+       "Prévu",
+       "Réalité"
+      ],
+      [
+       "Une **loi** sur l'AT et le développement durable",
+       "**Jamais adoptée**"
+      ],
+      [
+       "**CSAT** (Conseil Supérieur de l'AT)",
+       "Réuni **2 fois** : 2004 (SNAT) et 2016 (convergence des politiques)"
+      ],
+      [
+       "**CIPAT** (Commission Interministérielle Permanente de l'AT)",
+       "Seulement **5 sessions**"
+      ]
+     ]
+    },
+    {
+     "p": "Ces institutions n'ont pas pu coordonner les actions sectorielles ; les **PARI** n'ont pas été adoptés par les ministères."
+    },
+    {
+     "h": "Le Schéma Régional d'Aménagement du Territoire (SRAT)"
+    },
+    {
+     "p": "Grande avancée après le SNAT de 2004 : avant, les « plans de développement économique et social » régionaux n'étaient que des **listes de projets** sans vision stratégique. Premières études : bipôles **Fès-Meknès (2000)**, **Tanger-Tétouan (2001)**, **Moyen Atlas (2001)**. Les vrais SRAT, conduits par les **Conseils Régionaux** (la **DAT** maître d'ouvrage délégué), commencent en **2004** : **13 SRAT** réalisés entre 2004 et 2015."
+    },
+    {
+     "tableau": [
+      [
+       "Document",
+       "Rôle"
+      ],
+      [
+       "**SRAT**",
+       "Long terme (**horizon 25 ans**) : actions, infrastructures, équipements, préservation du patrimoine"
+      ],
+      [
+       "**Charte d'Aménagement et de Développement Régional**",
+       "Conseil régional, ministères et wilaya **approuvent** les options et s'**engagent**"
+      ],
+      [
+       "**PARI** (Plan d'Action Régional Intégré)",
+       "**Programme** des projets de la **1re période de 5 ans** et des institutions chargées de les réaliser"
+      ]
+     ]
+    },
+    {
+     "list": [
+      "Le SRAT est **territorial et non sectoriel**",
+      "Il reste à l'**échelle régionale** (pas de réponses micro-spatiales)",
+      "Document d'**orientation**, **sans objectif normatif**",
+      "Un « **livre blanc** » de la région où sont tracés les grands projets structurants"
+     ]
+    },
+    {
+     "attention": "Sans loi sur l'AT, le statut juridique des SRAT n'a jamais été fixé. Ils ont été rendus obsolètes par la **loi organique 111-14** et le **nouveau découpage régional** (Constitution de **2011**). De nouveaux SRAT sont en cours dans les **12 nouvelles régions**, avec les **PDR** (Plans de Développement Régionaux, court terme)."
+    },
+    {
+     "p": "Ce sont ensuite les **documents d'urbanisme** qui déterminent la **politique urbaine** d'un territoire (voir chapitre suivant)."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "qcm",
+     "q": "Quand le SNAT a-t-il été présenté au Conseil Supérieur de l'AT ?",
+     "choix": [
+      "1992",
+      "2000",
+      "Mai 2004",
+      "2011"
+     ],
+     "rep": 2,
+     "expl": "Étudié de 2000 à 2003, présenté en mai 2004."
+    },
+    {
+     "type": "num",
+     "q": "Combien de propositions d'actions le SNAT contient-il ?",
+     "rep": 51,
+     "tol": 0,
+     "unite": "propositions",
+     "etapes": [
+      "Le SNAT décline les principes de la Charte",
+      "et propose 51 « propositions » d'actions"
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Le SNAT est un document prescriptif qui impose ses choix aux ministères.",
+     "rep": false,
+     "expl": "« Il ne prescrit pas » : il met en évidence problèmes et points forts, et invite les ministères à élaborer leurs stratégies."
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque document régional à son rôle.",
+     "paires": [
+      [
+       "SRAT",
+       "Vision à 25 ans"
+      ],
+      [
+       "Charte régionale",
+       "Engagement des parties"
+      ],
+      [
+       "PARI",
+       "Projets de la 1re période de 5 ans"
+      ]
+     ]
+    },
+    {
+     "type": "qcm",
+     "q": "Combien de SRAT ont été réalisés entre 2004 et 2015 ?",
+     "choix": [
+      "5",
+      "12",
+      "13",
+      "16"
+     ],
+     "rep": 2,
+     "expl": "13 SRAT, puis de nouveaux dans les 12 nouvelles régions."
+    },
+    {
+     "type": "qcm",
+     "q": "Qu'est-ce qui a rendu les premiers SRAT obsolètes ?",
+     "choix": [
+      "Le SNAT de 2004",
+      "La loi organique 111-14 et le nouveau découpage régional",
+      "La loi 25-90",
+      "La création de la DATAR"
+     ],
+     "rep": 1,
+     "expl": "Découpage issu de la Constitution de 2011."
+    },
+    {
+     "type": "vf",
+     "q": "Le CSAT ne s'est réuni que deux fois.",
+     "rep": true,
+     "expl": "En 2004 (SNAT) et en 2016 (convergence des politiques publiques)."
+    },
+    {
+     "type": "redaction",
+     "q": "Présentez le SRAT : origine, contenu (3 documents) et caractéristiques.",
+     "corrige": "Après le SNAT de 2004, la planification régionale remplace les simples listes de projets des anciens plans régionaux. Premières études : bipôles Fès-Meknès (2000), Tanger-Tétouan (2001), Moyen Atlas (2001) ; vrais SRAT conduits par les Conseils Régionaux dès 2004, avec la DAT comme maître d'ouvrage délégué (13 SRAT de 2004 à 2015). Trois documents : le SRAT (horizon 25 ans, actions et équipements), la Charte d'aménagement et de développement régional (engagement des parties), le PARI (projets des 5 premières années). Le SRAT est territorial et non sectoriel, à l'échelle régionale, document d'orientation sans objectif normatif, « livre blanc » de la région. Limites : pas de statut juridique (pas de loi AT), rendus obsolètes par la loi organique 111-14 et le découpage en 12 régions."
+    }
+   ],
+   "video": {
+    "titre": "SNAT et SRAT",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "SNAT et SRAT",
+      "sous": "Chapitre 5 · Aménagement du territoire",
+      "narration": "Comment le Maroc planifie-t-il son territoire ? Au niveau national avec le SNAT, et au niveau régional avec les SRAT."
+     },
+     {
+      "type": "frise",
+      "titre": "Le SNAT",
+      "items": [
+       [
+        "2000-2003",
+        "Étude"
+       ],
+       [
+        "Mai 2004",
+        "Présentation au CSAT"
+       ],
+       [
+        "51",
+        "Propositions"
+       ],
+       [
+        "2016",
+        "2e réunion du CSAT"
+       ]
+      ],
+      "narration": "Le SNAT est étudié de 2000 à 2003, et présenté au Conseil Supérieur de l'Aménagement du Territoire en mai 2004. Il fait cinquante et une propositions. Mais il ne prescrit pas : il oriente."
+     },
+     {
+      "type": "trois",
+      "titre": "Le SRAT en 3 documents",
+      "items": [
+       "SRAT : 25 ans",
+       "Charte : engagements",
+       "PARI : 5 premières années"
+      ],
+      "narration": "Au niveau régional, trois documents : le SRAT, une vision à vingt-cinq ans ; la Charte, où les acteurs s'engagent ; et le PARI, qui programme les projets des cinq premières années."
+     },
+     {
+      "type": "puces",
+      "titre": "Caractère du SRAT",
+      "puces": [
+       "Territorial, pas sectoriel",
+       "Échelle régionale",
+       "Orientation, pas norme",
+       "Livre blanc de la région"
+      ],
+      "narration": "Le SRAT est territorial et non sectoriel, reste à l'échelle régionale, oriente sans imposer de normes. C'est le livre blanc de la région."
+     },
+     {
+      "type": "balance",
+      "titre": "Des limites",
+      "gauche": "Institutions prévues",
+      "droite": "Loi jamais adoptée",
+      "narration": "Mais la loi sur l'aménagement du territoire n'a jamais été adoptée, le CSAT ne s'est réuni que deux fois, et les SRAT ont été rendus obsolètes par le nouveau découpage en douze régions."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "SNAT 2004, 51 propositions",
+       "Ne prescrit pas",
+       "SRAT + Charte + PARI",
+       "13 SRAT (2004-2015)",
+       "Loi 111-14, 12 régions"
+      ],
+      "narration": "Récap : le SNAT de 2004 et ses cinquante et une propositions, le trio SRAT, Charte, PARI, et les limites institutionnelles."
+     }
+    ]
+   }
+  },
+  {
+   "id": "at6",
+   "titre": "Le système de planification urbaine (SPU) et l'habitat",
+   "duree": 30,
+   "sources": [
+    "AT et SPU p.2-25",
+    "AT et stratégies p.2-3, 79-83",
+    "Schéma général du système de planification"
+   ],
+   "fiche": [
+    {
+     "h": "Les défis de l'urbanisation au Maroc"
+    },
+    {
+     "list": [
+      "**La transition démographique** : taux d'urbanisation **60,3 %**, population **33 848 242** (RGPH 2014)",
+      "**La métropolisation** : concentration humaine, économique, financière, industrielle — processus **mal maîtrisé** ; l'avenir se joue dans le **périurbain**",
+      "**La littoralisation** accrue de la population urbaine : enjeu environnemental majeur"
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Année",
+       "Pop. totale (milliers)",
+       "Pop. urbaine (milliers)",
+       "Taux d'urbanisation"
+      ],
+      [
+       "1960",
+       "11 626",
+       "3 390",
+       "29,2 %"
+      ],
+      [
+       "1971",
+       "15 379",
+       "5 410",
+       "35,2 %"
+      ],
+      [
+       "1982",
+       "20 420",
+       "8 730",
+       "42,8 %"
+      ],
+      [
+       "1994",
+       "26 074",
+       "13 408",
+       "51,4 %"
+      ],
+      [
+       "2004",
+       "29 892",
+       "16 464",
+       "55,1 %"
+      ],
+      [
+       "2014",
+       "33 848",
+       "20 433",
+       "60,3 %"
+      ]
+     ]
+    },
+    {
+     "formule": "Taux d'urbanisation = population urbaine ÷ population totale × 100"
+    },
+    {
+     "list": [
+      "**Accroissement naturel** (naissances − décès) : près de **2,5 millions** d'habitants entre 2004 et 2014",
+      "**Accroissement migratoire** vers les villes : environ **150 000 habitants par an**",
+      "**Élargissement** des périmètres urbains et reclassement de localités rurales : environ **10 %** de l'accroissement urbain"
+     ]
+    },
+    {
+     "h": "Le SPU : un système complexe et faiblement articulé"
+    },
+    {
+     "tableau": [
+      [
+       "Registre du SPU",
+       "Contenu"
+      ],
+      [
+       "**Normatif**",
+       "Textes fixés par l'autorité publique pour réguler la croissance des villes"
+      ],
+      [
+       "**Actions publiques**",
+       "Politiques sectorielles, opérations d'aménagement, équipements de l'État central"
+      ],
+      [
+       "**Acteurs non étatiques**",
+       "Collectivités territoriales, société civile, secteur privé"
+      ],
+      [
+       "**Territorial**",
+       "Cadres spatiaux, caractéristiques socio-politiques et identitaires"
+      ]
+     ]
+    },
+    {
+     "tableau": [
+      [
+       "Niveau",
+       "Document"
+      ],
+      [
+       "National",
+       "**SNAT** : Schéma National d'Aménagement du Territoire"
+      ],
+      [
+       "Régional",
+       "**SRAT** : Schéma Régional d'Aménagement du Territoire"
+      ],
+      [
+       "Agglomération",
+       "**SDAU** : Schéma Directeur d'Aménagement Urbain"
+      ],
+      [
+       "Local",
+       "**PA** : Plan d'Aménagement · **PDAR** (rural) · **PAC** : Plan d'Action Communal"
+      ],
+      [
+       "Sectoriel",
+       "**PDU** : Plan de Déplacement Urbain"
+      ]
+     ]
+    },
+    {
+     "p": "Le schéma général montre des liaisons surtout **verticales** (stratégies sectorielles, développement durable **SNDD**, littoral **PNL**…) avec de **faibles relations latérales** avec l'AT et la planification urbaine. Les convergences n'apparaissent qu'**en aval**, au stade de l'**autorisation** des projets, souvent via la **dérogation**."
+    },
+    {
+     "p": "L'étude du SPU propose **6 axes** de réforme et **21 recommandations** (ex. : intégrer la question urbaine dans le développement territorial, moderniser la planification, gouvernance plus efficiente, financement, foncier, compétences)."
+    },
+    {
+     "h": "Les dysfonctionnements"
+    },
+    {
+     "list": [
+      "Beaucoup d'opérateurs planifient leurs équipements **sans coordination**",
+      "L'urbanisme est le seul domaine régi par **deux lois** : **12-90** (planification) et **25-90** (lotissements, groupes d'habitation, morcellements)",
+      "Durées d'élaboration et d'approbation, validité des SDAU et PA : **rigidité** en opposition avec la **flexibilité** attendue",
+      "La planification est **contournée** : grands projets, **dérogations**, plans stratégiques de villes",
+      "La **dérogation** a été une **soupape** pour échapper aux rigidités et répondre aux urgences",
+      "**Urbanisme par le projet** : Bouregreg, Marchica Med"
+     ]
+    },
+    {
+     "p": "**Les agences urbaines** : structures **déconcentrées** confrontées au **flou des responsabilités**, à une **dilution** du pouvoir de décision, à l'affaiblissement de l'encadrement et au **déficit de compétences**."
+    },
+    {
+     "tableau": [
+      [
+       "Régime foncier",
+       "Caractère"
+      ],
+      [
+       "**Immatriculation**",
+       "Proche de pays européens (Allemagne, Suisse) ; le **droit de l'urbanisme est conçu pour ce régime**"
+      ],
+      [
+       "**Melkia** (moulkia)",
+       "Proche de pays du Maghreb (Tunisie)"
+      ]
+     ]
+    },
+    {
+     "attention": "Problème clé : le droit de l'urbanisme suppose l'**immatriculation**, qui est encore **loin d'être généralisée**, même en milieu urbain et périurbain."
+    },
+    {
+     "h": "La stratégie nationale en matière d'habitat (plan du cours)"
+    },
+    {
+     "list": [
+      "Développement et promotion des **petites villes** (moins de **30 000 habitants**)",
+      "**Habitat social** et logement à **140 000 DH**",
+      "Programme **Villes Sans Bidonvilles (VSB)**",
+      "Mobilisation du **foncier public et collectif**",
+      "**Villes nouvelles**, grands ensembles et **ZUN** (zones d'urbanisation nouvelles)",
+      "Habitat **rural**"
+     ]
+    },
+    {
+     "p": "**Les petites villes** : c'est par elles que le Maroc bascule d'un pays rural à un pays **urbain** ; encore imprégnées de **ruralité**, elles permettent aux migrants de garder un pied dans leur milieu d'origine ; mais **fragilité économique** et **carence en infrastructures** : elles ne deviennent pas des pôles. D'où la politique des « **villes rurales** », **centres relais** : alternative à l'exode vers les grandes villes et réponse à une **armature urbaine déséquilibrée**."
+    }
+   ],
+   "exercices": [
+    {
+     "type": "num",
+     "q": "En 2014, la population urbaine est de 20 433 milliers pour 33 848 milliers d'habitants. Calcule le taux d'urbanisation (en %, à 0,1 près).",
+     "rep": 60.4,
+     "tol": 0.15,
+     "unite": "%",
+     "etapes": [
+      "Taux = pop. urbaine ÷ pop. totale × 100",
+      "= 20 433 ÷ 33 848 × 100",
+      "≈ 60,4 % (le RGPH arrondit à 60,3 %)"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "En 1994 : population urbaine 13 408 milliers, totale 26 074 milliers. Taux d'urbanisation en % (à 0,1 près) ?",
+     "rep": 51.4,
+     "tol": 0.1,
+     "unite": "%",
+     "etapes": [
+      "Taux = 13 408 ÷ 26 074 × 100",
+      "≈ 51,4 %"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "De combien de milliers d'habitants la population urbaine a-t-elle augmenté entre 2004 (16 464) et 2014 (20 433) ?",
+     "rep": 3969,
+     "tol": 0,
+     "unite": "milliers",
+     "etapes": [
+      "Hausse = 20 433 − 16 464",
+      "= 3 969 milliers, soit près de 4 millions"
+     ]
+    },
+    {
+     "type": "num",
+     "q": "L'accroissement migratoire vers les villes est d'environ 150 000 habitants par an. Combien d'habitants sur 10 ans (2004-2014) ?",
+     "rep": 1500000,
+     "tol": 0,
+     "unite": "habitants",
+     "etapes": [
+      "150 000 × 10",
+      "= 1 500 000 habitants"
+     ]
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque sigle à son document.",
+     "paires": [
+      [
+       "SDAU",
+       "Schéma Directeur d'Aménagement Urbain"
+      ],
+      [
+       "PA",
+       "Plan d'Aménagement"
+      ],
+      [
+       "PDU",
+       "Plan de Déplacement Urbain"
+      ],
+      [
+       "SRAT",
+       "Schéma Régional d'Aménagement du Territoire"
+      ]
+     ]
+    },
+    {
+     "type": "ordre",
+     "q": "Range les documents du plus large au plus local.",
+     "items": [
+      "SNAT",
+      "SRAT",
+      "SDAU",
+      "PA"
+     ]
+    },
+    {
+     "type": "associer",
+     "q": "Associe chaque loi à son objet.",
+     "paires": [
+      [
+       "Loi 12-90",
+       "Planification urbaine (documents d'urbanisme)"
+      ],
+      [
+       "Loi 25-90",
+       "Lotissements, groupes d'habitation, morcellements"
+      ]
+     ]
+    },
+    {
+     "type": "vf",
+     "q": "Le droit de l'urbanisme marocain est conçu pour fonctionner sous le régime de l'immatriculation, déjà généralisé partout.",
+     "rep": false,
+     "expl": "Il est conçu pour l'immatriculation, mais celle-ci est loin d'être généralisée."
+    },
+    {
+     "type": "qcm",
+     "q": "Quel est le rôle joué par la dérogation selon le cours ?",
+     "choix": [
+      "Elle a renforcé les documents d'urbanisme",
+      "Une soupape pour échapper aux rigidités et répondre aux urgences",
+      "Elle est interdite au Maroc",
+      "Elle remplace le SNAT"
+     ],
+     "rep": 1,
+     "expl": "Elle répond aux pressions locales et sectorielles, mais contourne la planification."
+    },
+    {
+     "type": "qcm",
+     "q": "Les trois défis de l'urbanisation marocaine sont :",
+     "choix": [
+      "Transition démographique, métropolisation, littoralisation",
+      "Inflation, chômage, dette",
+      "Séismes, inondations, sécheresse",
+      "Tourisme, industrie, agriculture"
+     ],
+     "rep": 0,
+     "expl": "Dans un contexte de mondialisation."
+    },
+    {
+     "type": "redaction",
+     "q": "Pourquoi dit-on que le SPU marocain est « un système complexe et faiblement articulé » ?",
+     "corrige": "Le SPU superpose de nombreux documents (SNAT, SRAT, SDAU, PA, PDU, PAC) et de nombreux acteurs. Les liaisons sont surtout verticales (stratégies sectorielles, développement durable, littoral) avec de faibles relations latérales avec l'AT et la planification urbaine ; les convergences n'apparaissent qu'en aval, à l'autorisation des projets, souvent par dérogation. Les opérateurs planifient sans coordination. Les lois 12-90 et 25-90 imposent des procédures longues et rigides, opposées à la flexibilité des autres acteurs : la planification est contournée (grands projets, dérogations). Les agences urbaines souffrent du flou des responsabilités et d'un déficit de compétences. Enfin le droit de l'urbanisme suppose l'immatriculation foncière, encore peu généralisée face à la melkia. D'où 6 axes et 21 recommandations de réforme."
+    }
+   ],
+   "video": {
+    "titre": "Le système de planification urbaine",
+    "scenes": [
+     {
+      "type": "titre",
+      "titre": "La planification urbaine",
+      "sous": "Chapitre 6 · Aménagement du territoire",
+      "narration": "Dernier chapitre : le système de planification urbaine au Maroc. Un système complexe, et faiblement articulé."
+     },
+     {
+      "type": "chiffres",
+      "titre": "L'urbanisation au Maroc",
+      "items": [
+       [
+        "29,2 %",
+        "urbains en 1960"
+       ],
+       [
+        "60,3 %",
+        "urbains en 2014"
+       ],
+       [
+        "33,8 M",
+        "habitants (RGPH 2014)"
+       ],
+       [
+        "150 000",
+        "migrants vers les villes / an"
+       ]
+      ],
+      "narration": "En 1960, moins de trente pour cent des Marocains vivaient en ville. En 2014, c'est soixante virgule trois pour cent, sur trente-trois virgule huit millions d'habitants. Et environ cent cinquante mille personnes migrent vers les villes chaque année."
+     },
+     {
+      "type": "trois",
+      "titre": "Trois défis",
+      "items": [
+       "Transition démographique",
+       "Métropolisation",
+       "Littoralisation"
+      ],
+      "narration": "Trois défis majeurs : la transition démographique, la métropolisation mal maîtrisée, avec un avenir qui se joue en périphérie, et la littoralisation, un enjeu environnemental."
+     },
+     {
+      "type": "tableau",
+      "titre": "Les documents",
+      "lignes": [
+       [
+        "SNAT",
+        "National"
+       ],
+       [
+        "SRAT",
+        "Régional"
+       ],
+       [
+        "SDAU",
+        "Agglomération"
+       ],
+       [
+        "PA",
+        "Local"
+       ]
+      ],
+      "narration": "Les documents s'emboîtent : le SNAT au niveau national, le SRAT au niveau régional, le SDAU pour l'agglomération, et le plan d'aménagement au niveau local."
+     },
+     {
+      "type": "image",
+      "titre": "Le schéma du système",
+      "img": "img/at6/schema.jpg",
+      "legende": "Des liens **verticaux**, peu de liens **latéraux**",
+      "narration": "Voici le schéma du cours. Les liens sont surtout verticaux, des stratégies nationales vers les projets. Entre l'aménagement du territoire et la planification urbaine, les liens sont faibles. Résultat : beaucoup de projets passent par la dérogation."
+     },
+     {
+      "type": "puces",
+      "titre": "Pourquoi ça coince",
+      "puces": [
+       "Lois 12-90 et 25-90 rigides",
+       "Dérogation = soupape",
+       "Agences urbaines affaiblies",
+       "Immatriculation peu généralisée"
+      ],
+      "narration": "Pourquoi ça coince ? Les lois 12-90 et 25-90 sont rigides, alors la dérogation sert de soupape. Les agences urbaines manquent de moyens. Et le droit de l'urbanisme suppose l'immatriculation des terrains, encore loin d'être généralisée."
+     },
+     {
+      "type": "formule",
+      "titre": "À savoir calculer",
+      "formules": [
+       "Taux d'urbanisation = Pop. urbaine ÷ Pop. totale × 100",
+       "2014 : 20 433 ÷ 33 848 ≈ 60,3 %"
+      ],
+      "narration": "Retiens la formule : le taux d'urbanisation, c'est la population urbaine divisée par la population totale, fois cent. En 2014, vingt mille quatre cent trente-trois divisé par trente-trois mille huit cent quarante-huit, soit environ soixante pour cent."
+     },
+     {
+      "type": "recap",
+      "titre": "À retenir",
+      "puces": [
+       "60,3 % urbains en 2014",
+       "3 défis",
+       "SNAT → SRAT → SDAU → PA",
+       "Faible articulation, dérogation",
+       "Immatriculation vs melkia"
+      ],
+      "narration": "Récap : un pays majoritairement urbain, trois défis, une chaîne de documents, une faible articulation, et un problème foncier."
+     }
+    ]
+   }
+  }
+ ]
+}
